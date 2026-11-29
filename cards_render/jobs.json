@@ -1,0 +1,22 @@
+[
+ {
+  "scene": 11,
+  "view": "charts.cartogram",
+  "dur": 14.9,
+  "anim": 14.9,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "data": [
+    "Украина",
+    "Россия"
+   ],
+   "title": "Украина должна вернуться к границам",
+   "accent": [
+    "Украина"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
