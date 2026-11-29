@@ -1,0 +1,484 @@
+{
+ "channel": "ПЛАНЕТА",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 8.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "командир Кащенко 58-я бригада ВСУ"
+  },
+  {
+   "id": 2,
+   "start_sec": 8.6,
+   "duration_sec": 9.7,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/d6ade758f5.mp4?token=g3dI0WuKwCo34qqMjigLB3QUwUlQgZTFJTSorqGD27joRt-jpaDtPTvvZ-3JEFmuGogEekwF35cwZS621sqSgM7prD9CG2kbkkAcfpNrkMhluMDfvUpSnzI-CFT0fihH7z6YNmgTZTTx7RIEs_L22Xp3aWY27_BC23j67UALUTQ5rIBnzzYtEgu40FcBsajhwtnZLYtL6VoKMd4oqd0wqxHRkGnF8YOmpVZNQ75EbjDYjuDW7ANCgPQksu4e1AG4MAijKovm4g_oOBMCTX66JWZRqruCk2J8kIeWy5Zi7n0L34US1HPgJqjHJHgyOQ0el8XGDeF7fiKgpXnDor63mg",
+   "fx": "depth"
+  },
+  {
+   "id": 3,
+   "start_sec": 18.3,
+   "duration_sec": 6.5,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/УНИВЕРСАЛЬНОЕ/БЕСПИЛОТНИК-КАМИКАДЗЕ-ТИПА-ШАХЕД",
+   "fx": "inset"
+  },
+  {
+   "id": 4,
+   "start_sec": 24.8,
+   "duration_sec": 11.9,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Александр Кащенко бывший командир 58-й бригады ВСУ интервью 2026",
+   "fx": "mosaic"
+  },
+  {
+   "id": 5,
+   "start_sec": 36.7,
+   "duration_sec": 9.4,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ПУТИН",
+   "fx": "panels"
+  },
+  {
+   "id": 6,
+   "start_sec": 46.1,
+   "duration_sec": 10.1,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "бывший комбриг Александр Кащенко заявление о ядерном ответе 2026",
+   "fx": "tear"
+  },
+  {
+   "id": 7,
+   "start_sec": 56.2,
+   "duration_sec": 8.5,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Рональд Рейган выступление о коммунизме 1981",
+   "fx": "wipe"
+  },
+  {
+   "id": 8,
+   "start_sec": 64.7,
+   "duration_sec": 11.5,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-РОССИЯ/МОСКОВСКИЙ-КРЕМЛЬ-СО",
+   "fx": "flash"
+  },
+  {
+   "id": 9,
+   "start_sec": 76.2,
+   "duration_sec": 6.0,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Дмитрий Гордон интервью о России 2026"
+  },
+  {
+   "id": 10,
+   "start_sec": 82.2,
+   "duration_sec": 7.7,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/88e61eb808.mp4?token=HsCSFHZQ3OhhpJketVeofj-VTLZuVSKZJEDyBuLQ-1M4HZAvNPdKB2NFPNQKWQZOBUc-2ivMZOR5X-fcdtyXR2Kf4dmYrAcmDnh7VZBXzsGLJM5FqhKldedyHVaE-itUQ2LsSTpQ0fAPLcRqnJs6ffRtGxVAWZ2o4n4O0rIr7WrBKPb4z1AjhqA25GjAEmJEhOrNcDE1atZvnGdHorpBBa-n4XQVNeaLEc61cXd7gtpcrUcKn_b-hoynzxhi6RcKwKndf-K7s7hS6rDjxHngskqXNO7tdZtliDJoshVyuBAJbmzLRK2WA-7G4zHM3OH8gNPgQvuMMWPvGKIW8wsW_w"
+  },
+  {
+   "id": 11,
+   "start_sec": 89.9,
+   "duration_sec": 14.9,
+   "text": "",
+   "source": "card:map",
+   "source_query": "карточка «map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 12,
+   "start_sec": 104.8,
+   "duration_sec": 10.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "портрет Дмитрия Гордона Киев 2026"
+  },
+  {
+   "id": 13,
+   "start_sec": 115.4,
+   "duration_sec": 7.0,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Наталья Мосейчук беседует с Дмитрием Гордоном 2026"
+  },
+  {
+   "id": 14,
+   "start_sec": 122.4,
+   "duration_sec": 17.3,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Наталья"
+  },
+  {
+   "id": 15,
+   "start_sec": 139.7,
+   "duration_sec": 15.1,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "ведущий Гордон во время интервью"
+  },
+  {
+   "id": 16,
+   "start_sec": 154.8,
+   "duration_sec": 10.3,
+   "text": "",
+   "source": "web_search",
+   "source_query": "границы 1991 года репарации покаяние карта"
+  },
+  {
+   "id": 17,
+   "start_sec": 165.1,
+   "duration_sec": 17.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Наталья Мосейчук журналист"
+  },
+  {
+   "id": 18,
+   "start_sec": 182.3,
+   "duration_sec": 4.8,
+   "text": "",
+   "source": "web_search",
+   "source_query": "украинские военные фронт окоп позиция"
+  },
+  {
+   "id": 19,
+   "start_sec": 187.1,
+   "duration_sec": 7.3,
+   "text": "",
+   "source": "web_search",
+   "source_query": "телестудия прямой эфир украинское телевидение"
+  },
+  {
+   "id": 20,
+   "start_sec": 194.4,
+   "duration_sec": 8.7,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "журналист Гордон в телестудии"
+  },
+  {
+   "id": 21,
+   "start_sec": 203.1,
+   "duration_sec": 14.4,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/УКРАИНА ВСУ и Азов"
+  },
+  {
+   "id": 22,
+   "start_sec": 217.5,
+   "duration_sec": 19.0,
+   "text": "",
+   "source": "web_search",
+   "source_query": "распад России карта схема"
+  },
+  {
+   "id": 23,
+   "start_sec": 236.5,
+   "duration_sec": 12.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "депутат Горбенко в парламенте Украины"
+  },
+  {
+   "id": 24,
+   "start_sec": 249.1,
+   "duration_sec": 4.0,
+   "text": "",
+   "source": "web_search",
+   "source_query": "штурмовые операции украинская армия 2027"
+  },
+  {
+   "id": 25,
+   "start_sec": 253.1,
+   "duration_sec": 13.4,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/УКРАИНА ВСУ и Азов"
+  },
+  {
+   "id": 26,
+   "start_sec": 266.5,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Министерство"
+  },
+  {
+   "id": 27,
+   "start_sec": 278.2,
+   "duration_sec": 14.7,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "нардеп Горбенко на заседании Рады"
+  },
+  {
+   "id": 28,
+   "start_sec": 292.9,
+   "duration_sec": 10.2,
+   "text": "",
+   "source": "web_search",
+   "source_query": "повестка военкомат мобилизация Украина 2026"
+  },
+  {
+   "id": 29,
+   "start_sec": 303.1,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "web_search",
+   "source_query": "облава на улице мобилизация Украина"
+  },
+  {
+   "id": 30,
+   "start_sec": 315.4,
+   "duration_sec": 9.3,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ЗЕЛЕНСКИЙ"
+  },
+  {
+   "id": 31,
+   "start_sec": 324.7,
+   "duration_sec": 12.9,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Горбенко президента"
+  },
+  {
+   "id": 32,
+   "start_sec": 337.6,
+   "duration_sec": 9.2,
+   "text": "",
+   "source": "web_search",
+   "source_query": "военкомат реестр база данных Украина"
+  },
+  {
+   "id": 33,
+   "start_sec": 346.8,
+   "duration_sec": 14.5,
+   "text": "",
+   "source": "web_search",
+   "source_query": "украинский боец обучение штурм 2026"
+  },
+  {
+   "id": 34,
+   "start_sec": 361.3,
+   "duration_sec": 6.2,
+   "text": "",
+   "source": "web_search",
+   "source_query": "мобилизационный резерв войска Украина"
+  },
+  {
+   "id": 35,
+   "start_sec": 367.5,
+   "duration_sec": 15.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "блогер Дмитрий Гордон выступление"
+  },
+  {
+   "id": 36,
+   "start_sec": 383.1,
+   "duration_sec": 13.8,
+   "text": "",
+   "source": "web_search",
+   "source_query": "украинский флаг город здание"
+  },
+  {
+   "id": 37,
+   "start_sec": 396.9,
+   "duration_sec": 10.5,
+   "text": "",
+   "source": "web_search",
+   "source_query": "военные расходы бюджет Украина"
+  },
+  {
+   "id": 38,
+   "start_sec": 407.4,
+   "duration_sec": 8.4,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "бывший офицер Кащенко на пресс-подходе"
+  },
+  {
+   "id": 39,
+   "start_sec": 415.8,
+   "duration_sec": 10.6,
+   "text": "",
+   "source": "web_search",
+   "source_query": "грязная бомба радиация Чернобыль"
+  },
+  {
+   "id": 40,
+   "start_sec": 426.4,
+   "duration_sec": 13.8,
+   "text": "",
+   "source": "web_search",
+   "source_query": "обломки сбитого беспилотника БПЛА Украина"
+  },
+  {
+   "id": 41,
+   "start_sec": 440.2,
+   "duration_sec": 21.7,
+   "text": "",
+   "source": "web_search",
+   "source_query": "военная доктрина России ядерное оружие документ"
+  },
+  {
+   "id": 42,
+   "start_sec": 461.9,
+   "duration_sec": 13.0,
+   "text": "",
+   "source": "web_search",
+   "source_query": "ракета удар территория России"
+  },
+  {
+   "id": 43,
+   "start_sec": 474.9,
+   "duration_sec": 8.7,
+   "text": "",
+   "source": "web_search",
+   "source_query": "радиационное заражение город эвакуация"
+  },
+  {
+   "id": 44,
+   "start_sec": 483.6,
+   "duration_sec": 6.1,
+   "text": "",
+   "source": "web_search",
+   "source_query": "ядерная угроза Украина Россия эскалация"
+  },
+  {
+   "id": 45,
+   "start_sec": 489.7,
+   "duration_sec": 10.6,
+   "text": "",
+   "source": "web_search",
+   "source_query": "телеэфир громкое заявление студия"
+  },
+  {
+   "id": 46,
+   "start_sec": 500.3,
+   "duration_sec": 12.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/БЕЛОРУСИЯ"
+  },
+  {
+   "id": 47,
+   "start_sec": 512.9,
+   "duration_sec": 12.2,
+   "text": "",
+   "source": "web_search",
+   "source_query": "народное ополчение Вороновский район занятия ноябрь 2026"
+  },
+  {
+   "id": 48,
+   "start_sec": 525.1,
+   "duration_sec": 9.4,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Вороновский район Белоруссия практическая подготовка ополчения 2026"
+  },
+  {
+   "id": 49,
+   "start_sec": 534.5,
+   "duration_sec": 10.9,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/amfvMLa5UNZn9QkTKDYhzj3cZfmMwDLS2_MnIlieVQKlO8hsNdPmK5TmoHglj7IuOsrkHQSAST250argk4EAZSXlnN31IhiHma4XUK30Rq0ubigjABH3HfZJ0ULNCiCN3Ui3qF9Cscd69A9LZzN21EegehpMPHhFHSOjB47sQmJ3LYMkFKKGQIZpUwmi0LZ3rnDL1uQyN7nSziU5K82pQFjS-VVj6RWb59xdrMvaPiriZjt3oR5IhARYPLBDdenFyhEx81SJiNOi5tKqJ-5oASjGQnPlt9o8RVhRpjBXbOlXMpzERdQG8ukXykco5uHI0uHtU7e0xkeHdbJnAARccg.jpg"
+  },
+  {
+   "id": 50,
+   "start_sec": 545.4,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "web_search",
+   "source_query": "военные учения тактическая медицина стрельба"
+  },
+  {
+   "id": 51,
+   "start_sec": 557.7,
+   "duration_sec": 11.3,
+   "text": "",
+   "source": "web_search",
+   "source_query": "народное ополчение гражданские добровольцы вооружение"
+  },
+  {
+   "id": 52,
+   "start_sec": 569.0,
+   "duration_sec": 17.5,
+   "text": "",
+   "source": "web_search",
+   "source_query": "военные учения у границы Белоруссии с Литвой 2026"
+  },
+  {
+   "id": 53,
+   "start_sec": 586.5,
+   "duration_sec": 14.9,
+   "text": "",
+   "source": "web_search",
+   "source_query": "белорусское ополчение учения с беспилотниками 2026"
+  },
+  {
+   "id": 54,
+   "start_sec": 601.4,
+   "duration_sec": 11.5,
+   "text": "",
+   "source": "web_search",
+   "source_query": "граница Белоруссия Литва НАТО"
+  },
+  {
+   "id": 55,
+   "start_sec": 612.9,
+   "duration_sec": 15.1,
+   "text": "",
+   "source": "web_search",
+   "source_query": "учебник истории будущее карта Европы"
+  },
+  {
+   "id": 56,
+   "start_sec": 628.0,
+   "duration_sec": 13.9,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "эмигрант Гордон на камеру"
+  },
+  {
+   "id": 57,
+   "start_sec": 641.9,
+   "duration_sec": 20.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "телеведущий украинский Гордон"
+  },
+  {
+   "id": 58,
+   "start_sec": 662.7,
+   "duration_sec": 16.2,
+   "text": "",
+   "source": "web_search",
+   "source_query": "цена войны Украина потери"
+  },
+  {
+   "id": 59,
+   "start_sec": 678.9,
+   "duration_sec": 5.24,
+   "text": "",
+   "source": "web_search",
+   "source_query": "украинское телевидение комментарии зрители"
+  }
+ ]
+}
