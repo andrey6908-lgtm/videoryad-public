@@ -1,0 +1,41 @@
+[
+ {
+  "scene": 48,
+  "view": "charts.cartogram",
+  "dur": 7.4,
+  "anim": 7.4,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "data": [
+    "Германия",
+    "Франция",
+    "Эстония",
+    "Польша"
+   ],
+   "title": "Европейские столицы",
+   "accent": [
+    "Германия"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "krupnoe_chislo",
+  "dur": 10.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 10.5,
+   "value": "272",
+   "accent": "СТРАНИЦ",
+   "kick": "Инструкция по выживанию",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
