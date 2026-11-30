@@ -1,0 +1,129 @@
+{
+  "anchor": "bottom",
+  "2": {
+    "text": {
+      "words": "ГЕОГРАФИЯ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "война расширяется по вертикали",
+      "approved": true
+    }
+  },
+  "6": {
+    "text": {
+      "words": "БЮДЖЕТ",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "рекордные военные расходы Германии",
+      "approved": true
+    }
+  },
+  "12": {
+    "text": {
+      "words": "ЭСТОНИЯ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "призыв платить дальше",
+      "approved": true
+    }
+  },
+  "19": {
+    "text": {
+      "words": "ДИВЕРСИИ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "рост на шестнадцать процентов за год",
+      "approved": true
+    }
+  },
+  "27": {
+    "text": {
+      "words": "ДИКОБРАЗ",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "страны Балтии готовят к обороне",
+      "approved": true
+    }
+  },
+  "37": {
+    "text": {
+      "words": "ТРАНЗИТ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Германия — коридор для НАТО",
+      "approved": true
+    }
+  },
+  "41": {
+    "text": {
+      "words": "ЛАВРОВ",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "подготовка Европы к конфликту",
+      "approved": true
+    }
+  },
+  "50": {
+    "text": {
+      "words": "ПОДЗЕМЕЛЬЕ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "НАТО готовится воевать под землёй",
+      "approved": true
+    }
+  },
+  "60": {
+    "text": {
+      "words": "КОСМОС",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "война доходит до орбиты Луны",
+      "approved": true
+    }
+  }
+}
