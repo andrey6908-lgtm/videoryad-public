@@ -1,0 +1,31 @@
+[
+ {
+  "scene": 26,
+  "view": "charts.waterfall",
+  "dur": 9.6,
+  "anim": 9.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "start": {
+    "label": "Старт",
+    "value": 100.0
+   },
+   "steps": [
+    {
+     "label": "Соцполитика",
+     "value": -10.0
+    },
+    {
+     "label": "Экономика",
+     "value": -15.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
