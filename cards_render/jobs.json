@@ -1,0 +1,19 @@
+[
+ {
+  "scene": 47,
+  "view": "krupnoe_chislo",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.7,
+   "value": "600",
+   "accent": "МЛН ЕВРО",
+   "kick": "Фонд страхования рисков Украины",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
