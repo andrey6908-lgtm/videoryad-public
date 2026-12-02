@@ -1,0 +1,128 @@
+{
+  "3": {
+    "text": {
+      "words": "СЧЁТ ПРОДОЛЖАЕТСЯ",
+      "color": "green",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "не финал, а пролог",
+      "approved": true
+    }
+  },
+  "12": {
+    "text": {
+      "words": "ДВАДЦАТЬ ПРОЦЕНТОВ",
+      "color": "red",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "трафика через мост",
+      "approved": true
+    }
+  },
+  "21": {
+    "text": {
+      "words": "ГОРОД БЕЗ КОРИДОРА",
+      "color": "yellow",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "сбой на несколько часов",
+      "approved": true
+    }
+  },
+  "30": {
+    "text": {
+      "words": "68% ГОТОВЫ ТЕРПЕТЬ",
+      "color": "white",
+      "pos": "tr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "готовы терпеть сколько нужно",
+      "approved": true
+    }
+  },
+  "39": {
+    "text": {
+      "words": "ДВЕ РАЗНЫЕ УСЛУГИ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "помощь и война",
+      "approved": true
+    }
+  },
+  "48": {
+    "text": {
+      "words": "ФОНД СТРАХОВАНИЯ",
+      "color": "green",
+      "pos": "mr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "первые убытки",
+      "approved": true
+    }
+  },
+  "57": {
+    "text": {
+      "words": "СТАВКИ ВЫШЕ ВОЙНЫ",
+      "color": "red",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "рекорд страховой премии",
+      "approved": true
+    }
+  },
+  "66": {
+    "text": {
+      "words": "ЦИФРЫ НЕ СХОДЯТСЯ",
+      "color": "yellow",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "новые маршруты дороже",
+      "approved": true
+    }
+  },
+  "75": {
+    "text": {
+      "words": "ЦЕНА КАЖДОГО КРУГА",
+      "color": "white",
+      "pos": "mc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.3,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "вопрос не в пути",
+      "approved": true
+    }
+  }
+}
