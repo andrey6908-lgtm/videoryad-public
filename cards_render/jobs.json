@@ -1,0 +1,118 @@
+[
+ {
+  "scene": 8,
+  "view": "sceny.pechat",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.36,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "pechat",
+   "seconds": 12.36,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Технологичные — но не справляются?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.36,
+    "stamp": "утверждено"
+   }
+  },
+  "kwargs": {
+   "text": "Технологичные — но не справляются?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.36,
+   "stamp": "утверждено"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "pull",
+  "dur": 9.92,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Если всё советское такое никчёмное, чего тогда столько десятилетий на нём ездили, жили и пользовались?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "video_okno.video_okno",
+  "dur": 9.76,
+  "anim": 9.76,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_024.jpg",
+   "caption": "Начальник Генштаба Польши: Теория победы",
+   "side": "right",
+   "map_lon": 19.1,
+   "map_lat": 52.2,
+   "map_span": 14.0,
+   "map_country": "Польша",
+   "map_kick": "Варшава",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "paper_typed",
+  "dur": 11.04,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "И настолько серьёзный, что под него перестраиваются программы, доктрины и приказы",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "marker_serif",
+  "dur": 11.93,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Министр обороны не скажет: Армия готовится проиграть",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "pismo",
+  "dur": 12.38,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.38,
+   "text": "Если потери огромные, если оружие советское, если будущего нет — какие тогда годы?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "quote",
+  "dur": 11.55,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Если ты годами наращиваешь армию — значит, сам не веришь в слабость противника",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
