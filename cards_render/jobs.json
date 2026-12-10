@@ -1,0 +1,33 @@
+[
+ {
+  "scene": 17,
+  "view": "charts.network",
+  "dur": 6.2,
+  "anim": 6.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Киев",
+     "label": "Киев",
+     "weight": 1.0
+    },
+    {
+     "id": "Вашингтон",
+     "label": "Вашингтон",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Киев",
+     "to": "Вашингтон",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
