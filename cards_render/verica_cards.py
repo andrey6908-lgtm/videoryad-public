@@ -446,7 +446,18 @@ def pereskaz(out=None, t=None, items=None, channel="", watermark="",
     pw, ph = 420, 200
     gap = 60
     total_w = n * pw + (n - 1) * gap
-    x0 = (W - total_w) / 2
+    # БЕЗОПАСНАЯ ЗОНА (09.12.2026, живой случай ДС «Переговоры Европа»,
+    # сцена 31): центрирование не учитывало SAFE_X вовсе — при 4 панелях
+    # x0 уходил на 30 px, подпись панели («ВЕРСИЯ») стартовала на x=18
+    # внутри неё и вылезала на 81 px за безопасную рамку слева. Панели
+    # сжимаются (без потери количества), если не влезают в W-2*SAFE_X.
+    avail = W - 2 * SAFE_X - 40  # +40 запас: подпись панели сидит на 18 px от края панели
+    if total_w > avail:
+        scale = avail / total_w
+        pw = int(pw * scale)
+        gap = int(gap * scale)
+        total_w = n * pw + (n - 1) * gap
+    x0 = max(SAFE_X, (W - total_w) / 2)
     y0 = H * 0.5 - ph / 2
     img = img.convert("RGBA")
     for i, p in enumerate(pts):

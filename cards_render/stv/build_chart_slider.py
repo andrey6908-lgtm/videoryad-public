@@ -101,7 +101,12 @@ def make(cfg, out_mp4):
                 f_big_dyn = ImageFont.truetype(_BIG_PATH, fsize)
                 bbox = d.textbbox((0, 0), marker_display, font=f_big_dyn)
                 bw, bh_ = bbox[2]-bbox[0], bbox[3]-bbox[1]
-                d.text((xr - bw/2, BAR_Y - 180 - bh_), marker_display, font=f_big_dyn, fill=TEAL)
+                # ЗАЖИМ В БЕЗОПАСНУЮ РАМКУ (09.12.2026, ДС «Переговоры
+                # Европа», сцена 32): маркер центрировался на xr без
+                # учёта ширины подписи — у значения близко к max («4100
+                # военнослужащих») подпись вылезала за правый край кадра.
+                _bx = max(96, min(W - 96 - bw, xr - bw/2))
+                d.text((_bx, BAR_Y - 180 - bh_), marker_display, font=f_big_dyn, fill=TEAL)
 
         if cfg.get("caption"):
             cap_t = ease_out_cubic((t - caption_at) / 0.6)

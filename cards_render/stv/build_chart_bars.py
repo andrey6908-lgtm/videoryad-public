@@ -37,10 +37,14 @@ from chart_common import (W, H, WHITE, GOLD, data_canvas, eyebrow, circle_photo,
 
 F_MED = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 34)
 # кегли подписи столбца: 34 штатный, 30 и 26 — для длинных подписей, которые
-# не влезают даже в две строки (см. перенос ниже, правка 06.11)
+# не влезают даже в две строки (см. перенос ниже, правка 06.11); 22 добавлен
+# 09.12.2026 (ДС «Переговоры Европа», сцена 32) — длинное слово без пробелов
+# («военнослужащих») не переносится совсем, и на 26 px край подписи у
+# крайнего столбца вылезал за безопасную рамку
 _LABEL_FONTS = {_s: ImageFont.truetype(
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", _s)
-    for _s in (34, 30, 26)}
+    for _s in (34, 30, 26, 22)}
+_SAFE_X = 96
 
 
 def _wrap_two(d, text, font, room):
@@ -113,7 +117,7 @@ def make(cfg, out_mp4):
             room = BAR_W + GAP * 0.72
             # КЕГЛЬ ОДИН НА ВСЕ ПОДПИСИ (иначе соседние столбцы подписаны
             # разным размером — видно сразу): подбираем по САМОЙ длинной.
-            for _fs in (34, 30, 26):
+            for _fs in (34, 30, 26, 22):
                 _f = _LABEL_FONTS[_fs]
                 if all(_fits_two(d, str(bb_.get("label", "")), _f, room)
                        for bb_ in cfg["bars"]):
@@ -125,7 +129,12 @@ def make(cfg, out_mp4):
             _y = BASE_Y + 24
             for l_ in lines:
                 _lw = d.textlength(l_, font=_f)
-                d.text((x + BAR_W/2 - _lw/2, _y), l_, font=_f, fill=WHITE)
+                # ЗАЖИМ В БЕЗОПАСНУЮ РАМКУ (09.12.2026): слово без пробелов
+                # («военнослужащих») не переносится совсем — если даже на
+                # 22 px оно шире room у краевого столбца, сдвигаем подпись
+                # внутрь рамки, а не оставляем висеть за кадром.
+                _x = max(_SAFE_X, min(W - _SAFE_X - _lw, x + BAR_W/2 - _lw/2))
+                d.text((_x, _y), l_, font=_f, fill=WHITE)
                 _y += _fs + 6
 
             icon_t = (t - bar_start[i] - ICON_DELAY) / ICON_DUR
