@@ -1,0 +1,111 @@
+[
+ {
+  "scene": 2,
+  "view": "zal_g48",
+  "card_view": "zal_g48",
+  "dur": 13.69,
+  "anim": 13.69,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.69,
+   "sheets": [],
+   "text": "Табличку готовили заранее",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 6.96,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Началась паника. Подразделения теряют контроль. Привычная система управления внезапно перестала быть привычной",
+   "kick": "С фронта",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 7.87,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.87,
+   "items": [
+    "Механизм подавления=неизвестен",
+    "Способ борьбы=не найден"
+   ],
+   "itog": "ответа пока нет",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 14.06,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Проблема уже мешает управлению",
+     "photo": ""
+    },
+    {
+     "text": "Она повторяется снова",
+     "photo": ""
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 5.59,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.59,
+   "text": "ПОДВЕДЁТ",
+   "accent": "именно тогда, когда нужнее всего",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 5.19,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.19,
+   "text": "Приказ дошёл до подразделения",
+   "accent": "связь работает, пока работает",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
