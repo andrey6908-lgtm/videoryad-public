@@ -1,0 +1,768 @@
+[
+ {
+  "scene": 4,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.5,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 11.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Starlink можно заглушить прямо во время боя",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.5,
+    "role": "начальник службы БпЛА бригады Рубеж"
+   }
+  },
+  "kwargs": {
+   "text": "Starlink можно заглушить прямо во время боя",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.5,
+   "role": "начальник службы БпЛА бригады Рубеж"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 6.09,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Конструкция может подвести именно тогда, когда нужна больше всего",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 4.88,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Суверенитет был чужой — вам достался только пароль",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 7.74,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 7.74,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Погиб подполковник Деревянко",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 7.74
+   }
+  },
+  "kwargs": {
+   "text": "Погиб подполковник Деревянко",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.74
+  }
+ },
+ {
+  "scene": 23,
+  "view": "charts.pie",
+  "card_view": "pie",
+  "dur": 5.86,
+  "anim": 5.86,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "segments": [
+    {
+     "label": "Под контролем Киева",
+     "value": 15.0
+    },
+    {
+     "label": "Остальная территория",
+     "value": 85.0
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "bars",
+  "dur": 11.5,
+  "anim": 11.5,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "ДНР: кто контролирует территорию",
+   "caption": "",
+   "seconds": 11.5,
+   "bars": [
+    {
+     "label": "ПОД КОНТРОЛЕМ РОССИИ",
+     "value": 0.92,
+     "color": "48BB78"
+    },
+    {
+     "label": "ОСТАЛОСЬ У ВСУ",
+     "value": 0.08,
+     "color": "EABD23"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 30,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 5.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.7,
+   "items": [
+    "161 населённый пункт с 1 сентября",
+    "Свыше 3500 квадратных километров",
+    "Это не случайный рывок"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "zal_schetchik",
+  "card_view": "zal_schetchik",
+  "dur": 10.72,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.72,
+   "sheets": [],
+   "text": "Площадь продвижения",
+   "value": "3500 км²",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 4.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 4.96,
+   "lon_c": 35.14,
+   "lat_c": 47.84,
+   "span": 14.0,
+   "accent": "Запорожье",
+   "kick": "в центре спора",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "timeline",
+  "dur": 9.79,
+  "anim": 9.79,
+  "tail_zoom": 0.06,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "title": "Купянск и Великий Бурлук",
+   "events": [
+    {
+     "date": "Сейчас",
+     "text": "накопление сил"
+    },
+    {
+     "date": "Сутки",
+     "text": "без боёв зафиксировано"
+    },
+    {
+     "date": "Юг",
+     "text": "атаки у Гоптовки"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 37,
+  "view": "charts.cartogram",
+  "card_view": "map_regions",
+  "dur": 9.99,
+  "anim": 9.99,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Харьковская область"
+   ],
+   "kick": "Гоптовка, Старица, Терновая",
+   "level": "region",
+   "admin": "Украина",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 11.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "accent": "Запорожье",
+   "lon_c": 35.14,
+   "lat_c": 47.84,
+   "country": "",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 5.79,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.79,
+   "left": "Держать фронт",
+   "right": "Копить резерв",
+   "items": [
+    "Резерв короче, чем нужно",
+    "Снять нельзя — второе тоже оживёт"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 14.7,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Генштаб РФ: 2 км до Запорожья",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "DeepState: 15 км от серой зоны",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 6.17,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "НЕЗАВИСИМОГО ПОДТВЕРЖДЕНИЯ НЕТ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 11.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.5,
+   "items": [
+    "Статус=оба посёлка украинские",
+    "Вопрос=почему не дальше"
+   ],
+   "kick": "Опровержение",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 4.67,
+  "anim": 4.67,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_049.jpg",
+   "rows": [
+    "В нескольких км от места съёмки"
+   ],
+   "caption": "Кадры с места спора о контроле",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 4.67,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 10.77,
+  "anim": 10.77,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Украина",
+    "Россия"
+   ],
+   "accent": [
+    "Украина"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 10.04,
+  "anim": 10.04,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Генштаб РФ",
+     "label": "Генштаб РФ",
+     "weight": 3.0
+    },
+    {
+     "id": "Запорожье",
+     "label": "Запорожье",
+     "weight": 6.0
+    },
+    {
+     "id": "DeepState",
+     "label": "DeepState",
+     "weight": 2.0
+    },
+    {
+     "id": "Военные Украины",
+     "label": "Военные Украины",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Генштаб РФ",
+     "to": "Запорожье",
+     "weight": 3.0
+    },
+    {
+     "from": "DeepState",
+     "to": "Запорожье",
+     "weight": 2.0
+    },
+    {
+     "from": "Военные Украины",
+     "to": "Запорожье",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "chertezh",
+  "card_view": "chertezh",
+  "dur": 10.39,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.39,
+   "accent": "Видео с места",
+   "items": [
+    "Ролик 1: Кушугум",
+    "Ролик 2: Балабино"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 9.39,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.39,
+   "kick": "Как снято видео",
+   "items": [
+    "Чистая форма",
+    "Выбранная точка съёмки",
+    "Проверенное освещение"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 9.09,
+  "anim": 9.09,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "start": {
+    "label": "предмет спора",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "появляется реальный ролик",
+     "value": 1.0
+    },
+    {
+     "label": "снят не там, где спор",
+     "value": 1.0
+    },
+    {
+     "label": "спор так и не закрыт",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "sobytiya": true,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "bullets",
+  "dur": 9.93,
+  "anim": 9.93,
+  "tail_zoom": 0.06,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "kick": "Слово-печать",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "items": [
+    "Независимые аналитики",
+    "Независимые проекты",
+    "Независимые СМИ"
+   ]
+  }
+ },
+ {
+  "scene": 56,
+  "view": "charts.radar",
+  "card_view": "radar",
+  "dur": 13.19,
+  "anim": 13.19,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "axes": [
+    "Финансирование",
+    "Прозрачность",
+    "Зависимость от спонсора"
+   ],
+   "series": [
+    {
+     "label": "",
+     "values": [
+      2.0,
+      2.0,
+      8.0
+     ]
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 13.52,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.52,
+   "sheets": [],
+   "text": "Независимые СМИ Украины",
+   "na_polu": "90%",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 13.44,
+  "anim": 13.44,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Украина",
+    "Германия",
+    "Грузия"
+   ],
+   "mode": "bubble",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.2,
+   "value": "8-10 млн $",
+   "accent": "на инициативу",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.75,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 10.75,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Кто кому платит",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 10.75,
+    "pary": [
+     "Вашингтон=выделяет деньги",
+     "Структуры=называют себя независимыми"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Кто кому платит",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.75,
+   "pary": [
+    "Вашингтон=выделяет деньги",
+    "Структуры=называют себя независимыми"
+   ]
+  }
+ },
+ {
+  "scene": 61,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 9.66,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Независимые СМИ: кто платит зарплату, от того и зависит результат",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 12.61,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.61,
+   "accent": "USAID",
+   "kick": "источник финансирования",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "forces",
+  "dur": 9.27,
+  "anim": 9.27,
+  "tail_zoom": 0.06,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "title": "Кто что показывает",
+   "rows": [
+    {
+     "who": "Генштаб РФ",
+     "want": "своё продвижение"
+    },
+    {
+     "who": "DeepState",
+     "want": "меньшее продвижение"
+    },
+    {
+     "who": "Военные Украины",
+     "want": "свои ролики"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 64,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 11.71,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.71,
+   "items": [
+    "Карта=1",
+    "Видео=2",
+    "Слово независимый=3"
+   ],
+   "kick": "Борьба за картину",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 13.28,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.28,
+   "accent": "Подпишитесь",
+   "value": "2",
+   "kick": "Разбираем, как стыкуются заявления",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 14.67,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Спасательный круг вручают уже после того, как спросили — далеко ли до берега",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 7.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Монголия — единственная по-настоящему независимая страна",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
