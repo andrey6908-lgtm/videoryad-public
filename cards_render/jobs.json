@@ -1,0 +1,19 @@
+[
+ {
+  "scene": 25,
+  "view": "kompas",
+  "card_view": "kompas",
+  "dur": 12.19,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.19,
+   "accent": "Направление на Запорожье",
+   "value": "Ю",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
