@@ -1,0 +1,124 @@
+[
+ {
+  "scene": 18,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 6.03,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "marks": [
+    "2018=Крым",
+    "2025=снова"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 10.82,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Звание — не страховка",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "zal_g01",
+  "card_view": "zal_g01",
+  "dur": 15.08,
+  "anim": 15.08,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 15.08,
+   "sheets": [],
+   "text": "Это удобная рамка",
+   "kick": "версия Зеленского",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "zal_makety",
+  "card_view": "zal_makety",
+  "dur": 11.13,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.13,
+   "sheets": [],
+   "text": "Набор Безуглой — другой",
+   "makety": [
+    "здание=КОМАНДОВАНИЕ"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 14.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 14.36,
+   "text": "НЕ СХОДИТСЯ",
+   "accent": "версии",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 13.73,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 13.73,
+   "text": "Беречь телефон, помнить укрытие",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 8.11,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 8.11,
+   "sheets": [],
+   "text": "Дипломаты быстро уходят",
+   "na_polu": "ПОСОЛЬСТВО",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
