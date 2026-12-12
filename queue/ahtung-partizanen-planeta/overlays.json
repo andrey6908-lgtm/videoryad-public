@@ -1,0 +1,123 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "ЦЕНТР КИЕВА",
+   "sub": "взрыв автомобиля",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "11": {
+  "text": {
+   "words": "СЕРГЕЙ СИРЧЕНКО",
+   "sub": "бригадный генерал",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "13": {
+  "text": {
+   "words": "ЕСТЬ ЛИ ОХРАНА",
+   "sub": "вопрос к СБУ",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "16": {
+  "text": {
+   "words": "БОГДАН КАЛИНЮК",
+   "sub": "подполковник",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "19": {
+  "text": {
+   "words": "ТЩАТЕЛЬНАЯ ПОДГОТОВКА",
+   "sub": "не случайный взрыв",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "20": {
+  "text": {
+   "words": "ВИКТОР КОПЕЙКИН",
+   "sub": "владелец машины",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "30": {
+  "text": {
+   "words": "ВОПРОСЫ БЕЗУГЛОЙ",
+   "sub": "не только Россия",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "49": {
+  "text": {
+   "words": "КТО ЗНАЛ МАРШРУТ",
+   "sub": "доступ к генералу",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "58": {
+  "text": {
+   "words": "ДВОЙНОЙ СТАНДАРТ",
+   "sub": "разные мерки",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "61": {
+  "text": {
+   "words": "ПОСОЛЬСТВО США",
+   "sub": "режим безопасности",
+   "style": "mask_plate",
+   "pos": "tc",
+   "sound": "whoosh",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ }
+}
