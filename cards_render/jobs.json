@@ -1,0 +1,96 @@
+[
+ {
+  "scene": 6,
+  "view": "cinematic.depth_of_field",
+  "dur": 10.82,
+  "anim": 10.82,
+  "tail_zoom": 0.0,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_006.jpg",
+   "watermark": "ПЛАНЕТА"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 18,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 6.03,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "marks": [
+    "2018=Крым",
+    "2025=продлён"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "zal_efir",
+  "card_view": "zal_efir",
+  "dur": 17.06,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 17.06,
+   "sheets": [],
+   "text": "Зеленский задал рамку подозрения",
+   "say": "Военный пенсионер со связями с Россией",
+   "author": "Владимир Зеленский",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 17.48,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Вопрос задал не чужой человек, а свой — внутри украинской армии, давно воюющий с частью руководства",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 10.82,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Звание больше не работает как страховка",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 14.98,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Прожектор направили в одну сторону и случайно осветили тех, кто держал его за ручку",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
