@@ -1,0 +1,1012 @@
+[
+ {
+  "scene": 2,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Мы договорились остановить удары на время праздников",
+   "author": "Дмитрий Песков",
+   "source": "брифинг, декабрь",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.035,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Москва настаивает на двух периодах тишины",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Киев требует добавить третий период",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "items": [
+    "Обмен пленными 1702 на 1702",
+    "Пауза на Новый год и Рождество",
+    "Третий период пока не согласован"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "items": [
+    "Путин предложил два периода тишины",
+    "Трамп передал предложение Зеленскому",
+    "Киев попросил добавить католическое Рождество"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 3.0,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Стороны подтвердили договорённость по обмену пленными",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Решение далось непросто, но его приняли единогласно",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Протокол фиксирует договорённость о прекращении огня на весь праздничный период, включая отдельное условие по обмену пленными и журналистами",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Москва",
+     "label": "Москва",
+     "weight": 2.0
+    },
+    {
+     "id": "Вашингтон",
+     "label": "Вашингтон",
+     "weight": 2.0
+    },
+    {
+     "id": "Киев",
+     "label": "Киев",
+     "weight": 1.0
+    },
+    {
+     "id": "Брюссель",
+     "label": "Брюссель",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Москва",
+     "to": "Вашингтон",
+     "weight": 1.0
+    },
+    {
+     "from": "Вашингтон",
+     "to": "Киев",
+     "weight": 1.0
+    },
+    {
+     "from": "Москва",
+     "to": "Брюссель",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "accent": "ЧАСТЬ ВТОРАЯ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "value": "3404",
+   "accent": "человека вернутся домой",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Договорённость охватывает оба праздничных окна",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Переговоры продолжатся в ближайшие месяцы",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "lon_c": 20.51,
+   "lat_c": 54.71,
+   "span": 14.0,
+   "accent": "Калининград",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 3.0,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Протокол переговоров остаётся закрытым для прессы до официального подтверждения сторонами",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "Украина",
+    "Польша"
+   ],
+   "accent": [
+    "Россия"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Потери: было",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Потери: 15"
+    },
+    {
+     "label": "Потери: стало",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Потери: 5"
+    }
+   ],
+   "left_label": "До",
+   "right_label": "После",
+   "source": "данные переговоров",
+   "sobytiya": true,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "items": [
+    "10 декабря — первый звонок",
+    "11 декабря — обмен пленными",
+    "12 декабря — праздничная пауза"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "items": [
+    "Москва",
+    "Вашингтон",
+    "Киев"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "items": [
+    "Пауза согласована",
+    "Обмен пленными подтверждён",
+    "Третий период — нет"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "kick": "Протокол переговоров",
+   "items": [
+    "Первая попытка отклонена",
+    "Вторая попытка отклонена"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 3.0,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Записка передана через посредника без лишних свидетелей",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "charts.cartogram",
+  "card_view": "map_regions",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "data": [
+    "Донецкая область",
+    "Запорожская область"
+   ],
+   "level": "region",
+   "admin": "Украина",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "text": "Инициатива принадлежит российской стороне",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "text": "СОГЛАСОВАНО",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "rows": [
+    "имя — не установлено",
+    "должность — пресс-секретарь Кремля",
+    "тема — праздничное перемирие",
+    "итог — согласовано частично"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_026.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "start": {
+    "label": "Начало",
+    "value": 100.0
+   },
+   "steps": [
+    {
+     "label": "Потери",
+     "value": -30.0
+    }
+   ],
+   "end": {
+    "label": "Итог"
+   },
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Первый контакт состоялся по инициативе Москвы",
+     "photo": ""
+    },
+    {
+     "text": "Второй звонок — Вашингтон и Киев",
+     "photo": ""
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "split",
+  "card_view": "split",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Договорённость касается обеих сторон конфликта",
+   "photo": "cards/photo/card_029.jpg",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "dokument_podsvetka",
+  "card_view": "dokument_podsvetka",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "text": "В документе отдельно подчёркнута договорённость о пленных",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "accent": "Калининград",
+   "lon_c": 20.51,
+   "lat_c": 54.71,
+   "country": "",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "items": [
+    "Срок перемирия пока не определён",
+    "Третий период под вопросом"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "text": "Нужное место в протоколе найдено сразу",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "charts.pie",
+  "card_view": "pie",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "segments": [
+    {
+     "label": "Поддержали",
+     "value": 60.0
+    },
+    {
+     "label": "Против",
+     "value": 25.0
+    },
+    {
+     "label": "Воздержались",
+     "value": 15.0
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "karta_brifing",
+  "card_view": "karta_brifing",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "text": "Основные манёвры разворачиваются у Запорожья",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "devices.device_scene",
+  "card_view": "device",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "content_path": "cards/photo/card_036.jpg",
+   "items": [
+    "статус=активен"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "США",
+    "Украина"
+   ],
+   "mode": "bubble",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "stena_ulik",
+  "card_view": "stena_ulik",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "items": [
+    "cards/photo/card_038.jpg",
+    "cards/photo/card_038.jpg"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_039.jpg",
+   "video": "",
+   "caption": "Трансляция переговоров",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "otschet_dney",
+  "card_view": "otschet_dney",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "accent": "ДНЕЙ ДО ИТОГА",
+   "value": "9",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "marks": [
+    "2024=начало конфликта",
+    "2026=перемирие"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "reshetka_schetchik",
+  "card_view": "reshetka_schetchik",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "value": "100 000",
+   "accent": "участников",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "charts.map_dist",
+  "card_view": "map_dist",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "points": [
+    {
+     "label": "Москва",
+     "lat": 55.75,
+     "lon": 37.62,
+     "accent": false
+    },
+    {
+     "label": "Киев",
+     "lat": 50.45,
+     "lon": 30.52,
+     "accent": true
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "charts.radar",
+  "card_view": "radar",
+  "dur": 3.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "axes": [
+    "Дипломатия",
+    "Военные",
+    "Экономика"
+   ],
+   "series": [
+    {
+     "label": "",
+     "values": [
+      7.0,
+      4.0,
+      6.0
+     ]
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "film.film_single",
+  "card_view": "film_frame",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_045.jpg",
+   "title": "Кадр с переговоров",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "accent": "Запорожье",
+   "lon_c": 35.14,
+   "lat_c": 47.84,
+   "country": "",
+   "path_lon": [
+    35.14,
+    36.23
+   ],
+   "path_lat": [
+    47.84,
+    49.99
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "zastavka",
+  "card_view": "zastavka",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "accent": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "value": "2030",
+   "accent": "срок соглашения",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "schetchik_let",
+  "card_view": "schetchik_let",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "value": "5",
+   "accent": "ЛЕТ",
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "sceny.perematka",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 3.0,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "perematka",
+   "seconds": 3.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Переговоры заняли считанные дни",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 3.0,
+    "kadry": [
+     {
+      "photo": "cards/photo/card_050.jpg",
+      "god": "2024"
+     }
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Переговоры заняли считанные дни",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 3.0,
+   "kadry": [
+    {
+     "photo": "cards/photo/card_050.jpg",
+     "god": "2024"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 51,
+  "view": "sceny.lenta_foto",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 3.0,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "lenta_foto",
+   "seconds": 3.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Путь к перемирию занял месяцы",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 3.0,
+    "kadry": [
+     {
+      "photo": "cards/photo/card_051.jpg",
+      "god": "2024",
+      "podpis": ""
+     }
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Путь к перемирию занял месяцы",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 3.0,
+   "kadry": [
+    {
+     "photo": "cards/photo/card_051.jpg",
+     "god": "2024",
+     "podpis": ""
+    }
+   ]
+  }
+ }
+]
