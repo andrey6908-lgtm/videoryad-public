@@ -1,0 +1,44 @@
+[
+ {
+  "scene": 4,
+  "view": "chain_cards",
+  "card_view": "chain_cards",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "kick": "Публикации дня",
+   "kadry": [
+    "=Первое сообщение",
+    "=Второе сообщение",
+    "=Третье сообщение"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "dossier_empty",
+  "card_view": "dossier_empty",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 3.0,
+   "title": "Личность не установлена",
+   "rows": [
+    "имя=",
+    "возраст=",
+    "семья="
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
