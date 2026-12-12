@@ -1,0 +1,554 @@
+{
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 9.88,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "итоги года пресс-конференция Путин декабрь 2026 вопрос США"
+  },
+  {
+   "id": 2,
+   "start_sec": 9.88,
+   "duration_sec": 9.88,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/КАПИТОЛИЙ-ВАШИНГТОНЕ-ДНЁМ"
+  },
+  {
+   "id": 3,
+   "start_sec": 19.76,
+   "duration_sec": 9.88,
+   "text": "",
+   "source": "card:vyrezka_kontur",
+   "source_query": "карточка «vyrezka_kontur» — кадр рисуется в облаке, фетч не нужен",
+   "fx": ""
+  },
+  {
+   "id": 4,
+   "start_sec": 29.64,
+   "duration_sec": 11.52,
+   "text": "",
+   "source": "card:dossier",
+   "source_query": "карточка «dossier» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 5,
+   "start_sec": 41.16,
+   "duration_sec": 13.12,
+   "text": "",
+   "source": "web_search",
+   "source_query": "здание ФСБ Лубянка Москва декабрь 2026",
+   "visual_prompt": "здание ФСБ Лубянка Москва декабрь 2026"
+  },
+  {
+   "id": 6,
+   "start_sec": 54.28,
+   "duration_sec": 13.76,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Кэш Патель Бортников ФСБ ФБР Москва встреча декабрь 2026",
+   "fx": "torn"
+  },
+  {
+   "id": 7,
+   "start_sec": 68.04,
+   "duration_sec": 13.151,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "start_sec": 81.19,
+   "duration_sec": 9.68,
+   "text": "",
+   "source": "web_search",
+   "source_query": "визит директора ФБР Патель Москва декабрь 2026"
+  },
+  {
+   "id": 9,
+   "start_sec": 90.87,
+   "duration_sec": 9.84,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЕДОМСТВА/НАТО",
+   "fx": "subscribe"
+  },
+  {
+   "id": 10,
+   "start_sec": 100.71,
+   "duration_sec": 10.32,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Тодд Бланш Вашингтон 2026 заявление о поездке директора ФБР в Москву"
+  },
+  {
+   "id": 11,
+   "start_sec": 111.03,
+   "duration_sec": 9.44,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 12,
+   "start_sec": 120.47,
+   "duration_sec": 11.44,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/ПЕНТАГОН-ВОЗДУХА"
+  },
+  {
+   "id": 13,
+   "start_sec": 131.91,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/КАПИТОЛИЙ-ВАШИНГТОНЕ-ДНЁМ",
+   "fx": "curl"
+  },
+  {
+   "id": 14,
+   "start_sec": 141.43,
+   "duration_sec": 11.244,
+   "text": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка «mehanizm» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 15,
+   "start_sec": 152.67,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ",
+   "fx": "subscribe"
+  },
+  {
+   "id": 16,
+   "start_sec": 162.27,
+   "duration_sec": 9.92,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-РОССИЯ/ЗАЛ-ЗАСЕДАНИЙ-ГОСУДАРСТВЕННОЙ"
+  },
+  {
+   "id": 17,
+   "start_sec": 172.19,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-РОССИЯ/ДОМ-ПРАВИТЕЛЬСТВА-РОССИИ",
+   "fx": ""
+  },
+  {
+   "id": 18,
+   "start_sec": 181.79,
+   "duration_sec": 11.92,
+   "text": "",
+   "source": "card:radar",
+   "source_query": "карточка «radar» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 19,
+   "start_sec": 193.71,
+   "duration_sec": 9.92,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗАЛ-ЗАСЕДАНИЙ-НАТО",
+   "fx": ""
+  },
+  {
+   "id": 20,
+   "start_sec": 203.63,
+   "duration_sec": 9.92,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/bbbreaking_244257_video0.mp4"
+  },
+  {
+   "id": 21,
+   "start_sec": 213.55,
+   "duration_sec": 12.508,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЕЛИСЕЙСКИЙ-ДВОРЕЦ-ПАРИЖЕ"
+  },
+  {
+   "id": 22,
+   "start_sec": 226.06,
+   "duration_sec": 12.88,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ",
+   "fx": ""
+  },
+  {
+   "id": 23,
+   "start_sec": 238.94,
+   "duration_sec": 12.08,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Белый дом Вашингтон 2026 фасад и служебные автомобили"
+  },
+  {
+   "id": 24,
+   "start_sec": 251.02,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/42879fba37.mp4?token=EKTB16fPa5xtYx_kvOvx_yLouRNyo9D8tLEiUPQT-nuh28z5Apgxxq-Ij1dBIBiMxXXNL_G4scn5glsNEX34jHpnTsyyI6ve-aaGEOvQEM8siYu-wxcy_ICkevVqdQp3sZoFJAeSCchEPB3ky6Sr0kxAR3O8UaYs6vGKTePRrWocPcumTSCnIS7nZfr5AvwRQAYPpKq8NGqruImF0u-vwSdiryKJi90GJi58X9Zt02tIYT9uEmloVoHAuAGYf9ake4hh8CPFMXmkj_jo3cHiW5FcUFU_Qu9fCxaRZKlUJXUbRVZ5OWvQGPV4Ip1L7Hi80g0s8ucYtc0aEyxhwFt-gQ",
+   "fx": "subscribe"
+  },
+  {
+   "id": 25,
+   "start_sec": 263.5,
+   "duration_sec": 13.28,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 26,
+   "start_sec": 276.78,
+   "duration_sec": 11.479,
+   "text": "",
+   "source": "web_search",
+   "source_query": "контроль России Донецкая Запорожская область декабрь 2026"
+  },
+  {
+   "id": 27,
+   "start_sec": 288.26,
+   "duration_sec": 13.36,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/УЧЕНИЯ-НАТО-БРОНЕТЕХНИКА",
+   "fx": ""
+  },
+  {
+   "id": 28,
+   "start_sec": 301.62,
+   "duration_sec": 12.96,
+   "text": "",
+   "source": "card:vyrezka",
+   "source_query": "карточка «vyrezka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 29,
+   "start_sec": 314.58,
+   "duration_sec": 11.44,
+   "text": "",
+   "source": "card:bars",
+   "source_query": "карточка «bars» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "bars",
+    "код": "A4",
+    "kick": "РОСТ ГРУППИРОВКИ ПО ВЕРСИИ ЗЕЛЕНСКОГО",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 11.44
+   }
+  },
+  {
+   "id": 30,
+   "start_sec": 326.02,
+   "duration_sec": 13.52,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/bbbreaking_244266_video0.mp4"
+  },
+  {
+   "id": 31,
+   "start_sec": 339.54,
+   "duration_sec": 11.04,
+   "text": "",
+   "source": "card:slope",
+   "source_query": "карточка «slope» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 32,
+   "start_sec": 350.58,
+   "duration_sec": 9.869,
+   "text": "",
+   "source": "card:karta_koltso",
+   "source_query": "карточка «karta_koltso» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 33,
+   "start_sec": 360.45,
+   "duration_sec": 10.0,
+   "text": "",
+   "source": "web_search",
+   "source_query": "совещание штаб-квартира НАТО Брюссель декабрь 2026",
+   "fx": ""
+  },
+  {
+   "id": 34,
+   "start_sec": 370.45,
+   "duration_sec": 10.96,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 35,
+   "start_sec": 381.41,
+   "duration_sec": 12.0,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "мобильные пусковые установки Тейково 2026 на маршруте",
+   "fx": "player"
+  },
+  {
+   "id": 36,
+   "start_sec": 393.41,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/bbbreaking_244268_video0.mp4"
+  },
+  {
+   "id": 37,
+   "start_sec": 402.93,
+   "duration_sec": 13.04,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/bbbreaking_244270_video0.mp4",
+   "fx": "subscribe"
+  },
+  {
+   "id": 38,
+   "start_sec": 415.97,
+   "duration_sec": 11.248,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/11a6af5461.mp4?token=hkRCsl5TKYXAgVwfpLzcESirXUWv7sszVJVxDJyOgUhAtmb-PAFFIV1yvhMN2LCsqggYMCQtbO_BmCzvfBnVb7sCD1Zq67JZB1dFTDnjRD5X0fbHbcelQXBo-aR2DRlKxb05Qz_NhLx4zQu73NojR5U6Sp_6_Zvj-d2Eb3t3MMNtxsiE0kjTSxyhrrgydRtPc4tEQmx6yuiIqQt5KhWFtPaeQ2jHSGeJNZlLoSE4tZqCH7YqKLGBarf0gGwmTZtEN0vCToMAfZ6_p-y8SdF4wjdsBAusWbHQiW4NYTYW_2hRkBMJrPn3mYH4fm9bsiufQ9r6XRU74ReiqeeyWbn4YA"
+  },
+  {
+   "id": 39,
+   "start_sec": 427.22,
+   "duration_sec": 9.44,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ИСТРЕБИТЕЛЬ-EUROFIGHTER-РУЛЁЖКЕ"
+  },
+  {
+   "id": 40,
+   "start_sec": 436.66,
+   "duration_sec": 13.28,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/ЦЕХ-НЕМЕЦКОГО-ЗАВОДА",
+   "fx": ""
+  },
+  {
+   "id": 41,
+   "start_sec": 449.94,
+   "duration_sec": 9.92,
+   "text": "",
+   "source": "card:krupnoe_chislo",
+   "source_query": "карточка «krupnoe_chislo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 42,
+   "start_sec": 459.86,
+   "duration_sec": 10.48,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/ПРОХОДНАЯ-ЗАВОДА-MERCEDES-BENZ",
+   "fx": "filmwin"
+  },
+  {
+   "id": 43,
+   "start_sec": 470.34,
+   "duration_sec": 12.24,
+   "text": "",
+   "source": "card:bullets",
+   "source_query": "карточка «bullets» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "bullets",
+    "kick": "ЕВРОПА РАЗДРОБЛЕНА",
+    "lines": [
+     "Общий противник сплачивает сильнее саммитов",
+     "Ежедневная угроза учит вооружаться"
+    ],
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 12.24
+   }
+  },
+  {
+   "id": 44,
+   "start_sec": 482.58,
+   "duration_sec": 13.6,
+   "text": "",
+   "source": "card:waterfall",
+   "source_query": "карточка «waterfall» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 45,
+   "start_sec": 496.18,
+   "duration_sec": 10.039,
+   "text": "",
+   "source": "card:forces",
+   "source_query": "карточка «forces» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "forces",
+    "title": "СИЛА НЕ ТОЛЬКО В РАКЕТАХ",
+    "lines": [
+     "заводы и серийное производство",
+     "многолетние разработки",
+     "деньги на перевооружение"
+    ],
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 10.04
+   }
+  },
+  {
+   "id": 46,
+   "start_sec": 506.22,
+   "duration_sec": 13.52,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/ВЕТРОПАРК-СЕВЕРНОМ-МОРЕ",
+   "fx": "slides"
+  },
+  {
+   "id": 47,
+   "start_sec": 519.74,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "web_search",
+   "source_query": "сборка ракет Шробенхаузен 2026 предприятие МБДА"
+  },
+  {
+   "id": 48,
+   "start_sec": 532.06,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "web_search",
+   "source_query": "подготовка военнослужащих учения бундесвер 2026"
+  },
+  {
+   "id": 49,
+   "start_sec": 544.54,
+   "duration_sec": 10.64,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/СКЛАД-РАСПРЕДЕЛИТЕЛЬНЫЙ-ЦЕНТР-ИЗНУТРИ",
+   "fx": "subscribe"
+  },
+  {
+   "id": 50,
+   "start_sec": 555.18,
+   "duration_sec": 10.32,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-РОССИЯ/ЗДАНИЕ-МИД-РОССИИ"
+  },
+  {
+   "id": 51,
+   "start_sec": 565.5,
+   "duration_sec": 10.369,
+   "text": "",
+   "source": "web_search",
+   "source_query": "обломки ракеты Шторм Шэдоу Севастополь 2026 у военного объекта",
+   "fx": "stamps"
+  },
+  {
+   "id": 52,
+   "start_sec": 575.87,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "card:repliki",
+   "source_query": "карточка «repliki» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 53,
+   "start_sec": 588.19,
+   "duration_sec": 12.96,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 54,
+   "start_sec": 601.15,
+   "duration_sec": 12.8,
+   "text": "",
+   "source": "card:map",
+   "source_query": "карточка «map» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 55,
+   "start_sec": 613.95,
+   "duration_sec": 13.68,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 56,
+   "start_sec": 627.63,
+   "duration_sec": 13.153,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/БУНДЕСТАГ-БЕРЛИНЕ-СТЕКЛЯННЫЙ",
+   "fx": ""
+  },
+  {
+   "id": 57,
+   "start_sec": 640.78,
+   "duration_sec": 13.44,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "европейские министры обороны Брюссель 2026 групповое фото"
+  },
+  {
+   "id": 58,
+   "start_sec": 654.22,
+   "duration_sec": 12.56,
+   "text": "",
+   "source": "web_search",
+   "source_query": "правительственный терминал аэропорта Внуково Москва декабрь 2026",
+   "visual_prompt": "правительственный терминал аэропорта Внуково Москва декабрь 2026"
+  },
+  {
+   "id": 59,
+   "start_sec": 666.78,
+   "duration_sec": 12.64,
+   "text": "",
+   "source": "card:timeline",
+   "source_query": "карточка «timeline» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "timeline",
+    "kick": "ПУТЬ К ОДНОМУ РЕШЕНИЮ",
+    "lines": [
+     "выбрано",
+     "продолжается",
+     "свои требования",
+     "взаимные угрозы"
+    ],
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 12.64
+   }
+  },
+  {
+   "id": 60,
+   "start_sec": 679.42,
+   "duration_sec": 12.88,
+   "text": "",
+   "source": "card:film",
+   "source_query": "карточка «film» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 61,
+   "start_sec": 692.3,
+   "duration_sec": 10.96,
+   "text": "",
+   "source": "card:paper_typed",
+   "source_query": "карточка «paper_typed» — кадр рисуется в облаке, фетч не нужен"
+  }
+ ]
+}
