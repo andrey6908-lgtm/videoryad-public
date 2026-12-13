@@ -1,0 +1,38 @@
+[
+ {
+  "scene": 43,
+  "view": "stena_ulik",
+  "card_view": "stena_ulik",
+  "dur": 10.04,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.04,
+   "items": [
+    "/home/andrey/projects/media-library/БАЗА/ПЕРСОНЫ/РУБИО/18_1920x1080.jpg=Рубио о Зеленском",
+    "/home/andrey/projects/media-library/БАЗА/ПЕРСОНЫ/РУБИО/19_4984x3323.jpg=Критика неблагодарности",
+    "/home/andrey/projects/media-library/БАЗА/ПЕРСОНЫ/РУБИО/21_2500x1667.jpg=Публичный спор"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "silhouette",
+  "card_view": "silhouette",
+  "dur": 10.08,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.08,
+   "accent": "ЕВРОПА ПЛАТИТ",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
