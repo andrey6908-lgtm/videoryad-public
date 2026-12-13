@@ -1,0 +1,50 @@
+[
+ {
+  "scene": 43,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 10.04,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.04,
+   "text": "Громкий спор о мире не утихает",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "silhouette",
+  "card_view": "silhouette",
+  "dur": 10.08,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.08,
+   "accent": "КОШЕЛЁК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 9.63,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.63,
+   "text": "Конфликт настоящий",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
