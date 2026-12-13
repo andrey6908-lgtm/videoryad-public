@@ -1,0 +1,12 @@
+{
+ "anchor": "top",
+ "1": {"text": {"words": "РУБИО И ЗЕЛЕНСКИЙ", "sub": "конфликт госсекретаря и президента", "style": "mask_plate", "pos": "ml", "at": 0.5, "sound": "whoosh"}},
+ "4": {"text": {"words": "РУБИО ПРЯМО", "pos": "tr", "at": 0.5, "sound": "pop"}},
+ "6": {"text": {"words": "ОТВЕТ ЗЕЛЕНСКОГО", "pos": "tc", "at": 0.5, "sound": "ding"}},
+ "16": {"text": {"words": "ЦЕНА ВОПРОСА", "pos": "tl", "at": 0.5, "sound": "ding"}},
+ "18": {"text": {"words": "КТО ТАКОЙ РУБИО", "sub": "госсекретарь США", "style": "mask_plate", "pos": "mr", "at": 0.5, "sound": "whoosh"}},
+ "28": {"text": {"words": "ЗВОНОК ТРАМПА", "pos": "ml", "at": 0.5, "sound": "pop"}},
+ "31": {"text": {"words": "ПУТЬ В МОСКВУ", "sub": "предложение Трампа Зеленскому", "style": "mask_plate", "pos": "tc", "at": 0.5, "sound": "whoosh"}},
+ "39": {"text": {"words": "УСЛОВИЕ ТРАМПА", "pos": "mc", "at": 0.5, "sound": "pshik"}},
+ "48": {"text": {"words": "РЫНОК ОРУЖИЯ", "sub": "США продают, Европа платит", "style": "mask_plate", "pos": "ml", "at": 0.5, "sound": "whoosh"}}
+}
