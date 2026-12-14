@@ -1,0 +1,22 @@
+[
+ {"name":"tank_t72","url":"https://upload.wikimedia.org/wikipedia/commons/0/08/A_T-72_Main_Battle_Tank_Prepares_to_Fire_15683.jpg","license":"Public domain","author":"US DoD"},
+ {"name":"tank_t72b","url":"https://upload.wikimedia.org/wikipedia/commons/9/9e/Bulgarian_T-72_tanks.JPEG","license":"Public domain","author":"US DoD"},
+ {"name":"tank_leopard","url":"https://upload.wikimedia.org/wikipedia/commons/9/9f/T-72_in_Museum_of_technique_2016-08-16.JPG","license":"CC BY-SA 4.0","author":"Commons"},
+ {"name":"jet_f16","url":"https://upload.wikimedia.org/wikipedia/commons/c/c9/F-16_June_2008.jpg","license":"Public domain","author":"USAF"},
+ {"name":"jet_f16b","url":"https://upload.wikimedia.org/wikipedia/commons/b/be/A_USAF_F-16_pilot_breaking_right_on_final_approach_over_northern_Las_Vegas.jpg","license":"Public domain","author":"USAF"},
+ {"name":"jet_su35","url":"https://upload.wikimedia.org/wikipedia/commons/5/5f/Su-35_in_flight._%28altered%29.jpg","license":"CC BY-SA 2.0","author":"Commons"},
+ {"name":"heli_mi35","url":"https://upload.wikimedia.org/wikipedia/commons/1/1b/Mi-35_8044.JPG","license":"Attribution","author":"Commons"},
+ {"name":"heli_mi24","url":"https://upload.wikimedia.org/wikipedia/commons/4/46/Czech_Air_Force_Mil_Mi-24_Hind_3362_-_Radom_Air_Show_-_20180825_0926_4675_DxO.jpg","license":"CC BY-SA 4.0","author":"Commons"},
+ {"name":"ship_destroyer","url":"https://upload.wikimedia.org/wikipedia/commons/9/93/USS_Arleigh_Burke_%28DDG_51%29_steams_through_the_Mediterranean_Sea.jpg","license":"Public domain","author":"US Navy"},
+ {"name":"sub","url":"https://upload.wikimedia.org/wikipedia/commons/d/db/Nuclear_Submarines_surfaced_at_the_North_Pole.jpg","license":"Public domain","author":"US Navy"},
+ {"name":"missile_iskander","url":"https://upload.wikimedia.org/wikipedia/commons/9/92/OTRK_IskanderM.jpg","license":"CC BY-SA 3.0","author":"Commons"},
+ {"name":"missile_iskander2","url":"https://upload.wikimedia.org/wikipedia/commons/e/e5/9P78-1_TEL_Iskander-M.JPG","license":"CC BY-SA 4.0","author":"Commons"},
+ {"name":"missile_patriot","url":"https://upload.wikimedia.org/wikipedia/commons/5/57/Sun_rises_over_Patriot_missile_launcher_in_Slovakia_%287337597%29.jpg","license":"Public domain","author":"US Army"},
+ {"name":"missile_launch","url":"https://upload.wikimedia.org/wikipedia/commons/2/27/Standard_missile_launch_from_FFG_48.jpg","license":"Public domain","author":"US Navy"},
+ {"name":"drone_shahed","url":"https://upload.wikimedia.org/wikipedia/commons/d/d5/LUCAS_the_American_reverse-engineered_version_of_the_Shahed-136_one-way_attack_drone.jpg","license":"Public domain","author":"US DoD"},
+ {"name":"drone_geran","url":"https://upload.wikimedia.org/wikipedia/commons/8/84/Geran-2_%28Russian_Shahed_136%29_Board.jpg","license":"CC BY 4.0","author":"Commons"},
+ {"name":"soldiers","url":"https://upload.wikimedia.org/wikipedia/commons/0/05/Turkish_soldiers_and_Serbian_Armed_Forces_conduct_more_than_just_a_routine_patrol_160629-A-VI439-064.jpg","license":"Public domain","author":"US Army"},
+ {"name":"soldiers2","url":"https://upload.wikimedia.org/wikipedia/commons/1/18/U_S_%2C_Finland_Bilateral_Training_%287370694%29.jpg","license":"Public domain","author":"US Army"},
+ {"name":"soldiers3","url":"https://upload.wikimedia.org/wikipedia/commons/2/2f/German_Patrol_during_ISAF.jpg","license":"CC BY 2.0","author":"Commons"},
+ {"name":"howitzer","url":"https://upload.wikimedia.org/wikipedia/commons/0/09/M777_Howitzer_-_1.jpg","license":"CC BY 2.0","author":"Commons"}
+]

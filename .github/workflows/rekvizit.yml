@@ -1,0 +1,34 @@
+# РЕКВИЗИТ КОЛЛАЖА (14.12.2026): вырезка предметов из свободных снимков на
+# раннере — rembg на машине пользователя запрещён (его слово 06.12/10.12).
+# Разработка — только на rezerv. Результат — артефакт rekvizit-out.
+name: rekvizit
+on:
+  workflow_dispatch:
+  push:
+    paths: ["rekvizit/**"]
+concurrency:
+  group: rekvizit-${{ github.sha }}
+  cancel-in-progress: false
+jobs:
+  cut:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Библиотеки
+        run: pip install --quiet pillow numpy "rembg[cpu]"
+      - name: Вырезка
+        run: |
+          cd rekvizit
+          for try in 1 2 3; do
+            python3 -c "from rembg import new_session; new_session('isnet-general-use')" && break
+            echo "модель не скачалась (попытка $try), жду 15 с"; sleep 15
+          done
+          python3 make.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rekvizit-out
+          path: rekvizit/out
+          retention-days: 3
