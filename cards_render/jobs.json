@@ -1,0 +1,126 @@
+[
+ {
+  "scene": 3,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 3.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 3.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Поражение России",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 3.0,
+    "region": "Россия"
+   }
+  },
+  "kwargs": {
+   "text": "Поражение России",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 3.0,
+   "region": "Россия"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "vyrezka.figura",
+  "card_view": "vyrezka_kontur",
+  "dur": 3.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_006.jpg",
+   "author": "Борис Джонсон",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 3.6,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 3.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "На саммите Большой двадцатки",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 3.6,
+    "soobshcheniya": [
+     "Британия хочет закончить конфликты",
+     "Украину поддержим сколько нужно",
+     "Зеленский к сделке готов"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "На саммите Большой двадцатки",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 3.6,
+   "soobshcheniya": [
+    "Британия хочет закончить конфликты",
+    "Украину поддержим сколько нужно",
+    "Зеленский к сделке готов"
+   ]
+  }
+ },
+ {
+  "scene": 15,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 3.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 3.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "А потом прозвучало самое вкусное",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 3.0
+   }
+  },
+  "kwargs": {
+   "text": "А потом прозвучало самое вкусное",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 3.0
+  }
+ },
+ {
+  "scene": 20,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 2.1,
+  "anim": 2.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_020.jpg",
+   "author": "Борис Джонсон",
+   "role": "бывший премьер",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
