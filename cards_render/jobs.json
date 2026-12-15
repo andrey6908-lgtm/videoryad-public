@@ -1,0 +1,59 @@
+[
+ {
+  "scene": 38,
+  "view": "nine_cells",
+  "card_view": "nine_cells",
+  "dur": 8.24,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.24,
+   "sobytiya": [
+    "Выход из НАТО",
+    "Рецессия",
+    "Переговоры напрямую",
+    "Возврат Британии"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "term_bar",
+  "card_view": "term_bar",
+  "dur": 9.76,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.76,
+   "title": "БРИТАНИЯ И ЕС",
+   "kadry": [
+    "2026=сегодня",
+    "2037=возврат"
+   ],
+   "value": "0.85",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 12.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "УЖЕ НЕ ТОТ",
+   "accent": "НЕ ТОТ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
