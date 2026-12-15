@@ -64,6 +64,10 @@ OK_SOURCES = {"press_photo", "web_search", "pexels_photo", "pexels_video",
               # cards_cloud) его уже знали, только здесь забыли дописать.
               "local_donor"}
 CARD_PREFIX = "card:"
+# ПЕРВАЯ МИНУТА (его слово 05.12.2026, тест 15.12.2026, разрешение на правку
+# 15.12.2026): секунд от начала, где сцены по 1,5-2,5 с законны; 0 = выключено.
+# Ставится по его слову на конкретный ролик: VIDEORYAD_PERVAYA_MINUTA=60.6
+_PERVAYA_MINUTA = float(os.environ.get("VIDEORYAD_PERVAYA_MINUTA", "0") or 0)
 
 
 def srt_end(path):
@@ -361,8 +365,16 @@ def main():
         if not src.startswith(CARD_PREFIX) and not str(sc.get("source_query", "")).strip():
             bad.append(f"сцена {sc.get('id')}: пустой source_query")
         d = float(sc.get("duration_sec") or 0)
-        if d < 3:
+        _pm_ok = float(sc.get("start_sec") or 0) < _PERVAYA_MINUTA   # первая минута: 1,5-2,5 с — норма
+        if d < 3 and not _pm_ok:
             bad.append(f"сцена {sc.get('id')}: длительность {d:.1f} с — короче трёх секунд")
+        # ПЕРВАЯ МИНУТА — НОЛЬ СТАТИЧНЫХ ФОТО (15.12.2026, его слово, зло: нарезка
+        # фото по 1-3 с = «ускоренное слайд-шоу»). До этой секунды источник —
+        # только наш элемент (card:) или видео; фото с поиска отбивается.
+        if _pm_ok and src in ("press_photo", "web_search", "pexels_photo"):
+            bad.append(f"сцена {sc.get('id')}: первая минута — статичное фото с поиска "
+                       f"({src}) запрещено, только card:<вид> или видео "
+                       f"(эталон: 06-12 Планета — ПЕРВАЯ МИНУТА v1)")
         elif d > 15:
             warn.append(f"сцена {sc.get('id')}: длительность {d:.1f} с — длиннее пятнадцати")
         # ТЕКСТ НЕ ПОМЕЩАЕТСЯ В ЗАЯВЛЕННОЕ ВРЕМЯ = СВАЛКА ОСТАТКА СКРИПТА
@@ -1336,6 +1348,8 @@ def main():
             _da, _ = _konkr_mod.konkretnaya_s_sosedney(_все_тексты, _i - 1)
             if _da:
                 continue                       # конкретика — это другая проверка выше
+            if float(_sc.get("start_sec") or 0) < _PERVAYA_MINUTA:
+                continue                       # первая минута: кадр под имя/место, не карточка
             _src = _sc.get("source")
             _зпр = _sc.get("source_query")
             if not _konkr_mod.poiskovyy(_src):
@@ -1589,6 +1603,8 @@ def main():
             # предыдущая длинная, иначе отодвигаем начало следующей.
             _MINS = 3.5
             for _n in range(len(_st)):
+                if _st[_n] < _PERVAYA_MINUTA:
+                    continue                   # первая минута: короткие сцены законны
                 _nx = _st[_n + 1] if _n + 1 < len(_st) else _end
                 _need = _MINS - (_nx - _st[_n])
                 if _need <= 0:
