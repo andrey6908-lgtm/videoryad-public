@@ -1,0 +1,99 @@
+{
+  "anchor": "top",
+  "1": {
+    "text": {
+      "words": "ДЕНЬГИ НА МИРЕ",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "16": {
+    "text": {
+      "words": "ПРЕДСТАВИТЕЛЬ ЕС",
+      "color": "orange",
+      "pos": "tl",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "24": {
+    "text": {
+      "words": "УДАР ПО ЛЮДЯМ",
+      "color": "white",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "28": {
+    "text": {
+      "words": "НЕ ВСЕ МОЛЧАТ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "29": {
+    "text": {
+      "words": "ПРОТИВ ОГРАНИЧЕНИЙ",
+      "color": "red",
+      "pos": "tl",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "30": {
+    "text": {
+      "words": "СПОРТ БЕЗ ГРАНИЦ",
+      "color": "green",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "40": {
+    "text": {
+      "words": "РЕЦЕССИЯ В КИТАЕ",
+      "color": "white",
+      "pos": "tl",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "46": {
+    "text": {
+      "words": "ЕВРОИНТЕГРАЦИЯ",
+      "color": "yellow",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.4,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
