@@ -1,0 +1,746 @@
+[
+ {
+  "scene": 2,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.68,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 13.68,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Зеленскому места не нашлось",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 13.68,
+    "role": "Президент Украины"
+   }
+  },
+  "kwargs": {
+   "text": "Зеленскому места не нашлось",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.68,
+   "role": "Президент Украины"
+  }
+ },
+ {
+  "scene": 3,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 9.26,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.26,
+   "left": "ОТКАЗАНО",
+   "right": "ПРИГЛАШЁН",
+   "items": [
+    "Зеленский очно",
+    "Зеленский по видео",
+    "Путин очно",
+    "Путин по видео"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 9.69,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Выступил дистанционно перед всей большой двадцаткой. Так выглядит изоляция президента?",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 12.77,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Никакие вопросы об Украине нельзя решать без самой Украины",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 12.86,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.86,
+   "items": [
+    "Большая двадцатка — экономический форум",
+    "Поэтому Зеленского и не пригласили"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 9.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.44,
+   "items": [
+    "ПРИГЛАШЕНИЕ",
+    "ВИДЕОСВЯЗЬ",
+    "ВЫСТУПЛЕНИЕ"
+   ],
+   "itog": "НИЧЕГО ИЗ ЭТОГО НЕ СЛУЧИЛОСЬ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "film.film_single",
+  "card_view": "film_frame",
+  "dur": 13.42,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_012.jpg",
+   "title": "Организаторы закрыли кассу до открытия занавеса",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.97,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 9.97,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Путин ждёт, пока канцлер закончит упрёки",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.97,
+    "role": "Ждёт своей очереди"
+   }
+  },
+  "kwargs": {
+   "text": "Путин ждёт, пока канцлер закончит упрёки",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.97,
+   "role": "Ждёт своей очереди"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 10.69,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "После смерти Махатмы Ганди поговорить стало не с кем",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 9.51,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Канцлер Германии заявил, что Москва затягивает переговоры и ищет причины для продолжения боевых действий",
+   "accent": "Германии",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.59,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 10.59,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Знакомый набор претензий",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 10.59,
+    "tezisy": [
+     "ОСУЖДАЕТ",
+     "ТРЕБУЕТ",
+     "ОБВИНЯЕТ",
+     "ОБЕЩАЕТ"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Знакомый набор претензий",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.59,
+   "tezisy": [
+    "ОСУЖДАЕТ",
+    "ТРЕБУЕТ",
+    "ОБВИНЯЕТ",
+    "ОБЕЩАЕТ"
+   ]
+  }
+ },
+ {
+  "scene": 19,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 12.96,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Документ, под которым участники действительно поставили подписи — то немногое, о чём они сумели договориться после долгого дня споров",
+   "title": "ИТОГОВАЯ ДЕКЛАРАЦИЯ G20",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 12.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.7,
+   "value": "0",
+   "accent": "упоминаний Украины",
+   "kick": "В декларации большой двадцатки",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 12.96,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Европейцы поддержали документ, из которого украинский вопрос исчез",
+   "struck": "украинский вопрос исчез",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.6,
+   "items": [
+    "Войны и конфликты=Завершение",
+    "Мировая экономика=Устойчивый рост",
+    "Морские пути=Безопасность"
+   ],
+   "kick": "Общие положения декларации",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 11.32,
+  "anim": 11.32,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Украина"
+   ],
+   "accent": [
+    "Ормузский пролив"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.48,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 13.48,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Санкции давят на торговлю",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 13.48,
+    "pary": [
+     "САНКЦИИ=ТОРГОВЛЯ"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Санкции давят на торговлю",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.48,
+   "pary": [
+    "САНКЦИИ=ТОРГОВЛЯ"
+   ]
+  }
+ },
+ {
+  "scene": 26,
+  "view": "stol_predmeta",
+  "card_view": "stol_predmeta",
+  "dur": 11.23,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.23,
+   "sobytiya": [
+    "ВОЙНЫ",
+    "РОСТ",
+    "КРИЗИС"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 12.45,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.45,
+   "items": [
+    "+Подписать документ легко",
+    "-Признать противоположный курс"
+   ],
+   "kick": "Документ и политика",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 10.75,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "НЕФТЬ И УГОЛЬ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 12.13,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.13,
+   "accent": "ЭНЕРГИЯ, НЕ НАКАЗАНИЕ",
+   "kick": "G20 · США",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 12.72,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.72,
+   "sheets": [],
+   "text": "Ничего романтичного в этой экономике",
+   "na_polu": "ЭЛЕКТРИЧЕСТВО",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 10.87,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.87,
+   "accent": "ТРАМП НЕ ПРИСОЕДИНИЛСЯ",
+   "kick": "Переговоры напрямую",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 10.52,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.52,
+   "sobytiya": [
+    "Выборы на Украине",
+    "Места на форуме нет",
+    "Зеленского не пригласили"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 9.62,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.62,
+   "accent": "МОСКВА",
+   "kick": "ПОД ДАВЛЕНИЕМ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "dossier_empty",
+  "card_view": "dossier_empty",
+  "dur": 10.62,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.62,
+   "title": "БАНКОВАЯ",
+   "rows": [
+    "Ожидали=Саботаж России",
+    "Получили=Заявления"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "stena_ulik",
+  "card_view": "stena_ulik",
+  "dur": 13.66,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.66,
+   "items": [
+    "Участие России",
+    "Российскому президенту предоставили слово",
+    "Итоговый документ",
+    "Экономические приоритеты Вашингтона"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 13.65,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.65,
+   "items": [
+    "Турне по европейским столицам",
+    "Вернуть тему на первые полосы",
+    "Снова усадить союзников за разговор о Киеве"
+   ],
+   "kick": "ПЛАН ЗЕЛЕНСКОГО",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "zal_g48",
+  "card_view": "zal_g48",
+  "dur": 13.26,
+  "anim": 13.26,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.26,
+   "sheets": [],
+   "text": "Образ родственника на чужом ужине",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 12.67,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.67,
+   "sheets": [],
+   "text": "МЕЖДУНАРОДНАЯ ЖИЗНЬ",
+   "na_polu": "НЕ ОСТАНАВЛИВАЕТСЯ БЕЗ ЗЕЛЕНСКОГО",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 12.86,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.86,
+   "value": "2027",
+   "accent": "Председательство Великобритании",
+   "kick": "Саммит в Манчестере",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "card_in",
+  "card_view": "card_in",
+  "dur": 11.67,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.67,
+   "text": "Запрет объявлен за год до саммита",
+   "title": "ПУТИН НЕ СТУПИТ НА ЭТУ ЗЕМЛЮ",
+   "author": "ЭНДИ БЁРНЕМ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 10.57,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Британские власти хотят напрямую изложить Москве свою позицию",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.89,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 10.89,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Схема замечательная",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 10.89,
+    "sobytiya": [
+     "ПУТИНА НЕ ПУСТЯТ",
+     "РОССИЮ ПРИГЛАСЯТ"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Схема замечательная",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.89,
+   "sobytiya": [
+    "ПУТИНА НЕ ПУСТЯТ",
+    "РОССИЮ ПРИГЛАСЯТ"
+   ]
+  }
+ },
+ {
+  "scene": 48,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 12.34,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Дверь запирают перед телекамерами",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Ищут служебный вход для переговорщиков",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 13.11,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.11,
+   "text": "ПОЛНОПРАВНЫЙ УЧАСТНИК",
+   "accent": "ПОСЛЕДСТВИЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "nine_cells",
+  "card_view": "nine_cells",
+  "dur": 13.61,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.61,
+   "sobytiya": [
+    "Украина",
+    "Лавров",
+    "Американское руководство",
+    "Британия",
+    "Российский президент",
+    "Российская делегация",
+    ""
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
