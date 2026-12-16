@@ -1,0 +1,485 @@
+{
+ "channel": "5 МИНУТ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 11.1,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/МОСТ-ПАТОНА-КИЕВЕ"
+  },
+  {
+   "id": 2,
+   "start_sec": 11.1,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/ТРАМП"
+  },
+  {
+   "id": 3,
+   "start_sec": 21.9,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Владимир Зеленский интервью Reuters Киев 2026"
+  },
+  {
+   "id": 4,
+   "start_sec": 33.6,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ОФИС-ПРЕЗИДЕНТА-УКРАИНЫ",
+   "fx": "torn"
+  },
+  {
+   "id": 5,
+   "start_sec": 44.4,
+   "duration_sec": 14.0,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ЗАЛ-ЗАСЕДАНИЙ-ВЕРХОВНОЙ"
+  },
+  {
+   "id": 6,
+   "start_sec": 58.4,
+   "duration_sec": 14.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский итоговая пресс-конференция год Киев 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 7,
+   "start_sec": 73.2,
+   "duration_sec": 12.6,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "start_sec": 85.8,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/КАПИТОЛИЙ-ВАШИНГТОНЕ-ДНЁМ"
+  },
+  {
+   "id": 9,
+   "start_sec": 97.5,
+   "duration_sec": 11.8,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ФАСАД-ЗДАНИЯ-ВЕРХОВНОЙ",
+   "fx": "mosaic"
+  },
+  {
+   "id": 10,
+   "start_sec": 109.3,
+   "duration_sec": 8.3,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/УНИВЕРСАЛЬНОЕ/ЛЮДИ-ОФИСЕ-МОНИТОРАМИ"
+  },
+  {
+   "id": 11,
+   "start_sec": 117.6,
+   "duration_sec": 12.0,
+   "text": "",
+   "source": "card:slider",
+   "source_query": "карточка «slider» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "slider",
+    "код": "A5",
+    "watermark": "5 МИНУТ",
+    "anim": 12.0
+   }
+  },
+  {
+   "id": 12,
+   "start_sec": 129.6,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/КАБИНЕТ-МИНИСТРОВ-УКРАИНЫ",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 13,
+   "start_sec": 141.9,
+   "duration_sec": 14.3,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Дональд Трамп выступление пресс-конференция 2026",
+   "visual_prompt": "Дональд Трамп выступление пресс-конференция 2026"
+  },
+  {
+   "id": 14,
+   "start_sec": 156.2,
+   "duration_sec": 10.1,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-США/САМОЛЁТ-AIR-FORCE",
+   "fx": "wipe"
+  },
+  {
+   "id": 15,
+   "start_sec": 166.3,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 16,
+   "start_sec": 176.1,
+   "duration_sec": 12.3,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ"
+  },
+  {
+   "id": 17,
+   "start_sec": 188.4,
+   "duration_sec": 11.5,
+   "text": "",
+   "source": "card:piramida",
+   "source_query": "карточка «piramida» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 18,
+   "start_sec": 199.9,
+   "duration_sec": 9.1,
+   "text": "",
+   "source": "card:zal_pol",
+   "source_query": "карточка «zal_pol» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "text": "После войны всё меняется",
+    "na_polu": "ПЕРЕСМОТР"
+   }
+  },
+  {
+   "id": 19,
+   "start_sec": 209.0,
+   "duration_sec": 12.0,
+   "text": "",
+   "source": "card:prolog",
+   "source_query": "карточка «prolog» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 20,
+   "start_sec": 221.0,
+   "duration_sec": 13.0,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/infantmilitario_203222_photo0.jpg",
+   "fx": "raspad"
+  },
+  {
+   "id": 21,
+   "start_sec": 234.0,
+   "duration_sec": 13.5,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 22,
+   "start_sec": 247.5,
+   "duration_sec": 13.7,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "dossier/Media_Post_UA_35743_photo0.jpg",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 23,
+   "start_sec": 261.2,
+   "duration_sec": 14.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Севастополь город вид набережная Крым",
+   "visual_prompt": "Севастополь город вид набережная Крым"
+  },
+  {
+   "id": 24,
+   "start_sec": 276.0,
+   "duration_sec": 13.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "военные корабли Черноморского флота на базе Крым",
+   "fx": "depth",
+   "visual_prompt": "военные корабли Черноморского флота на базе Крым"
+  },
+  {
+   "id": 25,
+   "start_sec": 289.6,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 26,
+   "start_sec": 300.8,
+   "duration_sec": 13.4,
+   "text": "",
+   "source": "card:zal_makety",
+   "source_query": "карточка «zal_makety» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "video": "dossier/OstashkoNews_231249_vid0.mp4",
+    "rows": [
+     "Много ракет",
+     "Удар тяжелее"
+    ],
+    "title": "Сила российской армии",
+    "caption": "Трамп о военном потенциале России",
+    "side": "right"
+   }
+  },
+  {
+   "id": 27,
+   "start_sec": 314.2,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "card:relsy",
+   "source_query": "карточка «relsy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 28,
+   "start_sec": 325.9,
+   "duration_sec": 9.9,
+   "text": "",
+   "source": "card:liniya_do_daty",
+   "source_query": "карточка «liniya_do_daty» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 29,
+   "start_sec": 335.8,
+   "duration_sec": 8.6,
+   "text": "",
+   "source": "card:doc",
+   "source_query": "карточка «doc» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 30,
+   "start_sec": 344.4,
+   "duration_sec": 10.9,
+   "text": "",
+   "source": "card:shkala_vremeni",
+   "source_query": "карточка «shkala_vremeni» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 31,
+   "start_sec": 355.3,
+   "duration_sec": 9.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Валерий Герасимов начальник Генштаба России доклад совещание 2026",
+   "fx": "subscribe2"
+  },
+  {
+   "id": 32,
+   "start_sec": 365.1,
+   "duration_sec": 14.8,
+   "text": "",
+   "source": "card:bars",
+   "source_query": "карточка «bars» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "bars",
+    "код": "A4",
+    "title": "Российские потери",
+    "watermark": "5 МИНУТ",
+    "anim": 14.8
+   }
+  },
+  {
+   "id": 33,
+   "start_sec": 379.9,
+   "duration_sec": 12.5,
+   "text": "",
+   "source": "card:zal_shkala",
+   "source_query": "карточка «zal_shkala» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "text": "Набор продолжается",
+    "value": "392 000",
+    "value_sub": "контрактов за год"
+   }
+  },
+  {
+   "id": 34,
+   "start_sec": 392.4,
+   "duration_sec": 10.4,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "разрушенное здание Донецкая область после обстрела",
+   "fx": "player",
+   "visual_prompt": "разрушенное здание Донецкая область после обстрела"
+  },
+  {
+   "id": 35,
+   "start_sec": 402.8,
+   "duration_sec": 11.3,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский совещание Генеральный штаб планы 2027 год"
+  },
+  {
+   "id": 36,
+   "start_sec": 414.1,
+   "duration_sec": 11.0,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский обращение итоги боевых действий год",
+   "fx": "filmwin"
+  },
+  {
+   "id": 37,
+   "start_sec": 425.1,
+   "duration_sec": 13.3,
+   "text": "",
+   "source": "card:zal_slova",
+   "source_query": "карточка «zal_slova» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "text": "Цели стали заметно скромнее",
+    "na_polu": "ОБОРОНА"
+   }
+  },
+  {
+   "id": 38,
+   "start_sec": 438.4,
+   "duration_sec": 10.7,
+   "text": "",
+   "source": "card:pereskaz",
+   "source_query": "карточка «pereskaz» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 39,
+   "start_sec": 449.1,
+   "duration_sec": 11.0,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 40,
+   "start_sec": 460.1,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 41,
+   "start_sec": 471.3,
+   "duration_sec": 11.7,
+   "text": "",
+   "source": "card:strike",
+   "source_query": "карточка «strike» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 42,
+   "start_sec": 483.0,
+   "duration_sec": 10.3,
+   "text": "",
+   "source": "card:tezisy_nomer",
+   "source_query": "карточка «tezisy_nomer» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 43,
+   "start_sec": 493.3,
+   "duration_sec": 14.1,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 44,
+   "start_sec": 507.4,
+   "duration_sec": 9.5,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Московский Кремль здание внешний вид",
+   "fx": "subscribe2",
+   "visual_prompt": "Московский Кремль здание внешний вид"
+  },
+  {
+   "id": 45,
+   "start_sec": 516.9,
+   "duration_sec": 8.8,
+   "text": "",
+   "source": "card:cheklist",
+   "source_query": "карточка «cheklist» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 46,
+   "start_sec": 525.7,
+   "duration_sec": 13.0,
+   "text": "",
+   "source": "card:paper_typed",
+   "source_query": "карточка «paper_typed» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 47,
+   "start_sec": 538.7,
+   "duration_sec": 11.3,
+   "text": "",
+   "source": "card:silhouette",
+   "source_query": "карточка «silhouette» — кадр рисуется в облаке, фетч не нужен",
+   "card_photo_view": "split"
+  },
+  {
+   "id": 48,
+   "start_sec": 550.0,
+   "duration_sec": 11.8,
+   "text": "",
+   "source": "card:term_bar",
+   "source_query": "карточка «term_bar» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 49,
+   "start_sec": 561.8,
+   "duration_sec": 9.7,
+   "text": "",
+   "source": "card:tribuna",
+   "source_query": "карточка «tribuna» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 50,
+   "start_sec": 571.5,
+   "duration_sec": 13.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский интервью заявление 2026",
+   "fx": "stamps",
+   "visual_prompt": "Владимир Зеленский интервью заявление 2026"
+  },
+  {
+   "id": 51,
+   "start_sec": 585.3,
+   "duration_sec": 8.7,
+   "text": "",
+   "source": "card:karta_region_krupno",
+   "source_query": "карточка «karta_region_krupno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 52,
+   "start_sec": 594.0,
+   "duration_sec": 7.6,
+   "text": "",
+   "source": "card:hronologiya",
+   "source_query": "карточка «hronologiya» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 53,
+   "start_sec": 601.6,
+   "duration_sec": 8.58,
+   "text": "",
+   "source": "card:badge",
+   "source_query": "карточка «badge» — кадр рисуется в облаке, фетч не нужен"
+  }
+ ]
+}
