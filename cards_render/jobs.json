@@ -1,0 +1,25 @@
+[
+ {
+  "scene": 2,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 6.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 6.0,
+   "sobytiya": [
+    "ВЕРХИ",
+    "РУКОВОДИТЕЛИ",
+    "МИНИСТРЫ"
+   ],
+   "kick": "ТЕСТ · ДЕМО P44",
+   "photo": "card_002.jpg",
+   "pod_foto": "СКАЗАЛ САМ",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
