@@ -1,0 +1,101 @@
+{
+ "anchor": "top",
+ "5": {
+  "text": {
+   "words": "ГДЕ ВЗЯТЬ СВОИХ?",
+   "color": "white",
+   "pos": "tc",
+   "style": "mask",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "12": {
+  "text": {
+   "words": "БРОНЬ УРЕЗАНА",
+   "color": "red",
+   "pos": "tl",
+   "style": "mask",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "20": {
+  "text": {
+   "words": "ЛЮДИ НЕ ПРИБЫВАЮТ",
+   "color": "green",
+   "pos": "mc",
+   "style": "mask",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "31": {
+  "text": {
+   "words": "СДАТЬ ГОРОД?",
+   "color": "white",
+   "pos": "tr",
+   "style": "mask_plate",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "35": {
+  "text": {
+   "words": "ЗАПОРОЖЬЕ КРУПНЕЕ",
+   "color": "red",
+   "pos": "ml",
+   "style": "mask_plate",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "46": {
+  "text": {
+   "words": "ВЛАСТЯМ ПЛЕВАТЬ",
+   "color": "green",
+   "pos": "mr",
+   "style": "mask",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "53": {
+  "text": {
+   "words": "50 ТЫСЯЧ СОЛДАТ",
+   "color": "white",
+   "pos": "tc",
+   "style": "mask",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "60": {
+  "text": {
+   "words": "ОТВЕТ НУЖЕН СЕЙЧАС",
+   "color": "red",
+   "pos": "mc",
+   "style": "mask_plate",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "1": {
+  "text": {
+   "words": "МЕРЦ СЧИТАЕТ",
+   "color": "white",
+   "pos": "tc",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ },
+ "21": {
+  "text": {
+   "words": "ТРЕБУЕТ ОПЕРАЦИЮ",
+   "color": "orange",
+   "pos": "ml",
+   "at": 0.5
+  },
+  "sound": "whoosh"
+ }
+}
