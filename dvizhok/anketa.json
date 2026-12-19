@@ -37,14 +37,9 @@
    "material": null,
    "sushchestvitelnye": [
     {
-     "slovo": "мерещится",
-     "tip": "spisok",
-     "title": "Вместо приметы",
-     "punkty": [
-      "Крестное знамение",
-      "Собственное ощущение",
-      "Объяснения для всей страны"
-     ]
+     "slovo": "православным",
+     "tip": "time",
+     "vid": "sekundomer"
     },
     {
      "slovo": "знамение",
