@@ -36,21 +36,35 @@
    "para": 2,
    "insert": 0.0,
    "voice_start": 21.6,
-   "voice_end": 56.1,
+   "voice_end": 33.0,
    "film_start": 21.6,
-   "film_end": 56.1,
-   "dur": 34.5,
+   "film_end": 33.0,
+   "dur": 11.4,
    "first": "Удобный дар. Особенно когда об",
    "repliki": [
-    3,
-    4,
-    5
+    3
    ]
   },
   {
    "id": "04",
    "part": "01",
    "para": 3,
+   "insert": 0.0,
+   "voice_start": 33.0,
+   "voice_end": 56.1,
+   "film_start": 33.0,
+   "film_end": 56.1,
+   "dur": 23.1,
+   "first": "Можно, конечно, долго смотреть",
+   "repliki": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
    "insert": 0.0,
    "voice_start": 56.1,
    "voice_end": 90.0,
@@ -65,9 +79,9 @@
    ]
   },
   {
-   "id": "05",
+   "id": "06",
    "part": "01",
-   "para": 4,
+   "para": 5,
    "insert": 0.0,
    "voice_start": 90.0,
    "voice_end": 124.8,
@@ -82,9 +96,9 @@
    ]
   },
   {
-   "id": "06",
+   "id": "07",
    "part": "01",
-   "para": 5,
+   "para": 6,
    "insert": 0.0,
    "voice_start": 124.8,
    "voice_end": 155.2,
@@ -99,9 +113,9 @@
    ]
   },
   {
-   "id": "07",
+   "id": "08",
    "part": "01",
-   "para": 6,
+   "para": 7,
    "insert": 0.0,
    "voice_start": 155.2,
    "voice_end": 189.0,
@@ -116,9 +130,9 @@
    ]
   },
   {
-   "id": "08",
+   "id": "09",
    "part": "01",
-   "para": 7,
+   "para": 8,
    "insert": 0.0,
    "voice_start": 189.0,
    "voice_end": 220.7,
@@ -133,9 +147,9 @@
    ]
   },
   {
-   "id": "09",
+   "id": "10",
    "part": "01",
-   "para": 8,
+   "para": 9,
    "insert": 0.0,
    "voice_start": 220.7,
    "voice_end": 253.5,
@@ -150,9 +164,9 @@
    ]
   },
   {
-   "id": "10",
+   "id": "11",
    "part": "01",
-   "para": 9,
+   "para": 10,
    "insert": 0.0,
    "voice_start": 253.5,
    "voice_end": 276.6,
@@ -166,9 +180,9 @@
    ]
   },
   {
-   "id": "11",
+   "id": "12",
    "part": "01",
-   "para": 10,
+   "para": 11,
    "insert": 0.0,
    "voice_start": 276.6,
    "voice_end": 303.1,
@@ -182,9 +196,9 @@
    ]
   },
   {
-   "id": "12",
+   "id": "13",
    "part": "01",
-   "para": 11,
+   "para": 12,
    "insert": 0.0,
    "voice_start": 303.1,
    "voice_end": 326.9,
@@ -198,9 +212,9 @@
    ]
   },
   {
-   "id": "13",
+   "id": "14",
    "part": "01",
-   "para": 12,
+   "para": 13,
    "insert": 0.0,
    "voice_start": 326.9,
    "voice_end": 352.0,
@@ -214,9 +228,9 @@
    ]
   },
   {
-   "id": "14",
+   "id": "15",
    "part": "01",
-   "para": 13,
+   "para": 14,
    "insert": 0.0,
    "voice_start": 352.0,
    "voice_end": 636.39,
@@ -229,9 +243,9 @@
    ]
   },
   {
-   "id": "15",
+   "id": "16",
    "part": "01",
-   "para": 14,
+   "para": 15,
    "insert": 0.0,
    "voice_start": 636.39,
    "voice_end": 672.39,
@@ -261,9 +275,9 @@
    ]
   },
   {
-   "id": "16",
+   "id": "17",
    "part": "01",
-   "para": 15,
+   "para": 16,
    "insert": 0.0,
    "voice_start": 672.39,
    "voice_end": 698.39,
