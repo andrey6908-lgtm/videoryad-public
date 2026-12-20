@@ -1,0 +1,523 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.7,
+   "film_start": 0.0,
+   "film_end": 9.7,
+   "dur": 9.7,
+   "first": "Если однажды у вас заберут иму",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.7,
+   "voice_end": 19.1,
+   "film_start": 9.7,
+   "film_end": 19.1,
+   "dur": 9.4,
+   "first": "а отвечать не придётся. Именно",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.1,
+   "voice_end": 30.3,
+   "film_start": 19.1,
+   "film_end": 30.3,
+   "dur": 11.2,
+   "first": "в разговор о собственной безна",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 30.3,
+   "voice_end": 60.9,
+   "film_start": 30.3,
+   "film_end": 60.9,
+   "dur": 30.6,
+   "first": "замороженных российских активо",
+   "repliki": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 60.9,
+   "voice_end": 94.3,
+   "film_start": 60.9,
+   "film_end": 94.3,
+   "dur": 33.4,
+   "first": "правом взять конкретные деньги",
+   "repliki": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 94.3,
+   "voice_end": 128.8,
+   "film_start": 94.3,
+   "film_end": 128.8,
+   "dur": 34.5,
+   "first": "можно спорить о способе его во",
+   "repliki": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 128.8,
+   "voice_end": 160.1,
+   "film_start": 128.8,
+   "film_end": 160.1,
+   "dur": 31.3,
+   "first": "хочет устроить демилитаризован",
+   "repliki": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 160.1,
+   "voice_end": 190.4,
+   "film_start": 160.1,
+   "film_end": 190.4,
+   "dur": 30.3,
+   "first": "будьте любезны поделиться обла",
+   "repliki": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 190.4,
+   "voice_end": 218.6,
+   "film_start": 190.4,
+   "film_end": 218.6,
+   "dur": 28.2,
+   "first": "комитеты и бюджетные рычаги, ч",
+   "repliki": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 218.6,
+   "voice_end": 248.3,
+   "film_start": 218.6,
+   "film_end": 248.3,
+   "dur": 29.7,
+   "first": "которые распределяют деньги, о",
+   "repliki": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 248.3,
+   "voice_end": 278.6,
+   "film_start": 248.3,
+   "film_end": 278.6,
+   "dur": 30.3,
+   "first": "это выступление, но произнесен",
+   "repliki": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 278.6,
+   "voice_end": 312.3,
+   "film_start": 278.6,
+   "film_end": 312.3,
+   "dur": 33.7,
+   "first": "Поддержите видео, подпишитесь ",
+   "repliki": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 312.3,
+   "voice_end": 336.5,
+   "film_start": 312.3,
+   "film_end": 336.5,
+   "dur": 24.2,
+   "first": "зависят от сотрудничества с Пе",
+   "repliki": [
+    31,
+    32
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 336.5,
+   "voice_end": 363.1,
+   "film_start": 336.5,
+   "film_end": 363.1,
+   "dur": 26.6,
+   "first": "и рассуждение министра внезапн",
+   "repliki": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 363.1,
+   "voice_end": 386.5,
+   "film_start": 363.1,
+   "film_end": 386.5,
+   "dur": 23.4,
+   "first": "привилегия помогать вести войн",
+   "repliki": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 386.5,
+   "voice_end": 408.8,
+   "film_start": 386.5,
+   "film_end": 408.8,
+   "dur": 22.3,
+   "first": "прекращает боевые действия, по",
+   "repliki": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 408.8,
+   "voice_end": 434.6,
+   "film_start": 408.8,
+   "film_end": 434.6,
+   "dur": 25.8,
+   "first": "Россию. Западным союзникам Укр",
+   "repliki": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 434.6,
+   "voice_end": 459.5,
+   "film_start": 434.6,
+   "film_end": 459.5,
+   "dur": 24.9,
+   "first": "европейских берегов. На нефтян",
+   "repliki": [
+    41,
+    42
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 459.5,
+   "voice_end": 494.0,
+   "film_start": 459.5,
+   "film_end": 494.0,
+   "dur": 34.5,
+   "first": "что делать с танкером. На бума",
+   "repliki": [
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 494.0,
+   "voice_end": 519.6,
+   "film_start": 494.0,
+   "film_end": 519.6,
+   "dur": 25.6,
+   "first": "с российской страховкой и расш",
+   "repliki": [
+    46,
+    47
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 519.6,
+   "voice_end": 546.1,
+   "film_start": 519.6,
+   "film_end": 546.1,
+   "dur": 26.5,
+   "first": "санкционный список становятся ",
+   "repliki": [
+    48,
+    49
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 546.1,
+   "voice_end": 570.2,
+   "film_start": 546.1,
+   "film_end": 570.2,
+   "dur": 24.1,
+   "first": "включая обычную срочную, и под",
+   "repliki": [
+    50,
+    51
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 570.2,
+   "voice_end": 596.2,
+   "film_start": 570.2,
+   "film_end": 596.2,
+   "dur": 26.0,
+   "first": "В Латвии решили подсказать сос",
+   "repliki": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 596.2,
+   "voice_end": 622.0,
+   "film_start": 596.2,
+   "film_end": 622.0,
+   "dur": 25.8,
+   "first": "считает Смилтенс, быть не долж",
+   "repliki": [
+    54,
+    55
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 622.0,
+   "voice_end": 655.3,
+   "film_start": 622.0,
+   "film_end": 655.3,
+   "dur": 33.3,
+   "first": "только уточнить, на каком язык",
+   "repliki": [
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 655.3,
+   "voice_end": 680.1,
+   "film_start": 655.3,
+   "film_end": 680.1,
+   "dur": 24.8,
+   "first": "МИД Румынии хочет обсудить с е",
+   "repliki": [
+    59,
+    60
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 680.1,
+   "voice_end": 706.8,
+   "film_start": 680.1,
+   "film_end": 706.8,
+   "dur": 26.7,
+   "first": "в Россию девяносто одну с поло",
+   "repliki": [
+    61,
+    62
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 706.8,
+   "voice_end": 733.3,
+   "film_start": 706.8,
+   "film_end": 733.3,
+   "dur": 26.5,
+   "first": "Совместная комиссия собиралась",
+   "repliki": [
+    63,
+    64
+   ]
+  },
+  {
+   "id": "29",
+   "part": "01",
+   "para": 28,
+   "insert": 0.0,
+   "voice_start": 733.3,
+   "voice_end": 756.8,
+   "film_start": 733.3,
+   "film_end": 756.8,
+   "dur": 23.5,
+   "first": "со своей стороны, считает вопр",
+   "repliki": [
+    65,
+    66
+   ]
+  },
+  {
+   "id": "30",
+   "part": "01",
+   "para": 29,
+   "insert": 0.0,
+   "voice_start": 756.8,
+   "voice_end": 781.3,
+   "film_start": 756.8,
+   "film_end": 781.3,
+   "dur": 24.5,
+   "first": "вывезенного золота, а общий ру",
+   "repliki": [
+    67,
+    68
+   ]
+  },
+  {
+   "id": "31",
+   "part": "01",
+   "para": 30,
+   "insert": 0.0,
+   "voice_start": 781.3,
+   "voice_end": 806.5,
+   "film_start": 781.3,
+   "film_end": 806.5,
+   "dur": 25.2,
+   "first": "шестнадцатого года. Финляндии ",
+   "repliki": [
+    69,
+    70
+   ]
+  },
+  {
+   "id": "32",
+   "part": "01",
+   "para": 31,
+   "insert": 0.0,
+   "voice_start": 806.5,
+   "voice_end": 818.61,
+   "film_start": 806.5,
+   "film_end": 818.61,
+   "dur": 12.11,
+   "first": "до какого года все согласны во",
+   "repliki": [
+    71
+   ]
+  }
+ ]
+}
