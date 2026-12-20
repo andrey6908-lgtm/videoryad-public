@@ -1,0 +1,69 @@
+[
+ {
+  "scene": 9,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "Евросоюз",
+    "США",
+    "Украина",
+    "Румыния"
+   ],
+   "mode": "bubble",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.9,
+  "anim": 12.9,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_033.jpg",
+   "rows": [
+    "Сикорский: Китай отвечает за Россию"
+   ],
+   "kick": "по теме",
+   "title": "материал",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.9,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 14.6,
+  "anim": 14.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_039.mp4",
+   "rows": [
+    "роль союзников не названа"
+   ],
+   "kick": "по теме",
+   "title": "материал",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 14.6,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
