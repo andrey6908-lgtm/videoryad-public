@@ -1,0 +1,111 @@
+{
+  "anchor": "top",
+  "5": {
+    "text": {
+      "words": "УДОБНАЯ ШУТКА",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "10": {
+    "text": {
+      "words": "УДОБНОЕ ПРАВОСУДИЕ",
+      "color": "yellow",
+      "pos": "tl",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "14": {
+    "text": {
+      "words": "ОДИННАДЦАТЬ ПОЯСОВ",
+      "color": "red",
+      "pos": "mc",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "25": {
+    "text": {
+      "words": "ОТВЕТНАЯ КАРТА",
+      "color": "green",
+      "pos": "tr",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "35": {
+    "text": {
+      "words": "ЧУЖАЯ ВИНА",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "45": {
+    "text": {
+      "words": "ДОСМОТР ИЗДАЛЕКА",
+      "color": "white",
+      "pos": "mr",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "50": {
+    "text": {
+      "words": "ОТКАЗ В ВИЗЕ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "57": {
+    "text": {
+      "words": "ВЫТЕСНЕНИЕ ЯЗЫКА",
+      "color": "red",
+      "pos": "tl",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "69": {
+    "text": {
+      "words": "ФИНЛЯНДИЯ ЖДЁТ",
+      "color": "green",
+      "pos": "mc",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.3,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
