@@ -1,0 +1,30 @@
+[
+  {
+    "id": 9,
+    "file": "scene_009.jpg",
+    "source": "openverse_lat",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 20,
+    "file": "scene_020.jpg",
+    "source": "openverse_lat",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 35,
+    "file": "scene_035.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 54,
+    "file": "scene_054.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  }
+]
