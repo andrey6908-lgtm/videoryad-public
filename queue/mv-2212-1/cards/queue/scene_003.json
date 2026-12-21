@@ -1,0 +1,23 @@
+{
+ "scene": 3,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 11.6,
+ "anim": 11.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "video": "cards/photo/card_003.mp4",
+  "rows": [
+   "Мэр Славянска Вадим Лях",
+   "призыв к эвакуации 24 декабря"
+  ],
+  "caption": "У Вадима Ляха для жителей Славянска нашлись слова",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 11.6,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

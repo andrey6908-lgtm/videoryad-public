@@ -1,0 +1,23 @@
+{
+ "scene": 54,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 12.48,
+ "anim": 12.48,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "video": "cards/photo/card_054.mp4",
+  "rows": [
+   "обращение к родителям с детьми",
+   "Славянск"
+  ],
+  "caption": "о чём говорил Лях",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 12.48,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

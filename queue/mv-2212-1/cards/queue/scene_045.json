@@ -1,0 +1,27 @@
+{
+ "scene": 45,
+ "view": "sceny.prolog",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 10.99,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "view": "prolog",
+  "seconds": 10.99,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "ГЕНЕРАЛ ФРОЙДИНГ",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 10.99
+  }
+ },
+ "kwargs": {
+  "text": "ГЕНЕРАЛ ФРОЙДИНГ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "dur": 10.99
+ }
+}
