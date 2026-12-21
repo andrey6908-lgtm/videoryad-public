@@ -1,0 +1,18 @@
+{
+ "scene": 42,
+ "view": "zal_pol",
+ "card_view": "zal_pol",
+ "dur": 12.4,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 12.4,
+  "sheets": [],
+  "text": "трогать всю эту компанию",
+  "na_polu": "ОПАСНО",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

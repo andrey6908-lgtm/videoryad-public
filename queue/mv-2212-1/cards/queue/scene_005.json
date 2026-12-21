@@ -1,0 +1,19 @@
+{
+ "scene": 5,
+ "view": "zal_efir",
+ "card_view": "zal_efir",
+ "dur": 9.6,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 9.6,
+  "sheets": [],
+  "text": "въехать в Славянск было непросто",
+  "say": "за неделю стало хуже",
+  "author": "Вадим Лях",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

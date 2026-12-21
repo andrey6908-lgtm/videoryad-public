@@ -1,0 +1,23 @@
+{
+ "scene": 36,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 12.88,
+ "anim": 12.88,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "video": "cards/photo/card_036.mp4",
+  "rows": [
+   "Дмитрий Корчинский",
+   "терпеть коррупционеров ради государственности"
+  ],
+  "caption": "Дмитрий Корчинский объясняет украинцам, кого им терпеть",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 12.88,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
