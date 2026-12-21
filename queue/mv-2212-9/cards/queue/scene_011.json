@@ -1,0 +1,32 @@
+{
+ "scene": 11,
+ "view": "charts.waterfall",
+ "card_view": "waterfall",
+ "dur": 10.19,
+ "anim": 10.19,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "start": {
+   "label": "И всё это на деньги",
+   "value": 1.0
+  },
+  "steps": [
+   {
+    "label": "С ценами на аренду тамошние",
+    "value": 1.0
+   },
+   {
+    "label": "Государственной помощи",
+    "value": 1.0
+   }
+  ],
+  "end": {
+   "label": "ИТОГ"
+  },
+  "title": "И всё это на деньги, с которыми он",
+  "sobytiya": true,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
