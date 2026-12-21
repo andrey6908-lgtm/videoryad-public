@@ -1,0 +1,20 @@
+[
+ {
+  "scene": 13,
+  "view": "qa_scene",
+  "dur": 9.94,
+  "seconds_spent": 21.9
+ },
+ {
+  "scene": 34,
+  "view": "polosy",
+  "dur": 12.5,
+  "seconds_spent": 14.0
+ },
+ {
+  "scene": 50,
+  "view": "zal",
+  "dur": 11.67,
+  "seconds_spent": 33.4
+ }
+]

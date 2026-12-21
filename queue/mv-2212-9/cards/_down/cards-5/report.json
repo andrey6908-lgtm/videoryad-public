@@ -1,0 +1,20 @@
+[
+ {
+  "scene": 8,
+  "view": "otbivka",
+  "dur": 9.9,
+  "seconds_spent": 18.4
+ },
+ {
+  "scene": 26,
+  "view": "tezisy_kartinka",
+  "dur": 11.85,
+  "seconds_spent": 48.9
+ },
+ {
+  "scene": 43,
+  "view": "dok_word",
+  "dur": 12.89,
+  "seconds_spent": 36.9
+ }
+]

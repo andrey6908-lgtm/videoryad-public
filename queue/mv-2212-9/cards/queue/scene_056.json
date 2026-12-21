@@ -1,0 +1,16 @@
+{
+ "scene": 56,
+ "view": "kartochka_naklon",
+ "card_view": "kartochka_naklon",
+ "dur": 12.76,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 12.76,
+  "text": "Генерал может ещё долго считать, чего России не хватает для победы",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "scene": 11,
+  "view": "charts.waterfall",
+  "dur": 10.19,
+  "seconds_spent": 41.8
+ },
+ {
+  "scene": 32,
+  "view": "pull",
+  "dur": 11.36,
+  "seconds_spent": 18.1
+ },
+ {
+  "scene": 47,
+  "view": "zal_shkala",
+  "dur": 11.97,
+  "seconds_spent": 46.1
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "scene": 4,
+  "view": "hronologiya",
+  "dur": 10.62,
+  "seconds_spent": 14.7
+ },
+ {
+  "scene": 17,
+  "view": "sceny.lenta",
+  "dur": 10.48,
+  "seconds_spent": 9.0
+ },
+ {
+  "scene": 37,
+  "view": "sceny.prohod",
+  "dur": 11.43,
+  "seconds_spent": 42.9
+ },
+ {
+  "scene": 56,
+  "view": "kartochka_naklon",
+  "dur": 12.76,
+  "seconds_spent": 47.8
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "scene": 14,
+  "view": "bullets",
+  "dur": 9.62,
+  "seconds_spent": 14.2
+ },
+ {
+  "scene": 36,
+  "view": "marker_serif",
+  "dur": 11.58,
+  "seconds_spent": 19.9
+ },
+ {
+  "scene": 51,
+  "view": "zal_pol",
+  "dur": 11.2,
+  "seconds_spent": 90.8
+ }
+]

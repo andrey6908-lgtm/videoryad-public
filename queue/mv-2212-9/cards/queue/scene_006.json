@@ -1,0 +1,27 @@
+{
+ "scene": 6,
+ "view": "sceny.prolog",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 9.4,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "view": "prolog",
+  "seconds": 9.4,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "ДОМА ЖДУТ ДЕТИ",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.4
+  }
+ },
+ "kwargs": {
+  "text": "ДОМА ЖДУТ ДЕТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "dur": 9.4
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "scene": 47,
+ "view": "zal_shkala",
+ "card_view": "zal_shkala",
+ "dur": 11.97,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 11.97,
+  "sheets": [],
+  "text": "Численность российской армии",
+  "value": "1,5–1,6 млн",
+  "value_sub": "военнослужащих",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

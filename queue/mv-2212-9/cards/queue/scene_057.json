@@ -1,0 +1,18 @@
+{
+ "scene": 57,
+ "view": "zal_slova",
+ "card_view": "zal_slova",
+ "dur": 12.64,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 12.64,
+  "sheets": [],
+  "text": "СКОЛЬКО ЕЩЁ ТЕРПЕТЬ",
+  "na_polu": "РАДИ ГОСУДАРСТВА",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

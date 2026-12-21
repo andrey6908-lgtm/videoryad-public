@@ -1,0 +1,26 @@
+[
+ {
+  "scene": 5,
+  "view": "zal_efir",
+  "dur": 9.87,
+  "seconds_spent": 24.6
+ },
+ {
+  "scene": 18,
+  "view": "duel",
+  "dur": 10.0,
+  "seconds_spent": 16.1
+ },
+ {
+  "scene": 38,
+  "view": "stroki_faktov",
+  "dur": 12.83,
+  "seconds_spent": 20.5
+ },
+ {
+  "scene": 57,
+  "view": "zal_slova",
+  "dur": 12.64,
+  "seconds_spent": 46.2
+ }
+]

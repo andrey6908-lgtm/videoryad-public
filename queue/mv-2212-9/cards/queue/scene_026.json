@@ -1,0 +1,27 @@
+{
+ "scene": 26,
+ "view": "tezisy_kartinka",
+ "card_view": "tezisy_kartinka",
+ "dur": 11.85,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "items": [
+   {
+    "text": "дорога",
+    "photo": ""
+   },
+   {
+    "text": "деньги на дорогу",
+    "photo": ""
+   },
+   {
+    "text": "место, где можно остановиться",
+    "photo": ""
+   }
+  ],
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
