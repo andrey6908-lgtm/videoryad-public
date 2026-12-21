@@ -1,0 +1,16 @@
+{
+ "scene": 50,
+ "view": "kartochka_naklon",
+ "card_view": "kartochka_naklon",
+ "dur": 11.12,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 11.12,
+  "text": "И это он тоже записал в признаки слабости российской армии",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

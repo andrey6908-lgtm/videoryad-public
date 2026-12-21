@@ -1,0 +1,16 @@
+{
+ "scene": 40,
+ "view": "shtamp_kaskad",
+ "card_view": "shtamp_kaskad",
+ "dur": 12.72,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 12.72,
+  "text": "ВОЗМОЖНОСТЬ",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
