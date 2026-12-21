@@ -1,0 +1,397 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 11.56,
+   "film_start": 0.0,
+   "film_end": 11.56,
+   "dur": 11.56,
+   "first": "У Зеленского с украинскими гор",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 11.56,
+   "voice_end": 21.48,
+   "film_start": 11.56,
+   "film_end": 21.48,
+   "dur": 9.92,
+   "first": "которым в Киеве любят говорить",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 21.48,
+   "voice_end": 33.08,
+   "film_start": 21.48,
+   "film_end": 33.08,
+   "dur": 11.6,
+   "first": "смеха. У Вадима Ляха для жител",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 33.08,
+   "voice_end": 62.2,
+   "film_start": 33.08,
+   "film_end": 62.2,
+   "dur": 29.12,
+   "first": "потом лотерея. Вот уж действит",
+   "repliki": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 62.2,
+   "voice_end": 86.87,
+   "film_start": 62.2,
+   "film_end": 86.87,
+   "dur": 24.67,
+   "first": "Именно к родителям, которые ос",
+   "repliki": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 86.87,
+   "voice_end": 119.51,
+   "film_start": 86.87,
+   "film_end": 119.51,
+   "dur": 32.64,
+   "first": "боевых действий дорога опять с",
+   "repliki": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 119.51,
+   "voice_end": 149.224,
+   "film_start": 119.51,
+   "film_end": 149.224,
+   "dur": 29.714,
+   "first": "чем рискуют. И тут уж не надо ",
+   "repliki": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 149.22,
+   "voice_end": 182.1,
+   "film_start": 149.22,
+   "film_end": 182.1,
+   "dur": 32.88,
+   "first": "В Запорожье жительница города ",
+   "repliki": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 182.1,
+   "voice_end": 212.9,
+   "film_start": 182.1,
+   "film_end": 212.9,
+   "dur": 30.8,
+   "first": "Кто им об этом скажет? В Славя",
+   "repliki": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 212.9,
+   "voice_end": 236.39,
+   "film_start": 212.9,
+   "film_end": 236.39,
+   "dur": 23.49,
+   "first": "Жителей собираются забирать из",
+   "repliki": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 236.39,
+   "voice_end": 271.11,
+   "film_start": 236.39,
+   "film_end": 271.11,
+   "dur": 34.72,
+   "first": "подготовку к боям на этом напр",
+   "repliki": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 271.11,
+   "voice_end": 295.477,
+   "film_start": 271.11,
+   "film_end": 295.477,
+   "dur": 24.367,
+   "first": "которому надо вывезти семью, о",
+   "repliki": [
+    26,
+    27
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 295.47,
+   "voice_end": 328.03,
+   "film_start": 295.47,
+   "film_end": 328.03,
+   "dur": 32.56,
+   "first": "Международный комитет Красного",
+   "repliki": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 328.03,
+   "voice_end": 363.348,
+   "film_start": 328.03,
+   "film_end": 363.348,
+   "dur": 35.318,
+   "first": "тысячу. Красный Крест получает",
+   "repliki": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 363.35,
+   "voice_end": 398.47,
+   "film_start": 363.35,
+   "film_end": 398.47,
+   "dur": 35.12,
+   "first": "что человек находится в плену.",
+   "repliki": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 398.47,
+   "voice_end": 424.39,
+   "film_start": 398.47,
+   "film_end": 424.39,
+   "dur": 25.92,
+   "first": "большими неприятностями, чем с",
+   "repliki": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 424.39,
+   "voice_end": 450.12,
+   "film_start": 424.39,
+   "film_end": 450.12,
+   "dur": 25.73,
+   "first": "а денег на аренду у него может",
+   "repliki": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 450.12,
+   "voice_end": 485.64,
+   "film_start": 450.12,
+   "film_end": 485.64,
+   "dur": 35.52,
+   "first": "позволяют наживаться в обмен н",
+   "repliki": [
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 485.64,
+   "voice_end": 520.71,
+   "film_start": 485.64,
+   "film_end": 520.71,
+   "dur": 35.07,
+   "first": "выходит, сохранение государств",
+   "repliki": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 520.71,
+   "voice_end": 546.55,
+   "film_start": 520.71,
+   "film_end": 546.55,
+   "dur": 25.84,
+   "first": "численность армии существенно ",
+   "repliki": [
+    47,
+    48
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 546.55,
+   "voice_end": 581.779,
+   "film_start": 546.55,
+   "film_end": 581.779,
+   "dur": 35.229,
+   "first": "по его словам, раздула военная",
+   "repliki": [
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 581.78,
+   "voice_end": 607.78,
+   "film_start": 581.78,
+   "film_end": 607.78,
+   "dur": 26.0,
+   "first": "Ну что ж, осталось теперь в Ге",
+   "repliki": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 607.78,
+   "voice_end": 633.38,
+   "film_start": 607.78,
+   "film_end": 633.38,
+   "dur": 25.6,
+   "first": "о чём говорил Лях. Ему не надо",
+   "repliki": [
+    54,
+    55
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 633.38,
+   "voice_end": 656.403,
+   "film_start": 633.38,
+   "film_end": 656.403,
+   "dur": 23.023,
+   "first": "чего России не хватает для поб",
+   "repliki": [
+    56,
+    57
+   ]
+  }
+ ]
+}
