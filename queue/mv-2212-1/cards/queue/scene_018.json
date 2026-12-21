@@ -1,0 +1,23 @@
+{
+ "scene": 18,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 9.44,
+ "anim": 9.44,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "video": "cards/photo/card_018.mp4",
+  "rows": [
+   "Собирайте вещи",
+   "рождественское перемирие"
+  ],
+  "caption": "В Славянске Лях хотя бы вышел к людям и назвал дату",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 9.44,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

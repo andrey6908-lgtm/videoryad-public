@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "file": "scene_001.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 17,
+    "file": "scene_017.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 9,
+    "file": "scene_009.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 20,
+    "file": "scene_020.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 23,
+    "file": "scene_023.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 14,
+    "file": "scene_014.jpg",
+    "source": "openverse_lat",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 22,
+    "file": "scene_022.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 39,
+    "file": "scene_039.jpg",
+    "source": "openverse_lat",
+    "status": "ok",
+    "url": ""
+  }
+]

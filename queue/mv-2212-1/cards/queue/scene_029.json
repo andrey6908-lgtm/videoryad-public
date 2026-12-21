@@ -1,0 +1,18 @@
+{
+ "scene": 29,
+ "view": "quote",
+ "card_view": "quote",
+ "dur": 9.44,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Большинство пропавших составляют военнослужащие",
+  "kick": "МККК",
+  "title": "ИНТЕРВЬЮ",
+  "author": "Мирьяна Сполярич Эггер",
+  "source": "Redaktions Netzwerk Deutschland",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

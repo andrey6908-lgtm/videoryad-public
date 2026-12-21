@@ -1,0 +1,24 @@
+[
+  {
+    "id": 15,
+    "file": "scene_015.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 22,
+    "file": null,
+    "source": "press_photo",
+    "status": "FAILED",
+    "url": "",
+    "reason": "водопад press/web не дал годного кадра (сита: клейма, тяжёлый текст, размер, собственный дубль)"
+  },
+  {
+    "id": 41,
+    "file": "scene_041.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  }
+]
