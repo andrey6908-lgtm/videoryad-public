@@ -1,72 +1,231 @@
 [
  {
-  "scene": 5,
-  "view": "sceny.relsy",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 9.6,
-  "channel": "МАТРИЦА ВЛАСТИ",
+  "scene": 3,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.6,
+  "anim": 11.6,
+  "tail_zoom": 0.045,
   "watermark": "МАТРИЦА ВЛАСТИ",
-  "cfg": {
-   "view": "relsy",
-   "seconds": 9.6,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "что и раньше въехать в Славянск было непросто",
-    "channel": "МАТРИЦА ВЛАСТИ",
-    "watermark": "МАТРИЦА ВЛАСТИ",
-    "dur": 9.6,
-    "sobytiya": [
-     "что и раньше въехать в",
-     "За неделю ситуация стала",
-     "По разным оценкам"
-    ],
-    "рол_номер": 1
-   }
-  },
+  "channel": "МАТРИЦА ВЛАСТИ",
   "kwargs": {
-   "text": "что и раньше въехать в Славянск было непросто",
-   "channel": "МАТРИЦА ВЛАСТИ",
-   "watermark": "МАТРИЦА ВЛАСТИ",
-   "dur": 9.6,
-   "sobytiya": [
-    "что и раньше въехать в",
-    "За неделю ситуация стала",
-    "По разным оценкам"
+   "video": "card_003.mp4",
+   "rows": [
+    "Мэр Славянска Вадим Лях",
+    "призыв к эвакуации 24 декабря"
    ],
-   "рол_номер": 1
+   "caption": "У Вадима Ляха для жителей Славянска нашлись слова",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.6,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 9.6,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "kick": "Славянск",
+   "top": {
+    "who": "Раньше",
+    "text": "Въехать в Славянск было непросто",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Теперь",
+    "text": "За неделю ситуация стала хуже",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "forces",
+  "dur": 9.76,
+  "anim": 9.76,
+  "tail_zoom": 0.06,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "kick": "после выезда",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "rows": [
+    {
+     "who": "Семью",
+     "want": "кормить надо"
+    },
+    {
+     "who": "Работу",
+     "want": "искать надо"
+    },
+    {
+     "who": "Аренда",
+     "want": "на деньги из города"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 18,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.44,
+  "anim": 9.44,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "video": "card_018.mp4",
+   "rows": [
+    "Собирайте вещи",
+    "рождественское перемирие"
+   ],
+   "caption": "В Славянске Лях хотя бы вышел к людям и назвал дату",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.44,
+   "watermark": "МАТРИЦА ВЛАСТИ"
   }
  },
  {
   "scene": 29,
-  "view": "sceny.tribuna",
-  "mode": "cli",
-  "script": "sceny_cli.py",
+  "view": "quote",
+  "card_view": "quote",
   "dur": 9.44,
-  "channel": "МАТРИЦА ВЛАСТИ",
+  "anim": 2.6,
+  "tail_zoom": 0.045,
   "watermark": "МАТРИЦА ВЛАСТИ",
-  "cfg": {
-   "view": "tribuna",
-   "seconds": 9.44,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "В списках есть и украинские",
-    "channel": "МАТРИЦА ВЛАСТИ",
-    "watermark": "МАТРИЦА ВЛАСТИ",
-    "dur": 9.44,
-    "role": "президент МККК Мирьяна Сполярич",
-    "рол_номер": 1
-   }
-  },
+  "channel": "МАТРИЦА ВЛАСТИ",
   "kwargs": {
-   "text": "В списках есть и украинские",
+   "text": "Большинство пропавших составляют военнослужащие",
+   "kick": "МККК",
+   "title": "ИНТЕРВЬЮ",
+   "author": "Мирьяна Сполярич Эггер",
+   "source": "Redaktions Netzwerk Deutschland",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.88,
+  "anim": 12.88,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "video": "card_036.mp4",
+   "rows": [
+    "Дмитрий Корчинский",
+    "терпеть коррупционеров ради государственности"
+   ],
+   "caption": "Дмитрий Корчинский объясняет украинцам, кого им терпеть",
    "channel": "МАТРИЦА ВЛАСТИ",
-   "watermark": "МАТРИЦА ВЛАСТИ",
-   "dur": 9.44,
-   "role": "президент МККК Мирьяна Сполярич",
-   "рол_номер": 1
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.88,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 12.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 12.4,
+   "sheets": [],
+   "text": "трогать всю эту компанию",
+   "na_polu": "ОПАСНО",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 11.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "СОХРАНЕНИЕ ГОСУДАРСТВЕННОСТИ",
+   "words": [
+    "КАРМАН",
+    "ЦЕНА"
+   ],
+   "sheets": [
+    "украденные деньги вернули в бюджет",
+    "вы раскачиваете лодку",
+    "сохранение собственного"
+   ],
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 11.44,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.64,
+  "anim": 12.64,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "photo": "card_046.jpg",
+   "rows": [
+    "Кристиан Фройдинг",
+    "будущий генеральный инспектор бундесвера"
+   ],
+   "caption": "выступил в программе Нахгефрагт",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.64,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.48,
+  "anim": 12.48,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "video": "card_054.mp4",
+   "rows": [
+    "обращение к родителям с детьми",
+    "Славянск"
+   ],
+   "caption": "о чём говорил Лях",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.48,
+   "watermark": "МАТРИЦА ВЛАСТИ"
   }
  }
 ]
