@@ -1,0 +1,70 @@
+[
+ {
+  "scene": 2,
+  "view": "charts.map_dist",
+  "card_view": "map_dist",
+  "dur": 9.92,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "points": [
+    {
+     "label": "Славянск",
+     "lat": 48.853,
+     "lon": 37.606,
+     "accent": false
+    },
+    {
+     "label": "Запорожье",
+     "lat": 47.838,
+     "lon": 35.139,
+     "accent": false
+    }
+   ],
+   "kick": "одни и те же разговоры",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "zal_efir",
+  "card_view": "zal_efir",
+  "dur": 9.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.6,
+   "sheets": [],
+   "text": "въехать в Славянск было непросто",
+   "say": "за неделю стало хуже",
+   "author": "Вадим Лях",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 9.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 9.36,
+   "items": [
+    "Помощь переселенцам=не хватает",
+    "Жильё=за свой счёт",
+    "Деньги=то, что успел вывезти"
+   ],
+   "kick": "государственная помощь",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ }
+]
