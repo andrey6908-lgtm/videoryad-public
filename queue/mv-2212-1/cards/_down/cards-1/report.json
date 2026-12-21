@@ -1,0 +1,20 @@
+[
+ {
+  "scene": 4,
+  "view": "marker_serif",
+  "dur": 9.84,
+  "seconds_spent": 14.8
+ },
+ {
+  "scene": 26,
+  "view": "tezisy_kartinka",
+  "dur": 12.4,
+  "seconds_spent": 52.8
+ },
+ {
+  "scene": 43,
+  "view": "tape",
+  "dur": 11.92,
+  "seconds_spent": 27.4
+ }
+]

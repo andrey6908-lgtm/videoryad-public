@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "file": "scene_001.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 17,
+    "file": "scene_017.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  },
+  {
+    "id": 23,
+    "file": null,
+    "source": "press_photo",
+    "status": "FAILED",
+    "url": "",
+    "reason": "водопад press/web не дал годного кадра (сита: клейма, тяжёлый текст, размер, собственный дубль)"
+  },
+  {
+    "id": 46,
+    "file": "scene_046.jpg",
+    "source": "web_search",
+    "status": "ok",
+    "url": ""
+  }
+]

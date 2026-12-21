@@ -1,0 +1,20 @@
+{
+ "scene": 27,
+ "view": "charts.cartogram",
+ "card_view": "map_regions",
+ "dur": 11.97,
+ "anim": 11.97,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "data": [
+   "Донецкая область",
+   "Запорожская область"
+  ],
+  "kick": "счёт идёт на дни",
+  "level": "region",
+  "admin": "Украина",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
