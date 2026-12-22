@@ -232,10 +232,8 @@ def chisla(text):
             unit = _UNIT_OK.get(w[j]) if j < len(w) else None
             if unit in ("год", "года"):
                 is_year = True; unit = ""
-            elif unit is None and j < len(w) and w[j] not in _STOP_UNIT and len(w[j]) > 3 and not w[j].isdigit():
-                unit = w[j]      # следующее слово как единица (речь диктора: «девять новых подлодок» → возьмётся «новых» — приемлемо только если это существительное)
-                if unit.endswith(("ых", "их", "ой", "ый", "ий", "ая", "ое", "ые", "ого", "ому")):
-                    unit = w[j + 1] if j + 1 < len(w) and w[j + 1] not in _STOP_UNIT else None
+            elif unit is None and j + 1 < len(w) and w[j].endswith(("ых", "их", "ой", "ый", "ий", "ая", "ое", "ые", "ого", "ому")):
+                unit = _UNIT_OK.get(w[j + 1])    # «девять новых подлодок» → единица через прилагательное, но только из словаря
             if is_year and 1900 <= val <= 2100:
                 out.append((val, "", "год"))
             elif val >= 2 or (val == 1.5):
@@ -276,13 +274,17 @@ def citaty(text):
     """прямая речь в кавычках: [(текст, кто, роль)] — кто = ближайшая персона/источник перед цитатой"""
     out = []
     for m in re.finditer(r"[«\"„]([^«»\"„“]{25,230})[»\"“]", text):
-        before = text[:m.start()].lower()
+        before = text[:m.start()].lower()[-120:]   # автор — не дальше 120 знаков до кавычки
+        if not re.search(r"сказа|заяви|написа|назва|по словам|отмети|подчеркн|цитат|добави|уверя|счита|предупред|пиш[ею]т|сообщ", before):
+            continue   # нет глагола речи рядом — чья это цитата, текст не говорит; на экран не ставим
         who = None
         best = -1
         for stem, (name, role) in list(PERSONY.items()) + list(ISTOCHNIKI.items()):
-            p = before.rfind(stem)
-            if p > best:
-                best = p; who = (name, role)
+            mm = None
+            for mm in re.finditer(r"\b" + stem, before):
+                pass
+            if mm and mm.start() > best:
+                best = mm.start(); who = (name, role)
         if who is None:
             continue   # цитата без автора на экране — не ставим (смысл важнее картинки)
         out.append((m.group(1).strip(), who[0], who[1]))
@@ -299,8 +301,9 @@ def sobrat(text, dur, lico=None):
             t, who, role = q[0]
             el.append({"vid": "citata", "text": t, "who": who, "role": role})
         elif n:
-            val, unit, kind = n[0]
-            el.append({"vid": "chislo", "val": val, "unit": unit, "kind": kind})
+            for val, unit, kind in n:   # «два города», «26» от разорванного года — не материал; год или ≥3 с единицей
+                if (kind == "год" and 1990 <= val <= 2100) or (kind == "число" and val >= 3 and unit):
+                    el.append({"vid": "chislo", "val": val, "unit": unit, "kind": kind}); break
         elif m:
             lab, country, lon, lat, span = m[0]
             el.append({"vid": "karta", "label": lab, "country": country, "lon": lon, "lat": lat, "span": span})
