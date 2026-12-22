@@ -1,0 +1,65 @@
+[
+ {
+  "scene": 40,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.69,
+  "anim": 11.69,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_040.jpg",
+   "rows": [
+    "Генералы НАТО недовольны американцами"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.692,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.21,
+  "anim": 13.21,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_050.jpg",
+   "rows": [
+    "Киев опасается недооценки Трампа"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.207,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.68,
+  "anim": 10.68,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_060.jpg",
+   "rows": [
+    "Европейские разведки не делятся планами с Вашингтоном"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 10.683,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
