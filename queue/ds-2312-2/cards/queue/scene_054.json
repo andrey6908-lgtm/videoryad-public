@@ -1,0 +1,15 @@
+{
+ "scene": 54,
+ "view": "karta_brifing",
+ "card_view": "karta_brifing",
+ "dur": 12.37,
+ "anim": 12.37,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Всё это требуется не демократам в Конгрессе, а украинской армии",
+  "accent": "Конгрессе",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

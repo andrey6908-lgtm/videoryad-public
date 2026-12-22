@@ -1,0 +1,25 @@
+{
+ "scene": 29,
+ "view": "duel",
+ "card_view": "duel",
+ "dur": 11.4,
+ "anim": 3.2,
+ "tail_zoom": 0.035,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "top": {
+   "who": "",
+   "text": "что Россия потратит поступления на восстановление военного потенциала",
+   "accent": null,
+   "source": ""
+  },
+  "bottom": {
+   "who": "",
+   "text": "Они намерены больше никогда не",
+   "accent": null,
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

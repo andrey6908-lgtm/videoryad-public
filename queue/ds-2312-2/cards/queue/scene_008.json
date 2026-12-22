@@ -1,0 +1,24 @@
+{
+ "scene": 8,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 9.67,
+ "anim": 9.67,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "photo": "cards/photo/card_008.jpg",
+  "rows": [
+   "Россия и Европа — соседи",
+   "вопрос решают заранее"
+  ],
+  "kick": "жизнь рядом",
+  "title": "СОСЕДСТВО",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 9.674,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
