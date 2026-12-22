@@ -50,7 +50,7 @@ class Sloy:
         return seg(self.dur - t, 0, T_OUT)
 
     def layer(self, name, e, t):
-        k = t - T_IN
+        k = t - float(e.get("t_in", T_IN))   # t_in: сцена с переходом (fx) — элемент выходит после него
         if k <= 0:
             return None
         if name == "karta":
@@ -107,7 +107,8 @@ def render(clip, dur, text, out, elements=None, lico=None):
     sl = Sloy(el, dur)
     n = int(round(dur * FPS))
     vf = "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,fps=%d" % (W, H, W, H, FPS)
-    src = subprocess.Popen([ffmpeg(), "-v", "error", "-stream_loop", "-1", "-i", clip, "-t", "%.3f" % (dur + 0.5), "-vf", vf,
+    loop = ["-stream_loop", "-1"] if elements is None else []   # готовый клип сцены не зацикливаем
+    src = subprocess.Popen([ffmpeg(), "-v", "error"] + loop + ["-i", clip, "-t", "%.3f" % (dur + 0.5), "-vf", vf,
                             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, bufsize=10 ** 7)
     dst = subprocess.Popen([ffmpeg(), "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (W, H), "-r", str(FPS),
                             "-i", "-", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", out],
