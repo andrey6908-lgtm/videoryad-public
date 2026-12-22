@@ -1,0 +1,38 @@
+[
+ {
+  "scene": 3,
+  "view": "neon_foto",
+  "card_view": "neon_foto",
+  "mode": "cli",
+  "script": "neon_cli.py",
+  "dur": 10.0,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "spec": {
+    "effects": [
+     "1",
+     "13"
+    ],
+    "box": "700,120,1250,900",
+    "title": "МЕРЦ · ЧЕРТЁЖ",
+    "value": "",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "dur": 10.0
+   },
+   "seconds": 10.0,
+   "kwargs": {
+    "photo": "card_003.jpg",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "dur": 10.0,
+    "watermark": "МАТРИЦА ВЛАСТИ"
+   }
+  },
+  "kwargs": {
+   "photo": "card_003.jpg",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 10.0,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ }
+]
