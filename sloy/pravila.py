@@ -274,17 +274,30 @@ def citaty(text):
     """прямая речь в кавычках: [(текст, кто, роль)] — кто = ближайшая персона/источник перед цитатой"""
     out = []
     for m in re.finditer(r"[«\"„]([^«»\"„“]{25,230})[»\"“]", text):
-        before = text[:m.start()].lower()[-120:]   # автор — не дальше 120 знаков до кавычки
-        if not re.search(r"сказа|заяви|написа|назва|по словам|отмети|подчеркн|цитат|добави|уверя|счита|предупред|пиш[ею]т|сообщ", before):
+        before = text[:m.start()].lower()[-160:]   # автор — не дальше 160 знаков до кавычки
+        vm = None
+        for vm in re.finditer(r"сказа|заяви|написа|назва|по словам|по мнению|отмети|подчеркн|цитат|добави|уверя|счита|предупред|пиш[ею]т|сообщ", before):
+            pass
+        if vm is None:
             continue   # нет глагола речи рядом — чья это цитата, текст не говорит; на экран не ставим
+        # автор = ПОДЛЕЖАЩЕЕ: последнее имя ДО глагола речи («Медведев назвал приход Залужного вместо Зеленского "…"» → Медведев);
+        # «по словам X» / «по мнению X» — первое имя ПОСЛЕ оборота. Ближайшее к кавычке имя — ловушка (мина 22.12, сц. 50).
         who = None
-        best = -1
-        for stem, (name, role) in list(PERSONY.items()) + list(ISTOCHNIKI.items()):
-            mm = None
-            for mm in re.finditer(r"\b" + stem, before):
-                pass
-            if mm and mm.start() > best:
-                best = mm.start(); who = (name, role)
+        kand = list(PERSONY.items()) + list(ISTOCHNIKI.items())
+        if vm.group(0) in ("по словам", "по мнению"):
+            zone = before[vm.end():]; best = 10 ** 9
+            for stem, (name, role) in kand:
+                mm = re.search(r"\b" + stem, zone)
+                if mm and mm.start() < best:
+                    best = mm.start(); who = (name, role)
+        else:
+            zone = before[:vm.start()]; best = -1
+            for stem, (name, role) in kand:
+                mm = None
+                for mm in re.finditer(r"\b" + stem, zone):
+                    pass
+                if mm and mm.start() > best:
+                    best = mm.start(); who = (name, role)
         if who is None:
             continue   # цитата без автора на экране — не ставим (смысл важнее картинки)
         out.append((m.group(1).strip(), who[0], who[1]))
