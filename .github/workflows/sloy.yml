@@ -5,7 +5,7 @@ on:
     inputs:
       ids:
         description: "какие пробы считать (id из sloy/proby.json), списком JSON"
-        default: '["005","071","035","039","002","014","011"]'
+        default: '["002","071","086","020","062","073"]'
   push:
     paths: ["sloy/**"]
 concurrency:
@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        id: ${{ fromJSON(github.event.inputs.ids || '["005","071","035","039","002","014","011"]') }}
+        id: ${{ fromJSON(github.event.inputs.ids || '["002","071","086","020","062","073"]') }}
     steps:
       - uses: actions/checkout@v4
       - name: Библиотеки

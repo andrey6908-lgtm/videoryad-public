@@ -289,7 +289,7 @@ def citaty(text):
     return out
 
 
-def sobrat(text, dur):
+def sobrat(text, dur, lico=None):
     """элементы сцены по правилам: не больше одного крупного (цитата > число > карта) + нижняя треть по первой персоне.
     Короткая сцена (<4 с) — только нижняя треть."""
     el = []
@@ -304,13 +304,16 @@ def sobrat(text, dur):
         elif m:
             lab, country, lon, lat, span = m[0]
             el.append({"vid": "karta", "label": lab, "country": country, "lon": lon, "lat": lat, "span": span})
-    if p and not (el and el[0]["vid"] == "citata"):
-        name, role, stem = p[0]
-        el.append({"vid": "tret", "title": name, "sub": role, "stem": stem})
+    # НИЖНЯЯ ТРЕТЬ — ТОЛЬКО ПО ПРОВЕРЕННОМУ ЛИЦУ В КАДРЕ (его слово 22.12: «если в тексте Сибига, а в кадре Шольц — YouTube
+    # вычислит на раз»). lico — основа персоны, которую kadry/sverit_lico подтвердили в этом клипе; без неё имя не ставим.
+    if lico and p and not (el and el[0]["vid"] == "citata"):
+        for name, role, stem in p:
+            if stem.split("(")[0].rstrip("\\b") == lico or lico in stem:
+                el.append({"vid": "tret", "title": name, "sub": role, "stem": stem}); break
     return el
 
 
 if __name__ == "__main__":
     import json, sys
     for s in json.load(open(sys.argv[1], encoding="utf-8")):
-        print(s["id"], json.dumps(sobrat(s["text"], s["dur"]), ensure_ascii=False))
+        print(s["id"], json.dumps(sobrat(s["text"], s["dur"], s.get("lico")), ensure_ascii=False))

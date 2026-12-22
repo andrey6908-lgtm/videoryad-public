@@ -101,8 +101,8 @@ class Sloy:
         return C.over(base, *layers)
 
 
-def render(clip, dur, text, out, elements=None):
-    el = elements if elements is not None else pravila.sobrat(text, dur)
+def render(clip, dur, text, out, elements=None, lico=None):
+    el = elements if elements is not None else pravila.sobrat(text, dur, lico)
     print("элементы:", json.dumps(el, ensure_ascii=False))
     sl = Sloy(el, dur)
     n = int(round(dur * FPS))
@@ -164,7 +164,7 @@ if __name__ == "__main__":
     if a and a[0] == "proba":
         pr = {p["id"]: p for p in json.load(open(os.path.join(HERE, "proby.json"), encoding="utf-8"))}
         p = pr[a[1]]
-        render(os.path.join(HERE, p["clip"]), p["dur"], p["text"], a[2])
+        render(os.path.join(HERE, p["clip"]), p["dur"], p["text"], a[2], lico=p.get("lico"))
     elif a and a[0] == "clip":
         render(a[1], float(a[2]), a[3], a[4])
     elif a and a[0] == "sheet":
