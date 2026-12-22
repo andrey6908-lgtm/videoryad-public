@@ -1,0 +1,27 @@
+{
+ "scene": 51,
+ "view": "sceny.prolog",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 13.52,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "prolog",
+  "seconds": 13.52,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "В Киеве есть расчёт на демократов",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.52
+  }
+ },
+ "kwargs": {
+  "text": "В Киеве есть расчёт на демократов",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 13.52
+ }
+}
