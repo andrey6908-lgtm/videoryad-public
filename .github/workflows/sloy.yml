@@ -1,0 +1,54 @@
+# СЛОЙ поверх живого кадра — пробы (конвейер МАТРИЦА ВЛАСТИ, 22.12.2026). Публичный репозиторий — минуты не тратятся.
+name: sloy
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "какие пробы считать (id из sloy/proby.json), списком JSON"
+        default: '["026","027","032","035","039","066","077","095"]'
+  push:
+    paths: ["sloy/**"]
+concurrency:
+  group: sloy-${{ github.sha }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(github.event.inputs.ids || '["026","027","032","035","039","066","077","095"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Библиотеки
+        run: pip install --quiet --upgrade numpy pillow imageio-ffmpeg
+      - name: Проба
+        run: |
+          cd sloy
+          time python3 sloy.py proba "${{ matrix.id }}" "$GITHUB_WORKSPACE/sloy_${{ matrix.id }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sloy-${{ matrix.id }}
+          path: sloy_${{ matrix.id }}.mp4
+          retention-days: 1
+  pack:
+    needs: clip
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: clips, merge-multiple: true}
+      - name: Лист
+        run: |
+          pip install --quiet --upgrade numpy pillow imageio-ffmpeg
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          ls -la clips
+          python3 sloy/sloy.py sheet clips clips/sloy_sheet.jpg
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          tag="sloy-${{ github.run_id }}"
+          gh release create "$tag" clips/* -R "${{ github.repository }}" -t "$tag" -n "Слой поверх живого кадра: пробы."
