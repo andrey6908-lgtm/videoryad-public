@@ -1,0 +1,566 @@
+{
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 9.804,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Марко Рубио встреча министров иностранных дел НАТО 2026",
+   "visual_prompt": "Марко Рубио встреча министров иностранных дел НАТО 2026"
+  },
+  {
+   "id": 2,
+   "start_sec": 9.8,
+   "duration_sec": 9.642,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "НАТО совещание представители США Европа 2026",
+   "fx": "slides",
+   "visual_prompt": "НАТО совещание представители США Европа 2026"
+  },
+  {
+   "id": 3,
+   "start_sec": 19.45,
+   "duration_sec": 9.615,
+   "text": "",
+   "source": "card:doc",
+   "source_query": "карточка «doc» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 4,
+   "start_sec": 29.06,
+   "duration_sec": 9.545,
+   "text": "",
+   "source": "card:bullets",
+   "source_query": "карточка «bullets» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "bullets",
+    "lines": [
+     "Кушнер предложил Путину план",
+     "Тема — безопасность всей Европы"
+    ],
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 9.54
+   }
+  },
+  {
+   "id": 5,
+   "start_sec": 38.61,
+   "duration_sec": 9.973,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 6,
+   "start_sec": 48.58,
+   "duration_sec": 9.72,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Зеленский предупредил европейских лидеров о ловушке в переговорах США и России, 2026"
+  },
+  {
+   "id": 7,
+   "start_sec": 58.3,
+   "duration_sec": 9.404,
+   "text": "",
+   "source": "card:relsy",
+   "source_query": "карточка «relsy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "start_sec": 67.7,
+   "duration_sec": 9.674,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/poBSY4nwOya0pDpoKyrro0VBNNq4lWAjU8BAfscvGV5TkWqTBR0D9YhCij64VXlKYy1-MkDmYGFytrCXjuP4FuE3r57f1GBIivElaAGtteKWAeJi8LUC0zc54FoB0xvgoT_N1ckjkwyk3ptw4JkmnOBVegiHJCyzWHPlQLYuG6YtNpGWgIWI3Z9rMW4bLqhI0uM40u3xlQ9YJ4IVciOlYPixSy9iH06cK1isBEDdB5eEnQTAU-QzG2IeQbcxfkYEk4MgXrqQeIS6OHdXvMg6YOJX_qh9tAsAZ-wmxk8-I3tTMr9b65zGG7tTMwBLkctJ4hch2nXorNpeXd2wX9M88g.jpg",
+   "fx": "subscribe",
+   "visual_prompt": "https://cdn4.telesco.pe/file/poBSY4nwOya0pDpoKyrro0VBNNq4lWAjU8BAfscvGV5TkWqTBR0D9YhCij64VXlKYy1-MkDmYGFytrCXjuP4FuE3r57f1GBIivElaAGtteKWAeJi8LUC0zc54FoB0xvgoT_N1ckjkwyk3ptw4JkmnOBVegiHJCyzWHPlQLYuG6YtNpGWgIWI3Z9rMW4bLqhI0uM40u3xlQ9YJ4IVciOlYPixSy9iH06cK1isBEDdB5eEnQTAU-QzG2IeQbcxfkYEk4MgXrqQeIS6OHdXvMg6YOJX_qh9tAsAZ-wmxk8-I3tTMr9b65zGG7tTMwBLkctJ4hch2nXorNpeXd2wX9M88g.jpg"
+  },
+  {
+   "id": 9,
+   "start_sec": 77.38,
+   "duration_sec": 9.74,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/vHEeES4Llgcte536BDa9dBD1yQ0ns96fHkF19q-A2eNVsWaeDaISp239k5aLgqjBz5CJAjJKDzsgG5NXKryGGjm7pYjIPJDt4X6uS9VB8EqB0gcHGr0exT2KHg-np7AQ4bUWmM25jOZ_6B05hYfbwixN-u3CT-SV6TCpSCda89r3Wn9XFz6Jl__lF3OaqyETs5Rdx7PxCqMIg_7ZyCayzshdzIwhEEmLIoDX0LhEX6GaWys9k6defGXEHRwpcTRl8n0Bwcjwzj-w8NIumsSOLPbv9eBI1xxuxsTn6Ng2pETa9ExB6-m8aGvFxeaLros1XC8ZVlnu9rwqjsRkyzq3AA.jpg",
+   "visual_prompt": "https://cdn4.telesco.pe/file/vHEeES4Llgcte536BDa9dBD1yQ0ns96fHkF19q-A2eNVsWaeDaISp239k5aLgqjBz5CJAjJKDzsgG5NXKryGGjm7pYjIPJDt4X6uS9VB8EqB0gcHGr0exT2KHg-np7AQ4bUWmM25jOZ_6B05hYfbwixN-u3CT-SV6TCpSCda89r3Wn9XFz6Jl__lF3OaqyETs5Rdx7PxCqMIg_7ZyCayzshdzIwhEEmLIoDX0LhEX6GaWys9k6defGXEHRwpcTRl8n0Bwcjwzj-w8NIumsSOLPbv9eBI1xxuxsTn6Ng2pETa9ExB6-m8aGvFxeaLros1XC8ZVlnu9rwqjsRkyzq3AA.jpg"
+  },
+  {
+   "id": 10,
+   "start_sec": 87.12,
+   "duration_sec": 9.902,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ПЕРСОНЫ/КУШНЕР",
+   "fx": "mosaic"
+  },
+  {
+   "id": 11,
+   "start_sec": 97.02,
+   "duration_sec": 9.848,
+   "text": "",
+   "source": "card:sortirovka",
+   "source_query": "карточка «sortirovka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 12,
+   "start_sec": 106.87,
+   "duration_sec": 9.715,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "мирное урегулирование Украина переговоры цена 2026",
+   "visual_prompt": "мирное урегулирование Украина переговоры цена 2026"
+  },
+  {
+   "id": 13,
+   "start_sec": 116.58,
+   "duration_sec": 9.935,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "здание Берлемон Брюссель Евросоюз 2026",
+   "visual_prompt": "здание Берлемон Брюссель Евросоюз 2026"
+  },
+  {
+   "id": 14,
+   "start_sec": 126.52,
+   "duration_sec": 9.572,
+   "text": "",
+   "source": "web_search",
+   "source_query": "европейские чиновники обсуждают участие ЕС в переговорах США и России, Брюссель 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 15,
+   "start_sec": 136.09,
+   "duration_sec": 9.966,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Джаред Кушнер сообщил Политико о гарантиях безопасности Украине в интервью, 2026"
+  },
+  {
+   "id": 16,
+   "start_sec": 146.06,
+   "duration_sec": 9.273,
+   "text": "",
+   "source": "card:pereskaz",
+   "source_query": "карточка «pereskaz» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 17,
+   "start_sec": 155.33,
+   "duration_sec": 9.398,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Киев обсуждает обязательства Украины по гарантиям безопасности с европейскими партнёрами и Россией, 2026"
+  },
+  {
+   "id": 18,
+   "start_sec": 164.73,
+   "duration_sec": 9.577,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 19,
+   "start_sec": 174.3,
+   "duration_sec": 9.694,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Бундесвер немецкая армия учения 2026",
+   "visual_prompt": "Бундесвер немецкая армия учения 2026"
+  },
+  {
+   "id": 20,
+   "start_sec": 184.0,
+   "duration_sec": 9.878,
+   "text": "",
+   "source": "card:forces",
+   "source_query": "карточка «forces» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "forces",
+    "lines": [
+     "Критиковать американскую команду",
+     "Отстаивать принятое решение",
+     "Продолжать выбранный курс"
+    ],
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 9.88
+   }
+  },
+  {
+   "id": 21,
+   "start_sec": 193.88,
+   "duration_sec": 9.568,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/S3JMlepkCXzi-V8CnWfmNdXGZl0ryLWIK4tUP_WmAQCAD-cecQFh264TxO94Zz4xZmAiW2l_FaZCfnRI84xy5rbpd5k5KEZCgBWKnMEK3lWn-amyUvqO1mOls9aWBSLLqiVTITpnl7DpM2jseBXAn-Zo3Q88lVkVbpbGyArkEelVAxvCol4av-GSYdirNSPVz5m49uSFJzk1TyQHvieLBwwqJ2pmyrwZmnNK6gNrTIKGnXVDzzXWevEGXY2FMR7cL9BdGLWYdXhNgnCEW2uVnAosRRSv_LonVlOHJtmjGWuPt_SZSRRYZ9SWokmVbeYNvvENL7o9PBNKBKtbxVCInA.jpg"
+  },
+  {
+   "id": 22,
+   "start_sec": 203.44,
+   "duration_sec": 13.597,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Фридрих Мерц заявил об ударах по энергетике Украины и тяжёлой зиме, 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 23,
+   "start_sec": 217.04,
+   "duration_sec": 13.78,
+   "text": "",
+   "source": "card:mehanizm",
+   "source_query": "карточка «mehanizm» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 24,
+   "start_sec": 230.82,
+   "duration_sec": 13.399,
+   "text": "",
+   "source": "card:zal_slova",
+   "source_query": "карточка «zal_slova» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "text": "Украинцам теплее не станет",
+    "na_polu": "ЗИМА"
+   }
+  },
+  {
+   "id": 25,
+   "start_sec": 244.22,
+   "duration_sec": 13.293,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 26,
+   "start_sec": 257.51,
+   "duration_sec": 12.547,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 27,
+   "start_sec": 270.06,
+   "duration_sec": 12.757,
+   "text": "",
+   "source": "card:otbivka",
+   "source_query": "карточка «otbivka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 28,
+   "start_sec": 282.82,
+   "duration_sec": 12.062,
+   "text": "",
+   "source": "card:zal",
+   "source_query": "карточка «zal» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 29,
+   "start_sec": 294.88,
+   "duration_sec": 11.397,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 30,
+   "start_sec": 306.28,
+   "duration_sec": 11.68,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-РОССИЯ/ГАЗОВАЯ-КОМПРЕССОРНАЯ-СТАНЦИЯ"
+  },
+  {
+   "id": 31,
+   "start_sec": 317.96,
+   "duration_sec": 13.38,
+   "text": "",
+   "source": "web_search",
+   "source_query": "новый состав Конгресса США после выборов, Вашингтон, январь 2027",
+   "fx": "vydelenie"
+  },
+  {
+   "id": 32,
+   "start_sec": 331.34,
+   "duration_sec": 13.58,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Дональд Трамп Капитолий Вашингтон политическая борьба 2026"
+  },
+  {
+   "id": 33,
+   "start_sec": 344.92,
+   "duration_sec": 12.77,
+   "text": "",
+   "source": "web_search",
+   "source_query": "руководители разведок европейских союзников США сообщили Уолл Стрит Джорнал о разногласиях с Вашингтоном, 2026",
+   "fx": "raspad"
+  },
+  {
+   "id": 34,
+   "start_sec": 357.69,
+   "duration_sec": 13.617,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/RcCq_tIgBOA8Okx7q5ey51yB2mK7vsFyyLLBKG64eVxuW7Zr9OX6bb3Ka07m7VVD_S_Cgc9pZo3B59yqSKFwXIHujpFKEeu76XY0c2dwDVXV1vQAf-S_7Y2bEW6qdiWN491OCmmXMs4LA3fYbATN4_b_NOKqvyEG6e8ht_E2B2hnxg4w8wtWJExfd45xdYdNxdd1_pYuL1gy_wEIzbYX4_sV1dzthtDxGOEUr5ex53AjTWrtp1Ivd5IQz-4NV35YjGIJg9Ptld6m5-AbhNv1JaWr3IJwQSsaACEtmZJizBoIetGQG8WKpuY3fo23YIisKRRH3FoPd6HQyuz6SN_pAQ.jpg"
+  },
+  {
+   "id": 35,
+   "start_sec": 371.3,
+   "duration_sec": 12.755,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/vzrrv6Auc0nB0w3mgHCl-TZ1d5705m1fdtMpwWy0IMg50iLYW2JOhYiSybGjevnrCfyTi7hzsZCLkXdd5UlmAuQBWiniWleCn2m2MpFIwuH8-je2IjQ9UmqctMdYLMRZ-PPyAUKQnbGl4clR5MU7VC5nyxKbWkU6Vf3wlaGfx03VnzXqffIGVM6Hxq3uxfYOKh_szPMhvsBfFJt5K4j2Iq_C6W9TaIi3O2ODoHyk5LKusAT_9mc6p42SODbSUaXR25S4uZD90HByuaT29BBeYWnReI8soKXymc-6cDnFbutA69inmBZMk1tRkb4b4ljT5WDRyHlVFDDg4iK_zcPVmQ.jpg",
+   "fx": "subscribe",
+   "visual_prompt": "https://cdn4.telesco.pe/file/vzrrv6Auc0nB0w3mgHCl-TZ1d5705m1fdtMpwWy0IMg50iLYW2JOhYiSybGjevnrCfyTi7hzsZCLkXdd5UlmAuQBWiniWleCn2m2MpFIwuH8-je2IjQ9UmqctMdYLMRZ-PPyAUKQnbGl4clR5MU7VC5nyxKbWkU6Vf3wlaGfx03VnzXqffIGVM6Hxq3uxfYOKh_szPMhvsBfFJt5K4j2Iq_C6W9TaIi3O2ODoHyk5LKusAT_9mc6p42SODbSUaXR25S4uZD90HByuaT29BBeYWnReI8soKXymc-6cDnFbutA69inmBZMk1tRkb4b4ljT5WDRyHlVFDDg4iK_zcPVmQ.jpg"
+  },
+  {
+   "id": 36,
+   "start_sec": 384.06,
+   "duration_sec": 12.393,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 37,
+   "start_sec": 396.45,
+   "duration_sec": 10.873,
+   "text": "",
+   "source": "card:map",
+   "source_query": "карточка"
+  },
+  {
+   "id": 38,
+   "start_sec": 407.32,
+   "duration_sec": 10.602,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 39,
+   "start_sec": 417.93,
+   "duration_sec": 12.078,
+   "text": "",
+   "source": "card:dok_word",
+   "source_query": "карточка «dok_word» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 40,
+   "start_sec": 430.0,
+   "duration_sec": 11.692,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 41,
+   "start_sec": 441.69,
+   "duration_sec": 12.91,
+   "text": "",
+   "source": "card:shtamp_lestnica",
+   "source_query": "карточка «shtamp_lestnica» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 42,
+   "start_sec": 454.61,
+   "duration_sec": 11.527,
+   "text": "",
+   "source": "card:zal_pol",
+   "source_query": "карточка «zal_pol» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "text": "Привычные расчёты рушатся",
+    "na_polu": "ЗАВИСИМОСТЬ"
+   }
+  },
+  {
+   "id": 43,
+   "start_sec": 466.13,
+   "duration_sec": 12.419,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗАЛ-ЗАСЕДАНИЙ-НАТО"
+  },
+  {
+   "id": 44,
+   "start_sec": 478.55,
+   "duration_sec": 13.115,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Клаудия Мейджор немецкий специалист по безопасности учения НАТО Балтийское море",
+   "fx": "torn"
+  },
+  {
+   "id": 45,
+   "start_sec": 491.67,
+   "duration_sec": 11.17,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/8b14b86a93.mp4?token=MtY82jew_olsXysnljXPAf5GFRWHAzRMX89stV3_i1C2yRTRzVi76Aoy4dQ83Wnxln0JnvWrl3CjUpNzOoMA6pgRkvaKwkIkyV_uIMbo3nVba2McUkrU-hlnM9aypVV4-duo97ZuAY9ysWcwlyPSO018CQj33q2EWpeSLMuj00XaN1fEyNYpjnyAQBn6pW1bFUGuBmz48kGzyN_o5FIdfxSEUKfQIDIfT_zYUxJrkAlRBvIB-AFRZf5kq6Q0TwiwSZdfgaZYMu-8jxQkWUkWMawjkw9xj8RmFqfqsLAcmhKRpeP4tu3r7DknP9EAHXG5H0TLScFJvhv_eSFxPyIYDg"
+  },
+  {
+   "id": 46,
+   "start_sec": 502.84,
+   "duration_sec": 12.988,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "учения НАТО Балтийское море корабли альянса 2026"
+  },
+  {
+   "id": 47,
+   "start_sec": 515.82,
+   "duration_sec": 12.451,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/BW-2OlxGzirNvEqCfXXAba02pyVedkhNc6z3_bT03FmBDqJlb1fEA-WAgG46US5DzYeyL66IIce4pzmrDcOTOJYh-iizvbSS8FEpSNFqtTdrOFlSfJRZ66FduvrXI1cCJykssK4ZlyFcAg-n6qNILY6Yri7fzAL53KwBkCB3ge7pXwSLOZO4KCqIE2unrT1rp2S_PDbfP217HgUKWIyckf2mfiTvP9JpG3-9CGaYQacK8mHjvRH56qejmmYVfXPMy1AQeHwlweniF-CYm6WM7Spa6wDMfSrbL4NPtuiT2UK_MuWtV1ed_2U5JSjqB2Om4PFjxiHLzaGj35q7vAaFqg.jpg"
+  },
+  {
+   "id": 48,
+   "start_sec": 528.28,
+   "duration_sec": 11.658,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Стив Уиткофф Джаред Кушнер Дональд Трамп Вашингтон 2026",
+   "fx": "subscribe"
+  },
+  {
+   "id": 49,
+   "start_sec": 539.93,
+   "duration_sec": 13.027,
+   "text": "",
+   "source": "card:cheklist",
+   "source_query": "карточка «cheklist» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 50,
+   "start_sec": 552.96,
+   "duration_sec": 13.207,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 51,
+   "start_sec": 566.17,
+   "duration_sec": 13.522,
+   "text": "",
+   "source": "card:prolog",
+   "source_query": "карточка «prolog» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 52,
+   "start_sec": 579.69,
+   "duration_sec": 13.72,
+   "text": "",
+   "source": "card:tezisy_nomer",
+   "source_query": "карточка «tezisy_nomer» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 53,
+   "start_sec": 593.41,
+   "duration_sec": 11.889,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "ЗРК Patriot Starshield военные поставки Украина 2026"
+  },
+  {
+   "id": 54,
+   "start_sec": 605.3,
+   "duration_sec": 12.369,
+   "text": "",
+   "source": "card:karta_brifing",
+   "source_query": "карточка «karta_brifing» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 55,
+   "start_sec": 617.67,
+   "duration_sec": 12.869,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Радослав Сикорский министр иностранных дел Польши интервью 2026"
+  },
+  {
+   "id": 56,
+   "start_sec": 630.54,
+   "duration_sec": 11.765,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "правый берег Днепра Херсон украинское контрнаступление 2022",
+   "fx": "stamps"
+  },
+  {
+   "id": 57,
+   "start_sec": 642.3,
+   "duration_sec": 12.623,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/S99it1uzeqZecrM0Es5kPhDYUukKZ1Srl26aSgMe_GdwubH-VDDP4Kp2TWEVfSu3Lz_-U5l6cQg-Doibou4kOZmJafk2rDNaOZlP9fU3USn9nYudBFRqF4acdH2DTuEF1urksVz8-g727dEL5VrL1xjV4D31-s5wTlKobezwleoQ5jvtiTgZj0EX-ZgrB99su6UO6v8BfTydPTraldzRmJcTh8JipX8GeHsTRBMvMHTzc3OuKe89mNSj3IcQqTUO95S_qnb4FL6FWuvy29lfzQeDSv3GGr-g6-KH5MvS6z4bzvp_FuU1-XrR4WtvPtoTUov3qFsHQVog5UuhD01dvQ.jpg"
+  },
+  {
+   "id": 58,
+   "start_sec": 654.92,
+   "duration_sec": 11.647,
+   "text": "",
+   "source": "card:poster",
+   "source_query": "карточка «poster» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "poster",
+    "код": "A6",
+    "title": "Вину можно распределить справедливо",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 11.65
+   }
+  },
+  {
+   "id": 59,
+   "start_sec": 666.57,
+   "duration_sec": 11.63,
+   "text": "",
+   "source": "card:hronologiya",
+   "source_query": "карточка «hronologiya» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 60,
+   "start_sec": 678.2,
+   "duration_sec": 10.683,
+   "text": "",
+   "source": "card:video_okno",
+   "source_query": "карточка «video_okno» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 61,
+   "start_sec": 688.88,
+   "duration_sec": 12.688,
+   "text": "",
+   "source": "card:repliki",
+   "source_query": "карточка «repliki» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 62,
+   "start_sec": 701.57,
+   "duration_sec": 12.828,
+   "text": "",
+   "source": "card:timeline",
+   "source_query": "карточка «timeline» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "visual_prompt": "",
+   "card": {
+    "kind": "timeline",
+    "lines": [
+     "Планы",
+     "Гарантии своими силами",
+     "Без американцев",
+     "Расчёты ломаются"
+    ],
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 12.83
+   }
+  }
+ ]
+}
