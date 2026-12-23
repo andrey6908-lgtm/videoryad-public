@@ -1,0 +1,584 @@
+[
+ {
+  "scene": 2,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 9.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ОКРУЖЕНИЕ ВЕДЁТ СЕБЯ САМОСТОЯТЕЛЬНО",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "pismo",
+  "card_view": "pismo",
+  "dur": 9.71,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.71,
+   "text": "Лучше быть покровителем, чем под покровительством",
+   "author": "об окружении Зеленского",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.15,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 9.15,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Советники подталкивают к политике",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.15,
+    "role": "окружение"
+   }
+  },
+  "kwargs": {
+   "text": "Советники подталкивают к политике",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.15,
+   "role": "окружение"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 9.47,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.47,
+   "items": [
+    "занимали ключевые должности",
+    "попробуй объясни украинцам"
+   ],
+   "kick": "БЫВШИЕ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "timeline",
+  "dur": 9.68,
+  "anim": 9.68,
+  "tail_zoom": 0.06,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "events": [
+    {
+     "date": "Затем",
+     "text": "План победы"
+    },
+    {
+     "date": "Потом",
+     "text": "Расположение Трампа"
+    },
+    {
+     "date": "Сорок дней",
+     "text": "Принуждение к миру"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 20,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 9.84,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.84,
+   "items": [
+    "Кулеба с 2024 года единственный жизнеспособный план",
+    "держаться",
+    "чем дольше тем лучше"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 9.91,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.91,
+   "sheets": [
+    "который кто то должен погасить",
+    "Иными словами"
+   ],
+   "text": "долг, который кто то должен погасить",
+   "na_polu": "ЗЕЛЕНСКИЙ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.94,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 11.94,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Кто получал контракты?",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.94
+   }
+  },
+  "kwargs": {
+   "text": "Кто получал контракты?",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.94
+  }
+ },
+ {
+  "scene": 26,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 12.28,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Это будет серьёзнее предвыборной конкуренции 2019 года. Залужный рискует задать Зеленскому неудобные вопросы о коррупции",
+   "mark": "конкуренции 2019 года",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 12.27,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.27,
+   "text": "Критики обвиняют Зеленского во лжи и нарисованных соцопросах",
+   "sobytiya": [
+    "ложь",
+    "соцопросы"
+   ],
+   "rows": [
+    "реальна ли поддержка?=только на бумаге"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 12.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.5,
+   "items": [
+    "Зеленский один на один с противниками",
+    "боится за свою шкуру",
+    "есть британский след"
+   ],
+   "kick": "ВЕРСИЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 12.07,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.07,
+   "text": "Британский след в версии Панченко",
+   "kick": "ДМИТРИЕВ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 12.69,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.69,
+   "items": [
+    "СРОК: переговоры Путина и Зеленского",
+    "СРОК: указ о невозможности"
+   ],
+   "itog": "сроков нет",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.69,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 12.69,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "ОТ ОБСУЖДЕНИЯ ДО ДОГОВОРА",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.69,
+    "sobytiya": [
+     "обсуждение условий",
+     "выяснение позиций"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "ОТ ОБСУЖДЕНИЯ ДО ДОГОВОРА",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.69,
+   "sobytiya": [
+    "обсуждение условий",
+    "выяснение позиций"
+   ]
+  }
+ },
+ {
+  "scene": 38,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 12.83,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ПОЛИТИЧЕСКАЯ ПАРАНОЙЯ И СТРАХ ЗА ЖИЗНЬ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 11.83,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ЕРМАК БОЛЬШЕ НЕ ЧЕЛОВЕК ДОВЕРИЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.36,
+  "anim": 12.36,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_047.jpg",
+   "rows": [
+    "Пиар=вместо реальной политики",
+    "Кампании Зеленского=заканчиваются разочарованием"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.359,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "sceny.lenta_foto",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.67,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "lenta_foto",
+   "seconds": 12.67,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "ЭНЕРГЕТИКА УКРАИНЫ: ГОД ЗА ГОДОМ",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.67,
+    "kadry": [
+     {
+      "photo": "card_051.jpg",
+      "god": "2022",
+      "podpis": ""
+     },
+     {
+      "photo": "card_051_2.jpg",
+      "god": "2023",
+      "podpis": ""
+     },
+     {
+      "photo": "card_051_3.jpg",
+      "god": "2024",
+      "podpis": ""
+     }
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "ЭНЕРГЕТИКА УКРАИНЫ: ГОД ЗА ГОДОМ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.67,
+   "kadry": [
+    {
+     "photo": "card_051.jpg",
+     "god": "2022",
+     "podpis": ""
+    },
+    {
+     "photo": "card_051_2.jpg",
+     "god": "2023",
+     "podpis": ""
+    },
+    {
+     "photo": "card_051_3.jpg",
+     "god": "2024",
+     "podpis": ""
+    }
+   ]
+  }
+ },
+ {
+  "scene": 52,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 12.18,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ДЕФИЦИТ КАДРОВ В ЭНЕРГЕТИКЕ: 40%",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "bars",
+  "dur": 12.78,
+  "anim": 12.78,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "СВАРЩИКИ В ТЕПЛОЭНЕРГЕТИКЕ",
+   "caption": "10 человек есть, 15 не хватает",
+   "seconds": 12.78,
+   "bars": [
+    {
+     "label": "РАБОТАЕТ",
+     "value": 0.4,
+     "color": "48BB78"
+    },
+    {
+     "label": "НУЖНО ЕЩЁ",
+     "value": 0.6,
+     "color": "EABD23"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 54,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 12.65,
+  "anim": 12.65,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Потери работников",
+   "photo": "card_054.jpg",
+   "video": "",
+   "caption": "Людей постоянно забирают в армию",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.56,
+  "anim": 12.56,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_058.jpg",
+   "rows": [
+    "Военное производство=бронь от мобилизации",
+    "Гражданский бизнес=не может конкурировать за кадры"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 12.561,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 12.66,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.66,
+   "items": [
+    "8,1 млрд $=второй и третий обзоры программы",
+    "1,6 млрд $=одобрено ещё",
+    "3,9 млрд $=выплачено Киеву всего"
+   ],
+   "kick": "ПРОГРАММА МВФ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 12.45,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Одобрено ещё около миллиарда шестисот миллионов",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Общий объём выплат Киеву по этой программе достиг примерно трёх миллиардов девятисот миллионов долларов",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 12.75,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.75,
+   "text": "КТО ВЕРНЁТ ДОЛГ?",
+   "accent": "ФИЦО",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 11.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.4,
+   "sheets": [
+    "Вместе с властью преемнику достанутся",
+    "И тогда выяснится"
+   ],
+   "text": "С властью придут обязательства",
+   "na_polu": "ОТВЕТСТВЕННОСТЬ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
