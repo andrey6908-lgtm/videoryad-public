@@ -1,0 +1,14 @@
+{
+ "scene": 33,
+ "view": "marker_serif",
+ "card_view": "marker_serif",
+ "dur": 12.69,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "ПУТИН И ЗЕЛЕНСКИЙ НЕ ВСТРЕТЯТСЯ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

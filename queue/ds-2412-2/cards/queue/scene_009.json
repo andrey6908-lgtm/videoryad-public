@@ -1,0 +1,33 @@
+{
+ "scene": 9,
+ "view": "sceny.prohod",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 9.52,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "prohod",
+  "seconds": 9.52,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "СОПЕРНИК СЛАБ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.52,
+   "tezisy": [
+    "решают советники"
+   ]
+  }
+ },
+ "kwargs": {
+  "text": "СОПЕРНИК СЛАБ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 9.52,
+  "tezisy": [
+   "решают советники"
+  ]
+ }
+}
