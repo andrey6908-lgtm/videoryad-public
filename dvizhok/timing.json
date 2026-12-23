@@ -1,0 +1,520 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.86,
+   "film_start": 0.0,
+   "film_end": 9.86,
+   "dur": 9.86,
+   "first": "А ведь Скороход ещё в октябре ",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.86,
+   "voice_end": 19.7,
+   "film_start": 9.86,
+   "film_end": 19.7,
+   "dur": 9.84,
+   "first": "разговоров таких хватало. А во",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.7,
+   "voice_end": 29.642,
+   "film_start": 19.7,
+   "film_end": 29.642,
+   "dur": 9.942,
+   "first": "здесь даже не сама отставка. Ш",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 29.64,
+   "voice_end": 39.352,
+   "film_start": 29.64,
+   "film_end": 39.352,
+   "dur": 9.712,
+   "first": "думает. Речь идёт об очень бли",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 39.35,
+   "voice_end": 68.44,
+   "film_start": 39.35,
+   "film_end": 68.44,
+   "dur": 29.09,
+   "first": "объяснила всю прелесть украинс",
+   "repliki": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 68.44,
+   "voice_end": 96.95,
+   "film_start": 68.44,
+   "film_end": 96.95,
+   "dur": 28.51,
+   "first": "Это, оказывается, многочисленн",
+   "repliki": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 96.95,
+   "voice_end": 125.63,
+   "film_start": 96.95,
+   "film_end": 125.63,
+   "dur": 28.68,
+   "first": "которые сами занимали ключевые",
+   "repliki": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 125.63,
+   "voice_end": 155.18,
+   "film_start": 125.63,
+   "film_end": 155.18,
+   "dur": 29.55,
+   "first": "Только кофе ещё сварить надо. ",
+   "repliki": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 155.18,
+   "voice_end": 184.243,
+   "film_start": 155.18,
+   "film_end": 184.243,
+   "dur": 29.063,
+   "first": "министра, ещё не летали как му",
+   "repliki": [
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 184.24,
+   "voice_end": 213.552,
+   "film_start": 184.24,
+   "film_end": 213.552,
+   "dur": 29.312,
+   "first": "множество всяких кампаний. При",
+   "repliki": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 213.55,
+   "voice_end": 247.504,
+   "film_start": 213.55,
+   "film_end": 247.504,
+   "dur": 33.954,
+   "first": "Когда результата нет, приходит",
+   "repliki": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 247.5,
+   "voice_end": 272.05,
+   "film_start": 247.5,
+   "film_end": 272.05,
+   "dur": 24.55,
+   "first": "это будет серьёзнее предвыборн",
+   "repliki": [
+    26,
+    27
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 272.05,
+   "voice_end": 296.646,
+   "film_start": 272.05,
+   "film_end": 296.646,
+   "dur": 24.596,
+   "first": "с этими цифрами один на один с",
+   "repliki": [
+    28,
+    29
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 296.64,
+   "voice_end": 320.647,
+   "film_start": 296.64,
+   "film_end": 320.647,
+   "dur": 24.007,
+   "first": "замене Зеленского на Залужного",
+   "repliki": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 320.64,
+   "voice_end": 345.454,
+   "film_start": 320.64,
+   "film_end": 345.454,
+   "dur": 24.814,
+   "first": "ошибок там, по словам Дмитриев",
+   "repliki": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 345.46,
+   "voice_end": 370.645,
+   "film_start": 345.46,
+   "film_end": 370.645,
+   "dur": 25.185,
+   "first": "с Владимиром Путиным. А тут те",
+   "repliki": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 370.65,
+   "voice_end": 396.091,
+   "film_start": 370.65,
+   "film_end": 396.091,
+   "dur": 25.441,
+   "first": "Для подписания договоров потре",
+   "repliki": [
+    36,
+    37
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 396.09,
+   "voice_end": 420.75,
+   "film_start": 396.09,
+   "film_end": 420.75,
+   "dur": 24.66,
+   "first": "судя по всему, боится именно т",
+   "repliki": [
+    38,
+    39
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 420.75,
+   "voice_end": 444.502,
+   "film_start": 420.75,
+   "film_end": 444.502,
+   "dur": 23.752,
+   "first": "гарантией этой безопасности. Е",
+   "repliki": [
+    40,
+    41
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 444.51,
+   "voice_end": 480.3,
+   "film_start": 444.51,
+   "film_end": 480.3,
+   "dur": 35.79,
+   "first": "силовиков над теневыми потокам",
+   "repliki": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 480.3,
+   "voice_end": 504.76,
+   "film_start": 480.3,
+   "film_end": 504.76,
+   "dur": 24.46,
+   "first": "Европейские политики преследую",
+   "repliki": [
+    45,
+    46
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 504.76,
+   "voice_end": 528.616,
+   "film_start": 504.76,
+   "film_end": 528.616,
+   "dur": 23.856,
+   "first": "и ту же проблему, подмену реал",
+   "repliki": [
+    47,
+    48
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 528.62,
+   "voice_end": 553.921,
+   "film_start": 528.62,
+   "film_end": 553.921,
+   "dur": 25.301,
+   "first": "А что касается международных г",
+   "repliki": [
+    49,
+    50
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 553.92,
+   "voice_end": 578.771,
+   "film_start": 553.92,
+   "film_end": 578.771,
+   "dur": 24.851,
+   "first": "Напишите в комментариях, как в",
+   "repliki": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 578.77,
+   "voice_end": 604.204,
+   "film_start": 578.77,
+   "film_end": 604.204,
+   "dur": 25.434,
+   "first": "Он привёл конкретный пример. Р",
+   "repliki": [
+    53,
+    54
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 604.2,
+   "voice_end": 628.529,
+   "film_start": 604.2,
+   "film_end": 628.529,
+   "dur": 24.329,
+   "first": "Молодёжь не хотела идти в энер",
+   "repliki": [
+    55,
+    56
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 628.53,
+   "voice_end": 653.011,
+   "film_start": 628.53,
+   "film_end": 653.011,
+   "dur": 24.481,
+   "first": "Депутат Верховной рады Руслан ",
+   "repliki": [
+    57,
+    58
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 653.01,
+   "voice_end": 678.273,
+   "film_start": 653.01,
+   "film_end": 678.273,
+   "dur": 25.263,
+   "first": "энергетике тоже нужны люди. То",
+   "repliki": [
+    59,
+    60
+   ]
+  },
+  {
+   "id": "29",
+   "part": "01",
+   "para": 28,
+   "insert": 0.0,
+   "voice_start": 678.27,
+   "voice_end": 703.371,
+   "film_start": 678.27,
+   "film_end": 703.371,
+   "dur": 25.101,
+   "first": "восьми миллиардов четырёхсот м",
+   "repliki": [
+    61,
+    62
+   ]
+  },
+  {
+   "id": "30",
+   "part": "01",
+   "para": 29,
+   "insert": 0.0,
+   "voice_start": 703.37,
+   "voice_end": 728.493,
+   "film_start": 703.37,
+   "film_end": 728.493,
+   "dur": 25.123,
+   "first": "без дальнейшей реструктуризаци",
+   "repliki": [
+    63,
+    64
+   ]
+  },
+  {
+   "id": "31",
+   "part": "01",
+   "para": 30,
+   "insert": 0.0,
+   "voice_start": 728.49,
+   "voice_end": 753.934,
+   "film_start": 728.49,
+   "film_end": 753.934,
+   "dur": 25.444,
+   "first": "проще. Украина, по его словам,",
+   "repliki": [
+    65,
+    66
+   ]
+  },
+  {
+   "id": "32",
+   "part": "01",
+   "para": 31,
+   "insert": 0.0,
+   "voice_start": 753.93,
+   "voice_end": 777.499,
+   "film_start": 753.93,
+   "film_end": 777.499,
+   "dur": 23.569,
+   "first": "МВФ говорит уже о деньгах, кот",
+   "repliki": [
+    67,
+    68
+   ]
+  }
+ ]
+}
