@@ -169,7 +169,7 @@ def _smooth(path, k=4):
     return out
 
 
-def contour_paths(img, thr=28, scale=2, min_len=70, max_paths=48):
+def contour_paths(img, thr=28, scale=2, min_len=50, max_paths=80):
     """Полилинии контуров фото в координатах 1920×1080, длинные первыми."""
     e = edges_of(img, thr)
     small = e[::scale, ::scale] > 0.45
@@ -186,7 +186,7 @@ def contour_paths(img, thr=28, scale=2, min_len=70, max_paths=48):
 PATHS = contour_paths(PHOTO)
 _RNG = np.random.default_rng(7)
 _OFF = _RNG.random(max(1, len(PATHS)))          # фаза старта каждой дорожки
-_SPD = 260 + 180 * _RNG.random(max(1, len(PATHS)))   # пикселей в секунду
+_SPD = 320 + 200 * _RNG.random(max(1, len(PATHS)))   # пикселей в секунду
 
 
 def _zoom_pt(x, y, t):
@@ -194,7 +194,7 @@ def _zoom_pt(x, y, t):
     return (W / 2 + (x - W / 2) * z, H / 2 + (y - H / 2) * z)
 
 
-def running_lights(t, color=NEON2, tail=170.0, t0=0.0, limit=None):
+def running_lights(t, color=NEON2, tail=260.0, t0=0.0, limit=None):
     """Слой RGBA: по каждому контуру бежит голова с хвостом; t0 — когда дорожки начинают светиться."""
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     for j, (L, p) in enumerate(PATHS[:limit] if limit else PATHS):
@@ -214,11 +214,11 @@ def running_lights(t, color=NEON2, tail=170.0, t0=0.0, limit=None):
             if acc > s_to:
                 break
         for (x0, y0), (x1, y1), a in segs:
-            d.line([(x0, y0), (x1, y1)], fill=(*color, int(40 + 200 * a ** 1.6)), width=max(1, int(1 + 2.4 * a)))
+            d.line([(x0, y0), (x1, y1)], fill=(*color, int(50 + 205 * a ** 1.4)), width=max(2, int(2 + 3.5 * a)))
         if segs:
             (hx, hy) = segs[-1][1]
-            d.ellipse((hx - 4, hy - 4, hx + 4, hy + 4), fill=(255, 255, 255, 240))
-    return glow(lay, 7, 1.5)
+            d.ellipse((hx - 6, hy - 6, hx + 6, hy + 6), fill=(255, 255, 255, 250))
+    return glow(lay, 9, 1.8)
 
 
 def e1(i, t):
@@ -288,7 +288,7 @@ def e13(i, t):
     ne = neon_layer(ph, color=(170, 215, 255), thr=30, alpha=0.6 * k)
     out.alpha_composite(ne)
     if k > 0:
-        out.alpha_composite(running_lights(t, color=(200, 230, 255), tail=140.0, t0=0.6, limit=24))
+        out.alpha_composite(running_lights(t, color=(200, 230, 255), tail=220.0, t0=0.6, limit=40))
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     x0, y0, x1, y1 = box_at(t)
     if k >= 1:
