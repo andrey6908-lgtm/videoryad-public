@@ -1,0 +1,17 @@
+{
+ "scene": 25,
+ "view": "tv_v_komnate",
+ "card_view": "tv_v_komnate",
+ "dur": 11.94,
+ "anim": 11.94,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "title": "Обещание 2019 года",
+  "photo": "cards/photo/card_025.jpg",
+  "video": "",
+  "caption": "Зеленский обещал побороть коррупцию",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "scene": 50,
+ "view": "zal_schetchik",
+ "card_view": "zal_schetchik",
+ "dur": 12.64,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 12.64,
+  "sheets": [],
+  "text": "Что получила Украина взамен?",
+  "value": "12",
+  "value_sub": "лет войны",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
