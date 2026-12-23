@@ -214,10 +214,10 @@ def running_lights(t, color=NEON2, tail=260.0, t0=0.0, limit=None):
             if acc > s_to:
                 break
         for (x0, y0), (x1, y1), a in segs:
-            d.line([(x0, y0), (x1, y1)], fill=(*color, int(50 + 205 * a ** 1.4)), width=max(2, int(2 + 3.5 * a)))
+            d.line([(x0, y0), (x1, y1)], fill=(*color, int(70 + 185 * a ** 1.2)), width=max(2, int(3 + 4 * a)))
         if segs:
             (hx, hy) = segs[-1][1]
-            d.ellipse((hx - 6, hy - 6, hx + 6, hy + 6), fill=(255, 255, 255, 250))
+            d.ellipse((hx - 8, hy - 8, hx + 8, hy + 8), fill=(255, 255, 255, 255))
     return glow(lay, 9, 1.8)
 
 
@@ -226,9 +226,9 @@ def e1(i, t):
     ph = photo_at(t).convert("RGBA")
     k = ease((t - 0.3) / 1.4)
     # фото гаснет до тёмной подложки, но не исчезает: масса предметов читается
-    dim = Image.fromarray((np.asarray(ph.convert("RGB")).astype(np.float32) * (1.0 - 0.72 * k)).astype(np.uint8)).convert("RGBA")
+    dim = Image.fromarray((np.asarray(ph.convert("RGB")).astype(np.float32) * (1.0 - 0.5 * k)).astype(np.uint8)).convert("RGBA")
     dark = dark_base()
-    dark = Image.blend(dim, dark, 0.35 * k)
+    dark = Image.blend(dim, dark, 0.22 * k)
     dark.alpha_composite(neon_layer(ph, alpha=0.55))       # статичный каркас — приглушён, главное — бегущий свет
     R = k * math.hypot(W, H) * 0.72
     mask = Image.new("L", (W, H), 0)
