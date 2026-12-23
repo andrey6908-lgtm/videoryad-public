@@ -1,0 +1,28 @@
+{
+ "scene": 53,
+ "view": "charts.slope",
+ "card_view": "slope",
+ "dur": 12.78,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "items": [
+   {
+    "label": "работники теплоэнергетики",
+    "from": 10.0,
+    "to": 15.0
+   },
+   {
+    "label": "дефицит кадров",
+    "from": 40.0,
+    "to": 55.0
+   }
+  ],
+  "left_label": "ЕСТЬ",
+  "right_label": "НУЖНО",
+  "source": "Юрий Корольчук",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
