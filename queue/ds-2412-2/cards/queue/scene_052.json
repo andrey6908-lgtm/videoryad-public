@@ -1,0 +1,35 @@
+{
+ "scene": 52,
+ "view": "neon_foto",
+ "card_view": "neon_foto",
+ "mode": "cli",
+ "script": "neon_cli.py",
+ "dur": 12.18,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "spec": {
+   "effects": [
+    "1"
+   ],
+   "box": "",
+   "title": "ДЕФИЦИТ КАДРОВ 40%",
+   "value": "",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.18
+  },
+  "seconds": 12.18,
+  "kwargs": {
+   "photo": "cards/photo/card_052.jpg",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.18,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ "kwargs": {
+  "photo": "cards/photo/card_052.jpg",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 12.18,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

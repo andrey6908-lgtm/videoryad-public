@@ -1,0 +1,26 @@
+{
+ "scene": 18,
+ "view": "film.film_strip",
+ "card_view": "film",
+ "dur": 9.8,
+ "anim": 9.8,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "shots": [
+   "cards/photo/card_018.jpg",
+   "cards/photo/card_018_2.jpg",
+   "cards/photo/card_018_3.jpg",
+   "cards/photo/card_018_4.jpg"
+  ],
+  "title": "КУЛЕБА",
+  "captions": [
+   "Совет-Министров-По",
+   "Совет-Министров-По",
+   "Совет-Министров-По",
+   "Здание-Министерств"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "scene": 51,
+ "view": "sceny.lenta_foto",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 12.67,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "lenta_foto",
+  "seconds": 12.67,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "ЭНЕРГЕТИКА УКРАИНЫ: ГОД ЗА ГОДОМ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.67,
+   "kadry": [
+    {
+     "photo": "cards/photo/card_051.jpg",
+     "god": "2022",
+     "podpis": ""
+    },
+    {
+     "photo": "cards/photo/card_051_2.jpg",
+     "god": "2023",
+     "podpis": ""
+    },
+    {
+     "photo": "cards/photo/card_051_3.jpg",
+     "god": "2024",
+     "podpis": ""
+    }
+   ]
+  }
+ },
+ "kwargs": {
+  "text": "ЭНЕРГЕТИКА УКРАИНЫ: ГОД ЗА ГОДОМ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 12.67,
+  "kadry": [
+   {
+    "photo": "cards/photo/card_051.jpg",
+    "god": "2022",
+    "podpis": ""
+   },
+   {
+    "photo": "cards/photo/card_051_2.jpg",
+    "god": "2023",
+    "podpis": ""
+   },
+   {
+    "photo": "cards/photo/card_051_3.jpg",
+    "god": "2024",
+    "podpis": ""
+   }
+  ]
+ }
+}

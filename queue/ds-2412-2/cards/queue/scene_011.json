@@ -1,0 +1,15 @@
+{
+ "scene": 11,
+ "view": "split",
+ "card_view": "split",
+ "dur": 9.47,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "БЫВШИЙ МИНИСТР И БЫВШИЙ ГЛАВКОМ НИЧЕГО НЕ ПОНИМАЮТ",
+  "photo": "cards/photo/card_011.jpg",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
