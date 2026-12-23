@@ -1,0 +1,60 @@
+# ПРОБА НОВЫХ ПЕРЕХОДОВ (23.12.2026): каждый приём fx_trans6.py — клип 4 с на двух кадрах из sloy/src, 1080p и превью 480p,
+# плюс лист кадров по секундам. Запуск руками: gh workflow run fx-proba.yml [-f kinds='["marker","kub"]']
+name: fx-proba
+on:
+  workflow_dispatch:
+    inputs:
+      kinds:
+        description: "какие приёмы считать, списком JSON"
+        default: '["marker","tablo","kub","zum","lupa","razrez"]'
+      module:
+        description: "модуль переходов"
+        default: "fx_trans6.py"
+concurrency:
+  group: fx-proba-${{ github.sha }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: ${{ fromJSON(github.event.inputs.kinds || '["marker","tablo","kub","zum","lupa","razrez"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Библиотеки
+        run: |
+          pip install --quiet --upgrade pillow
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+      - name: Кадры и проба
+        run: |
+          ffmpeg -v error -y -ss 2 -i sloy/src/zelenskiy_02.mp4 -frames:v 1 A.jpg
+          ffmpeg -v error -y -ss 3 -i sloy/src/trump_02.mp4 -frames:v 1 B.jpg
+          time python3 assembler/template/${{ github.event.inputs.module || 'fx_trans6.py' }} A.jpg B.jpg "fx6_${{ matrix.kind }}.mp4" \
+              --kind "${{ matrix.kind }}" --seconds 4 --channel "МАТРИЦА ВЛАСТИ"
+          ffmpeg -v error -y -i "fx6_${{ matrix.kind }}.mp4" -vf scale=854:480 -c:v libx264 -crf 26 -preset veryfast -pix_fmt yuv420p -an "fx6_${{ matrix.kind }}_480.mp4"
+          # лист: 8 кадров через каждые 0,2 с первых 1,6 с
+          mkdir -p sheet
+          for i in 0 1 2 3 4 5 6 7; do t=$(python3 -c "print($i*0.2)"); ffmpeg -v error -y -ss $t -i "fx6_${{ matrix.kind }}.mp4" -frames:v 1 -vf scale=480:270 sheet/f_$i.jpg; done
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+          import os
+          ims=[Image.open("sheet/f_%d.jpg"%i) for i in range(8)]
+          out=Image.new("RGB",(480*4+30,270*2+60),(20,20,24))
+          d=ImageDraw.Draw(out); d.text((10,8),"${{ matrix.kind }}  —  0.0 / 0.2 / 0.4 ... 1.4 с",fill=(255,212,0))
+          for i,im in enumerate(ims):
+              out.paste(im,(6+(i%4)*(480+6),30+(i//4)*(270+6)))
+          out.save("sheet_${{ matrix.kind }}.jpg",quality=88)
+          PY
+          ls -la fx6_* sheet_*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fx6-${{ matrix.kind }}
+          path: |
+            fx6_${{ matrix.kind }}.mp4
+            fx6_${{ matrix.kind }}_480.mp4
+            sheet_${{ matrix.kind }}.jpg
+          retention-days: 2
