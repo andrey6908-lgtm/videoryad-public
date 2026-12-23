@@ -1,0 +1,20 @@
+{
+ "scene": 29,
+ "view": "charts.cartogram",
+ "card_view": "map",
+ "dur": 12.09,
+ "anim": 12.09,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "data": [
+   "Киев",
+   "Вашингтон"
+  ],
+  "accent": [
+   "Киев"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
