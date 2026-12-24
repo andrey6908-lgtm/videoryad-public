@@ -1,0 +1,24 @@
+{
+ "scene": 23,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 10.72,
+ "anim": 10.72,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "video": "cards/photo/card_023.mp4",
+  "rows": [
+   "сооснователь — Денис Штилерман",
+   "интервью — Дмитрию Гордону"
+  ],
+  "title": "Fire Point",
+  "caption": "Денис Штилерман о производстве ракет и дронов",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 10.72,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
