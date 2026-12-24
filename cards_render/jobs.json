@@ -1,0 +1,19 @@
+[
+ {
+  "scene": 33,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 11.47,
+  "anim": 11.47,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Поворот разговора",
+   "photo": "card_033.jpg",
+   "video": "",
+   "caption": "Тема вышла за пределы новых ракет",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
