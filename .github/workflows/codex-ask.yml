@@ -1,0 +1,89 @@
+# CODEX В ОБЛАКЕ (24.12.2026, его решение: «перенести вызовы Codex целиком в GitHub Actions — ПК не трогать»).
+# Клиент (news-video/cloud/codex_cloud.sh) кладёт задание в queue-codex/<id>/ (zadanie.txt, attach/, imgs/, meta.json),
+# запускает этот workflow; здесь ставится codex-cli, авторизация берётся из секрета (CODEX_AUTH_MAIN / CODEX_AUTH_EVA —
+# base64 auth.json), правила — codex/AGENTS.md из репо. Ответ (otvet.raw, rc.txt) + обновлённый auth.json (зашифрован
+# ключом CODEX_RT_KEY — репо публичный, артефакт виден) уходят артефактом codex-<id>; папка задания из репо снимается.
+name: codex-ask
+run-name: "codex ${{ inputs.id }} (${{ inputs.account }})"
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "папка задания в queue-codex/"
+        required: true
+      account:
+        description: "main | eva"
+        default: "main"
+      timeout:
+        description: "секунд на codex exec"
+        default: "900"
+concurrency:
+  group: codex-${{ inputs.account }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: codex-cli
+        run: npm install -g @openai/codex@0.155.1 >/dev/null 2>&1 && codex --version
+      - name: Авторизация и правила
+        env:
+          AUTH_MAIN: ${{ secrets.CODEX_AUTH_MAIN }}
+          AUTH_EVA: ${{ secrets.CODEX_AUTH_EVA }}
+          ACC: ${{ inputs.account }}
+        run: |
+          set -e
+          mkdir -p ~/.codex
+          if [ "$ACC" = "eva" ]; then printf '%s' "$AUTH_EVA" | base64 -d > ~/.codex/auth.json; else printf '%s' "$AUTH_MAIN" | base64 -d > ~/.codex/auth.json; fi
+          chmod 600 ~/.codex/auth.json
+          [ -f codex/AGENTS.md ] && cp codex/AGENTS.md ~/.codex/AGENTS.md
+          [ -f codex/config.toml ] && cp codex/config.toml ~/.codex/config.toml
+          test -s ~/.codex/auth.json
+      - name: codex exec
+        env:
+          ID: ${{ inputs.id }}
+          TMO: ${{ inputs.timeout }}
+        run: |
+          set +e
+          D="queue-codex/$ID"
+          test -s "$D/zadanie.txt" || { echo "нет задания $D/zadanie.txt"; echo 2 > "$D/rc.txt"; exit 0; }
+          imgs=""
+          if [ -d "$D/imgs" ]; then for f in "$D"/imgs/*; do [ -f "$f" ] && imgs="$imgs -i $PWD/$f"; done; fi
+          cd "$D"
+          [ -d attach ] && cp -f attach/* . 2>/dev/null || true
+          timeout "${TMO:-900}" codex exec --skip-git-repo-check $imgs - < zadanie.txt > otvet.raw 2>&1
+          echo $? > rc.txt
+          echo "rc=$(cat rc.txt), ответ $(wc -c < otvet.raw) байт"
+      - name: Упаковать ответ
+        env:
+          ID: ${{ inputs.id }}
+          RT_KEY: ${{ secrets.CODEX_RT_KEY }}
+        run: |
+          set -e
+          mkdir -p out
+          cp "queue-codex/$ID/otvet.raw" out/ 2>/dev/null || : > out/otvet.raw
+          cp "queue-codex/$ID/rc.txt" out/ 2>/dev/null || echo 1 > out/rc.txt
+          # обновлённая авторизация (codex мог обновить токены) — назад, зашифрованной
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in ~/.codex/auth.json -out out/auth.enc -pass env:RT_KEY
+          rm -f ~/.codex/auth.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: codex-${{ inputs.id }}
+          path: out/
+          retention-days: 2
+      - name: Снять задание из репо
+        if: always()
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          git config user.name codex-bot; git config user.email codex-bot@users.noreply.github.com
+          git rm -rq "queue-codex/$ID" 2>/dev/null || true
+          git commit -qm "codex: задание $ID выполнено" 2>/dev/null || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
