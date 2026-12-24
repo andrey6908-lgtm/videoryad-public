@@ -1,0 +1,381 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.24,
+   "film_start": 0.0,
+   "film_end": 9.24,
+   "dur": 9.24,
+   "first": "А партизанское движение на Укр",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.24,
+   "voice_end": 19.24,
+   "film_start": 9.24,
+   "film_end": 19.24,
+   "dur": 10.0,
+   "first": "спецслужбы, охрана, всё по выс",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.24,
+   "voice_end": 30.6,
+   "film_start": 19.24,
+   "film_end": 30.6,
+   "dur": 11.36,
+   "first": "вопрос возникает уже второй ра",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 30.6,
+   "voice_end": 63.72,
+   "film_start": 30.6,
+   "film_end": 63.72,
+   "dur": 33.12,
+   "first": "Начальник отдела собственной б",
+   "repliki": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 63.72,
+   "voice_end": 96.96,
+   "film_start": 63.72,
+   "film_end": 96.96,
+   "dur": 33.24,
+   "first": "двенадцать дней до этого, по с",
+   "repliki": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 96.96,
+   "voice_end": 128.08,
+   "film_start": 96.96,
+   "film_end": 128.08,
+   "dur": 31.12,
+   "first": "происшествиями? Одно из объясн",
+   "repliki": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 128.08,
+   "voice_end": 159.8,
+   "film_start": 128.08,
+   "film_end": 159.8,
+   "dur": 31.72,
+   "first": "стране начинают обсуждать безо",
+   "repliki": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 159.8,
+   "voice_end": 189.72,
+   "film_start": 159.8,
+   "film_end": 189.72,
+   "dur": 29.92,
+   "first": "человека, который непосредстве",
+   "repliki": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 189.72,
+   "voice_end": 222.326,
+   "film_start": 189.72,
+   "film_end": 222.326,
+   "dur": 32.606,
+   "first": "Обстоятельства его гибели подр",
+   "repliki": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 222.32,
+   "voice_end": 256.72,
+   "film_start": 222.32,
+   "film_end": 256.72,
+   "dur": 34.4,
+   "first": "и к мерам противодействия СБУ.",
+   "repliki": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 256.72,
+   "voice_end": 290.85,
+   "film_start": 256.72,
+   "film_end": 290.85,
+   "dur": 34.13,
+   "first": "метров подземных производствен",
+   "repliki": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 290.85,
+   "voice_end": 315.89,
+   "film_start": 290.85,
+   "film_end": 315.89,
+   "dur": 25.04,
+   "first": "прибавилось ли оно к числу дей",
+   "repliki": [
+    28,
+    29
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 315.89,
+   "voice_end": 351.57,
+   "film_start": 315.89,
+   "film_end": 351.57,
+   "dur": 35.68,
+   "first": "направить на увеличение выпуск",
+   "repliki": [
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 351.57,
+   "voice_end": 375.44,
+   "film_start": 351.57,
+   "film_end": 375.44,
+   "dur": 23.87,
+   "first": "Но человек решил поговорить ещ",
+   "repliki": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 375.44,
+   "voice_end": 411.44,
+   "film_start": 375.44,
+   "film_end": 411.44,
+   "dur": 36.0,
+   "first": "партнёры примут нужное решение",
+   "repliki": [
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 411.44,
+   "voice_end": 438.447,
+   "film_start": 411.44,
+   "film_end": 438.447,
+   "dur": 27.007,
+   "first": "как вы понимаете это заявление",
+   "repliki": [
+    38,
+    39
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 438.45,
+   "voice_end": 473.97,
+   "film_start": 438.45,
+   "film_end": 473.97,
+   "dur": 35.52,
+   "first": "Если исходить из его слов, то ",
+   "repliki": [
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 473.97,
+   "voice_end": 500.29,
+   "film_start": 473.97,
+   "film_end": 500.29,
+   "dur": 26.32,
+   "first": "Украине, говорит, нужен длител",
+   "repliki": [
+    43,
+    44
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 500.29,
+   "voice_end": 535.86,
+   "film_start": 500.29,
+   "film_end": 535.86,
+   "dur": 35.57,
+   "first": "телефонной трубкой. С одной ст",
+   "repliki": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 535.86,
+   "voice_end": 560.9,
+   "film_start": 535.86,
+   "film_end": 560.9,
+   "dur": 25.04,
+   "first": "рассчитывает на решение западн",
+   "repliki": [
+    48,
+    49
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 560.9,
+   "voice_end": 585.326,
+   "film_start": 560.9,
+   "film_end": 585.326,
+   "dur": 24.426,
+   "first": "объясняет, почему само прекращ",
+   "repliki": [
+    50,
+    51
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 585.32,
+   "voice_end": 608.28,
+   "film_start": 585.32,
+   "film_end": 608.28,
+   "dur": 22.96,
+   "first": "настолько велики, что прямого ",
+   "repliki": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 608.28,
+   "voice_end": 633.24,
+   "film_start": 608.28,
+   "film_end": 633.24,
+   "dur": 24.96,
+   "first": "Что сочтёт достаточным украинс",
+   "repliki": [
+    54,
+    55
+   ]
+  }
+ ]
+}
