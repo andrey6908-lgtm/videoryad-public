@@ -1,0 +1,75 @@
+{
+ "1": {
+  "text": {
+   "words": "ПАРТИЗАНЫ В КИЕВЕ",
+   "pos": "tc",
+   "color": "white",
+   "sound": "pop"
+  }
+ },
+ "3": {
+  "text": {
+   "words": "ВЗРЫВ АВТОМОБИЛЯ",
+   "pos": "tl",
+   "color": "yellow",
+   "sound": "pop"
+  }
+ },
+ "4": {
+  "text": {
+   "words": "ШЕФ БЕЗОПАСНОСТИ",
+   "pos": "mc",
+   "color": "red",
+   "sound": "pop"
+  }
+ },
+ "11": {
+  "text": {
+   "words": "НЕПРИЯТНЫЙ ВОПРОС",
+   "pos": "tr",
+   "color": "green",
+   "sound": "pop"
+  }
+ },
+ "17": {
+  "text": {
+   "words": "ПОЗЫВНОЙ ЛЕШИЙ",
+   "pos": "ml",
+   "color": "orange",
+   "sound": "pop"
+  }
+ },
+ "34": {
+  "text": {
+   "words": "ТРИ ГОДА",
+   "pos": "tc",
+   "color": "yellow",
+   "sound": "pop"
+  }
+ },
+ "39": {
+  "text": {
+   "words": "ИНТЕРЕС ФАБРИКАНТА",
+   "pos": "tl",
+   "color": "red",
+   "sound": "pop"
+  }
+ },
+ "44": {
+  "text": {
+   "words": "ВЗЯТЬ ТРУБКУ",
+   "pos": "mc",
+   "color": "green",
+   "sound": "pop"
+  }
+ },
+ "52": {
+  "text": {
+   "words": "ДВА ЗАЯВЛЕНИЯ",
+   "pos": "tr",
+   "color": "orange",
+   "sound": "pop"
+  }
+ },
+ "anchor": "top"
+}
