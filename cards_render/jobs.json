@@ -1,0 +1,455 @@
+[
+ {
+  "scene": 2,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 8.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.7,
+   "items": [
+    "Подпись устроит обе стороны",
+    "Будущие руководители не нарушат"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 9.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.3,
+   "items": [
+    "Кому объяснять=Следующему поколению украинских политиков",
+    "Оценка юристов=Незаконна"
+   ],
+   "kick": "Почему соблюдать договорённость?",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 10.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.0,
+   "sheets": [],
+   "text": "Повод пересмотреть договор",
+   "na_polu": "НАЙДЁТСЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 5.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.5,
+   "accent": "ПЕРЕДЫШКА",
+   "kick": "До следующей смены власти",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.1,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 12.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Подпись и обязательства",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 12.1,
+    "tezisy": [
+     "Возможности для конфликта"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Подпись и обязательства",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.1,
+   "tezisy": [
+    "Возможности для конфликта"
+   ]
+  }
+ },
+ {
+  "scene": 17,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 9.8,
+  "anim": 9.8,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "Украина"
+   ],
+   "accent": [
+    "Россия"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 9.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "marks": [
+    "2026=мир",
+    "2027=территории"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "karta_brifing",
+  "card_view": "karta_brifing",
+  "dur": 9.5,
+  "anim": 9.5,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Инициаторы той операции рассчитывали решать свои военные и политические задачи",
+   "accent": "Инициаторы",
+   "kick": "Новый довод",
+   "title": "Москва обосновывает дополнительную зону",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.8,
+   "sheets": [],
+   "text": "Договорённости не исчезают",
+   "na_polu": "ОСТАЮТСЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 10.3,
+  "anim": 10.3,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Славянско",
+     "label": "Славянско",
+     "weight": 1.0
+    },
+    {
+     "id": "Краматорской",
+     "label": "Краматорской",
+     "weight": 2.0
+    },
+    {
+     "id": "Путина",
+     "label": "Путина",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Славянско",
+     "to": "Краматорской",
+     "weight": 1.0
+    },
+    {
+     "from": "Краматорской",
+     "to": "Путина",
+     "weight": 1.0
+    }
+   ],
+   "kick": "СЛАВЯНСК",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 12.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Удержание требует ресурсов",
+     "photo": ""
+    },
+    {
+     "text": "Снабжение под угрозой",
+     "photo": ""
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Решение принимается за счёт конкретных людей",
+   "words": [
+    "ВЫБОР",
+    "ЦЕНА"
+   ],
+   "sheets": [
+    "Бригада",
+    "Фронт"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.7,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.1,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 13.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Давление нарастает на фронте",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 13.1,
+    "region": "Украина"
+   }
+  },
+  "kwargs": {
+   "text": "Давление нарастает на фронте",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.1,
+   "region": "Украина"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "zal_g18",
+  "card_view": "zal_g18",
+  "dur": 10.7,
+  "anim": 10.7,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.7,
+   "sheets": [],
+   "text": "Человек осталось в Запорожье",
+   "value": "1000",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.0,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 11.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Напишите, что изменят договорённости",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.0,
+    "soobshcheniya": [
+     "О Запорожье"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Напишите, что изменят договорённости",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.0,
+   "soobshcheniya": [
+    "О Запорожье"
+   ]
+  }
+ },
+ {
+  "scene": 48,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 12.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.9,
+   "items": [
+    "Ищут автобусы и водителей",
+    "Растёт число заявок"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.7,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 11.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Нужно жить в другом месте",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.7,
+    "role": "Пожилой человек"
+   }
+  },
+  "kwargs": {
+   "text": "Нужно жить в другом месте",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.7,
+   "role": "Пожилой человек"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "charts.cartogram",
+  "card_view": "map_regions",
+  "dur": 11.6,
+  "anim": 11.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Донецкая область",
+    "Луганская область"
+   ],
+   "level": "region",
+   "admin": "Украина",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "zal_shkala",
+  "card_view": "zal_shkala",
+  "dur": 11.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.0,
+   "sheets": [],
+   "text": "Квадрат со стороной, километров",
+   "value": "10",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 13.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.0,
+   "accent": "Новая площадь",
+   "kick": "Политические заявления",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
