@@ -1,0 +1,84 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "ВЕЧНЫЙ МИР",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "12": {
+  "text": {
+   "words": "ПРОЧНО КАК БРОНЯ",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "18": {
+  "text": {
+   "words": "ОСВОБОЖДАТЬ ДАЛЬШЕ",
+   "color": "green",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "26": {
+  "text": {
+   "words": "КРАМАТОРСК БЛИЗКО",
+   "color": "orange",
+   "pos": "ml"
+  },
+  "sound": "whoosh",
+  "at": 1.5
+ },
+ "36": {
+  "text": {
+   "words": "ГОРОД РАЗДЕЛЁН",
+   "color": "white",
+   "pos": "mr"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "43": {
+  "text": {
+   "words": "ЭВАКУАЦИЯ ОБЩИНЫ",
+   "color": "yellow",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "47": {
+  "text": {
+   "words": "ОДНА ДОРОГА",
+   "color": "red",
+   "pos": "tl"
+  },
+  "sound": "whoosh",
+  "at": 1.5
+ },
+ "57": {
+  "text": {
+   "words": "КАРТА НЕ СОШЛАСЬ",
+   "color": "green",
+   "pos": "mc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "63": {
+  "text": {
+   "words": "КТО ЗАПЛАТИТ",
+   "color": "orange",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 1.5
+ }
+}
