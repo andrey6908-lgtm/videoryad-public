@@ -1,0 +1,29 @@
+{
+ "scene": 50,
+ "view": "sceny.kreslo",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 11.7,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "kreslo",
+  "seconds": 11.7,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "Нужно жить в другом месте",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.7,
+   "role": "Пожилой человек"
+  }
+ },
+ "kwargs": {
+  "text": "Нужно жить в другом месте",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 11.7,
+  "role": "Пожилой человек"
+ }
+}

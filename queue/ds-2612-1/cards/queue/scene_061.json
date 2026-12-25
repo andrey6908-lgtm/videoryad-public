@@ -1,0 +1,17 @@
+{
+ "scene": 61,
+ "view": "otbivka",
+ "card_view": "otbivka",
+ "dur": 13.0,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 13.0,
+  "accent": "Новая площадь",
+  "kick": "Политические заявления",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
