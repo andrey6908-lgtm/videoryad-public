@@ -1,0 +1,432 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.9,
+   "film_start": 0.0,
+   "film_end": 9.9,
+   "dur": 9.9,
+   "first": "Путин заявил, что Россия хочет",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.9,
+   "voice_end": 18.6,
+   "film_start": 9.9,
+   "film_end": 18.6,
+   "dur": 8.7,
+   "first": "стерпит. Даже подпись очередно",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 18.6,
+   "voice_end": 33.4,
+   "film_start": 18.6,
+   "film_end": 33.4,
+   "dur": 14.8,
+   "first": "всё не началось по новой? В ин",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 33.4,
+   "voice_end": 45.2,
+   "film_start": 33.4,
+   "film_end": 45.2,
+   "dur": 11.8,
+   "first": "Конституционного суда. Зеленск",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 45.2,
+   "voice_end": 80.9,
+   "film_start": 45.2,
+   "film_end": 80.9,
+   "dur": 35.7,
+   "first": "будущем может привести к возоб",
+   "repliki": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 80.9,
+   "voice_end": 105.7,
+   "film_start": 80.9,
+   "film_end": 105.7,
+   "dur": 24.8,
+   "first": "попробуй объясни следующему по",
+   "repliki": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 105.7,
+   "voice_end": 135.4,
+   "film_start": 105.7,
+   "film_end": 135.4,
+   "dur": 29.7,
+   "first": "всё, что было потеряно, и ему ",
+   "repliki": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 135.4,
+   "voice_end": 166.7,
+   "film_start": 135.4,
+   "film_end": 166.7,
+   "dur": 31.3,
+   "first": "и то, какие возможности остану",
+   "repliki": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 166.7,
+   "voice_end": 197.9,
+   "film_start": 166.7,
+   "film_end": 197.9,
+   "dur": 31.2,
+   "first": "быть частью Украины после того",
+   "repliki": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 197.9,
+   "voice_end": 229.9,
+   "film_start": 197.9,
+   "film_end": 229.9,
+   "dur": 32.0,
+   "first": "последовательность. Сначала он",
+   "repliki": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 229.9,
+   "voice_end": 265.3,
+   "film_start": 229.9,
+   "film_end": 265.3,
+   "dur": 35.4,
+   "first": "безопасности. Вот и посчитайте",
+   "repliki": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 265.3,
+   "voice_end": 301.0,
+   "film_start": 265.3,
+   "film_end": 301.0,
+   "dur": 35.7,
+   "first": "Но пока идут разговоры о догов",
+   "repliki": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 301.0,
+   "voice_end": 335.4,
+   "film_start": 301.0,
+   "film_end": 335.4,
+   "dur": 34.4,
+   "first": "украинское командование сосред",
+   "repliki": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 335.4,
+   "voice_end": 369.8,
+   "film_start": 335.4,
+   "film_end": 369.8,
+   "dur": 34.4,
+   "first": "удержания целой агломерации пр",
+   "repliki": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 369.8,
+   "voice_end": 396.0,
+   "film_start": 369.8,
+   "film_end": 396.0,
+   "dur": 26.2,
+   "first": "конкретного участка фронта. Ос",
+   "repliki": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 396.0,
+   "voice_end": 431.7,
+   "film_start": 396.0,
+   "film_end": 431.7,
+   "dur": 35.7,
+   "first": "Город разделён Днепром. И если",
+   "repliki": [
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 431.7,
+   "voice_end": 465.6,
+   "film_start": 431.7,
+   "film_end": 465.6,
+   "dur": 33.9,
+   "first": "ответственных за каждый из них",
+   "repliki": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 465.6,
+   "voice_end": 500.6,
+   "film_start": 465.6,
+   "film_end": 500.6,
+   "dur": 35.0,
+   "first": "осталось около тысячи человек.",
+   "repliki": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 500.6,
+   "voice_end": 534.9,
+   "film_start": 500.6,
+   "film_end": 534.9,
+   "dur": 34.3,
+   "first": "если ещё не подписались. И нап",
+   "repliki": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 534.9,
+   "voice_end": 570.9,
+   "film_start": 534.9,
+   "film_end": 570.9,
+   "dur": 36.0,
+   "first": "Мариуполя. Организаторы ищут а",
+   "repliki": [
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 570.9,
+   "voice_end": 594.3,
+   "film_start": 570.9,
+   "film_end": 594.3,
+   "dur": 23.4,
+   "first": "годами объясняют людям, скольк",
+   "repliki": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 594.3,
+   "voice_end": 619.6,
+   "film_start": 594.3,
+   "film_end": 619.6,
+   "dur": 25.3,
+   "first": "что человек сможет это сделать",
+   "repliki": [
+    53,
+    54
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 619.6,
+   "voice_end": 643.7,
+   "film_start": 619.6,
+   "film_end": 643.7,
+   "dur": 24.1,
+   "first": "его словам, украинские силы ве",
+   "repliki": [
+    55,
+    56
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 643.7,
+   "voice_end": 678.1,
+   "film_start": 643.7,
+   "film_end": 678.1,
+   "dur": 34.4,
+   "first": "маленькая загвоздка. На украин",
+   "repliki": [
+    57,
+    58,
+    59
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 678.1,
+   "voice_end": 703.9,
+   "film_start": 678.1,
+   "film_end": 703.9,
+   "dur": 25.8,
+   "first": "Если речь шла об одной фазе, а",
+   "repliki": [
+    60,
+    61
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 703.9,
+   "voice_end": 737.98,
+   "film_start": 703.9,
+   "film_end": 737.98,
+   "dur": 34.08,
+   "first": "Но от того, какую цифру объяви",
+   "repliki": [
+    62,
+    63,
+    64
+   ]
+  }
+ ]
+}
