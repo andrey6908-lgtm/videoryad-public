@@ -1,0 +1,19 @@
+{
+ "scene": 19,
+ "view": "shkala_vremeni",
+ "card_view": "shkala_vremeni",
+ "dur": 9.6,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "marks": [
+   "2026=мир",
+   "2027=территории"
+  ],
+  "spans": [],
+  "thumbs": [],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
