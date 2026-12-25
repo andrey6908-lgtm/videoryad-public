@@ -1,0 +1,23 @@
+{
+ "scene": 30,
+ "view": "tezisy_kartinka",
+ "card_view": "tezisy_kartinka",
+ "dur": 12.3,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "items": [
+   {
+    "text": "Удержание требует ресурсов",
+    "photo": ""
+   },
+   {
+    "text": "Снабжение под угрозой",
+    "photo": ""
+   }
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
