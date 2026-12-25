@@ -1,0 +1,21 @@
+{
+ "scene": 12,
+ "view": "charts.cartogram",
+ "card_view": "map",
+ "dur": 10.4,
+ "anim": 10.4,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "data": [
+   "Россия",
+   "Украина"
+  ],
+  "title": "Как добиться решения, которое признают",
+  "accent": [
+   "Россия"
+  ],
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
