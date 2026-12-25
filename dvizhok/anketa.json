@@ -19,7 +19,7 @@
      "tip": "object",
      "chto": "Россия и Украина по разные стороны экрана",
      "gde": "Россия и Украина",
-     "file": "kartochki/scene_008.mp4"
+     "file": "kartochki/scene_028.mp4"
     },
     {
      "slovo": "кто",
@@ -82,11 +82,18 @@
    "material": "kadry/r_003.mp4",
    "sushchestvitelnye": [
     {
+     "slovo": "Путин",
+     "tip": "person",
+     "kto": "Владимир Путин",
+     "gde": "президент России · интервью Павлу Зарубину",
+     "file": "foto/persony/ПУТИН/20261203_vjl50f_01.mp4"
+    },
+    {
      "slovo": "всё",
      "tip": "object",
      "chto": "карта Украины",
      "gde": "Украина",
-     "file": "kartochki/scene_055.mp4"
+     "file": "kartochki/scene_034.mp4"
     },
     {
      "slovo": "неприятный",

@@ -1,11 +1,12 @@
 {
  "отпечатки": {
   "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4": "79544f36cbe93d2899270b2f1000fe56",
-  "kartochki/scene_008.mp4": "b563a2367e9f590d29469685bd0031eb",
+  "kartochki/scene_028.mp4": "d93ea7fd78d0834b3582dcbcc6aea0c8",
   "kartochki/scene_002.mp4": "1ceba9a98f351fc9035f167377e6e3de",
   "kartochki/scene_060.mp4": "6802781815627fe25301a90a69573f87",
   "kartochki/scene_032.mp4": "52ec2d41fd96f68dcec798b7fd753bf0",
-  "kartochki/scene_055.mp4": "540d59c3c40e5cf4c8b5a95b1e6db0cc",
+  "foto/persony/ПУТИН/20261203_vjl50f_01.mp4": "6f55ccaa0f86a62fec83cb4d0b7ad060",
+  "kartochki/scene_034.mp4": "a95aa153aa2ccaed90ab6c9254f8bf2f",
   "kartochki/scene_022.mp4": "09ad64f288131330dd8e17954ba678c2",
   "kartochki/scene_021.mp4": "d8d9001f616ccb867c7cd9c856af828c",
   "kartochki/scene_009.mp4": "7d099afb8dd808dd41420712212e230c",
@@ -13,16 +14,17 @@
  },
  "files": [
   "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4",
-  "kartochki/scene_008.mp4",
+  "kartochki/scene_028.mp4",
   "kartochki/scene_002.mp4",
   "kartochki/scene_060.mp4",
   "kartochki/scene_032.mp4",
-  "kartochki/scene_055.mp4",
+  "foto/persony/ПУТИН/20261203_vjl50f_01.mp4",
+  "kartochki/scene_034.mp4",
   "kartochki/scene_022.mp4",
   "kartochki/scene_021.mp4",
   "kartochki/scene_009.mp4",
   "kartochki/scene_017.mp4"
  ],
  "ban": [],
- "ts": "2026-12-25 15:54"
+ "ts": "2026-12-25 16:39"
 }
