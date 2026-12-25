@@ -1,0 +1,17 @@
+{
+ "scene": 10,
+ "view": "badge",
+ "card_view": "badge",
+ "dur": 5.5,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 5.5,
+  "accent": "СМЕНА",
+  "kick": "Передышка до следующей смены власти",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

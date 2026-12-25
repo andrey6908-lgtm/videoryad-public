@@ -1,0 +1,68 @@
+{
+ "10": {
+  "klip": "images/scene_010.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "86ed2b0e5fc90af9a633b89992429e08",
+  "vid": "badge"
+ },
+ "15": {
+  "klip": "images/scene_015.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "0600be5dff9c67054e604505de2b9c41",
+  "vid": "video_okno.video_okno"
+ },
+ "2": {
+  "klip": "images/scene_002.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "7e3119f758db0e190eb9a36cbe84f070",
+  "vid": "tezisy_nomer"
+ },
+ "3": {
+  "klip": "images/scene_003.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "fd6bfab28ea849b054d7b1a05b79e1d3",
+  "vid": "stroki_faktov"
+ },
+ "31": {
+  "klip": "images/scene_031.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "b34dc31a532ab0bbc45a885618b48fd3",
+  "vid": "sceny.prolog"
+ },
+ "38": {
+  "klip": "images/scene_038.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "0cdb7c8c9e7c5e415e15d40ecc92006d",
+  "vid": "torn_split.torn_split"
+ },
+ "4": {
+  "klip": "images/scene_004.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "dfa0f8be77e6aa73b3a4fe54cd35a499",
+  "vid": "split"
+ },
+ "44": {
+  "klip": "images/scene_044.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "8c2057ca159350bd2c5e51465102a5dc",
+  "vid": "kartochka_naklon"
+ },
+ "48": {
+  "klip": "images/scene_048.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "19b91899db448837e6a01ad8ea9a7181",
+  "vid": "pereskaz"
+ },
+ "59": {
+  "klip": "images/scene_059.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "669bc76e3e167bc87c44b1dbf4bae360",
+  "vid": "video_okno.video_okno"
+ },
+ "9": {
+  "klip": "images/scene_009.mp4",
+  "kogda": "2026-12-25 12:20",
+  "md5": "3ee05136b8a023eab1be6cedc91fef4c",
+  "vid": "zal_pol"
+ }
+}
