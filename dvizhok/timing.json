@@ -6,11 +6,11 @@
    "para": 0,
    "insert": 0.0,
    "voice_start": 0.0,
-   "voice_end": 9.9,
+   "voice_end": 9.0,
    "film_start": 0.0,
-   "film_end": 9.9,
-   "dur": 9.9,
-   "first": "Путин заявил, что Россия хочет",
+   "film_end": 9.0,
+   "dur": 9.0,
+   "first": "Мир на века торопиться не обяз",
    "repliki": [
     1
    ]
@@ -20,12 +20,12 @@
    "part": "01",
    "para": 1,
    "insert": 0.0,
-   "voice_start": 9.9,
-   "voice_end": 18.6,
-   "film_start": 9.9,
-   "film_end": 18.6,
-   "dur": 8.7,
-   "first": "стерпит. Даже подпись очередно",
+   "voice_start": 9.0,
+   "voice_end": 17.9,
+   "film_start": 9.0,
+   "film_end": 17.9,
+   "dur": 8.9,
+   "first": "говорит о вечном мире, а жител",
    "repliki": [
     2
    ]
@@ -35,12 +35,12 @@
    "part": "01",
    "para": 2,
    "insert": 0.0,
-   "voice_start": 18.6,
-   "voice_end": 33.4,
-   "film_start": 18.6,
-   "film_end": 33.4,
-   "dur": 14.8,
-   "first": "всё не началось по новой? В ин",
+   "voice_start": 17.9,
+   "voice_end": 29.5,
+   "film_start": 17.9,
+   "film_end": 29.5,
+   "dur": 11.6,
+   "first": "почему ему мало подписи под со",
    "repliki": [
     3
    ]
@@ -50,12 +50,12 @@
    "part": "01",
    "para": 3,
    "insert": 0.0,
-   "voice_start": 33.4,
-   "voice_end": 45.2,
-   "film_start": 33.4,
-   "film_end": 45.2,
-   "dur": 11.8,
-   "first": "Конституционного суда. Зеленск",
+   "voice_start": 29.5,
+   "voice_end": 37.9,
+   "film_start": 29.5,
+   "film_end": 37.9,
+   "dur": 8.4,
+   "first": "который будет действовать посл",
    "repliki": [
     4
    ]
@@ -65,16 +65,14 @@
    "part": "01",
    "para": 4,
    "insert": 0.0,
-   "voice_start": 45.2,
-   "voice_end": 80.9,
-   "film_start": 45.2,
-   "film_end": 80.9,
-   "dur": 35.7,
-   "first": "будущем может привести к возоб",
+   "voice_start": 37.9,
+   "voice_end": 48.5,
+   "film_start": 37.9,
+   "film_end": 48.5,
+   "dur": 10.6,
+   "first": "что необходимых полномочий у н",
    "repliki": [
-    5,
-    6,
-    7
+    5
    ]
   },
   {
@@ -82,16 +80,16 @@
    "part": "01",
    "para": 5,
    "insert": 0.0,
-   "voice_start": 80.9,
-   "voice_end": 105.7,
-   "film_start": 80.9,
-   "film_end": 105.7,
-   "dur": 24.8,
-   "first": "попробуй объясни следующему по",
+   "voice_start": 48.5,
+   "voice_end": 78.1,
+   "film_start": 48.5,
+   "film_end": 78.1,
+   "dur": 29.6,
+   "first": "и новый кандидат пообещает вер",
    "repliki": [
-    8,
-    9,
-    10
+    6,
+    7,
+    8
    ]
   },
   {
@@ -99,15 +97,16 @@
    "part": "01",
    "para": 6,
    "insert": 0.0,
-   "voice_start": 105.7,
-   "voice_end": 135.4,
-   "film_start": 105.7,
-   "film_end": 135.4,
-   "dur": 29.7,
-   "first": "всё, что было потеряно, и ему ",
+   "voice_start": 78.1,
+   "voice_end": 107.5,
+   "film_start": 78.1,
+   "film_end": 107.5,
+   "dur": 29.4,
+   "first": "По штату судей восемнадцать, р",
    "repliki": [
-    11,
-    12
+    9,
+    10,
+    11
    ]
   },
   {
@@ -115,16 +114,16 @@
    "part": "01",
    "para": 7,
    "insert": 0.0,
-   "voice_start": 135.4,
-   "voice_end": 166.7,
-   "film_start": 135.4,
-   "film_end": 166.7,
-   "dur": 31.3,
-   "first": "и то, какие возможности остану",
+   "voice_start": 107.5,
+   "voice_end": 138.4,
+   "film_start": 107.5,
+   "film_end": 138.4,
+   "dur": 30.9,
+   "first": "Как добиться решения, которое ",
    "repliki": [
+    12,
     13,
-    14,
-    15
+    14
    ]
   },
   {
@@ -132,16 +131,16 @@
    "part": "01",
    "para": 8,
    "insert": 0.0,
-   "voice_start": 166.7,
-   "voice_end": 197.9,
-   "film_start": 166.7,
-   "film_end": 197.9,
-   "dur": 31.2,
-   "first": "быть частью Украины после того",
+   "voice_start": 138.4,
+   "voice_end": 172.6,
+   "film_start": 138.4,
+   "film_end": 172.6,
+   "dur": 34.2,
+   "first": "Так где заканчивается спор о л",
    "repliki": [
+    15,
     16,
-    17,
-    18
+    17
    ]
   },
   {
@@ -149,16 +148,16 @@
    "part": "01",
    "para": 9,
    "insert": 0.0,
-   "voice_start": 197.9,
-   "voice_end": 229.9,
-   "film_start": 197.9,
-   "film_end": 229.9,
-   "dur": 32.0,
-   "first": "последовательность. Сначала он",
+   "voice_start": 172.6,
+   "voice_end": 208.0,
+   "film_start": 172.6,
+   "film_end": 208.0,
+   "dur": 35.4,
+   "first": "Границу можно закрепить юридич",
    "repliki": [
+    18,
     19,
-    20,
-    21
+    20
    ]
   },
   {
@@ -166,16 +165,15 @@
    "part": "01",
    "para": 10,
    "insert": 0.0,
-   "voice_start": 229.9,
-   "voice_end": 265.3,
-   "film_start": 229.9,
-   "film_end": 265.3,
-   "dur": 35.4,
-   "first": "безопасности. Вот и посчитайте",
+   "voice_start": 208.0,
+   "voice_end": 230.8,
+   "film_start": 208.0,
+   "film_end": 230.8,
+   "dur": 22.8,
+   "first": "по словам Путина, стянуло боль",
    "repliki": [
-    22,
-    23,
-    24
+    21,
+    22
    ]
   },
   {
@@ -183,16 +181,16 @@
    "part": "01",
    "para": 11,
    "insert": 0.0,
-   "voice_start": 265.3,
-   "voice_end": 301.0,
-   "film_start": 265.3,
-   "film_end": 301.0,
-   "dur": 35.7,
-   "first": "Но пока идут разговоры о догов",
+   "voice_start": 230.8,
+   "voice_end": 264.7,
+   "film_start": 230.8,
+   "film_end": 264.7,
+   "dur": 33.9,
+   "first": "На местности она упрямо остаёт",
    "repliki": [
-    25,
-    26,
-    27
+    23,
+    24,
+    25
    ]
   },
   {
@@ -200,16 +198,15 @@
    "part": "01",
    "para": 12,
    "insert": 0.0,
-   "voice_start": 301.0,
-   "voice_end": 335.4,
-   "film_start": 301.0,
-   "film_end": 335.4,
-   "dur": 34.4,
-   "first": "украинское командование сосред",
+   "voice_start": 264.7,
+   "voice_end": 292.3,
+   "film_start": 264.7,
+   "film_end": 292.3,
+   "dur": 27.6,
+   "first": "Когда надо вывезти детей из оп",
    "repliki": [
-    28,
-    29,
-    30
+    26,
+    27
    ]
   },
   {
@@ -217,16 +214,16 @@
    "part": "01",
    "para": 13,
    "insert": 0.0,
-   "voice_start": 335.4,
-   "voice_end": 369.8,
-   "film_start": 335.4,
-   "film_end": 369.8,
-   "dur": 34.4,
-   "first": "удержания целой агломерации пр",
+   "voice_start": 292.3,
+   "voice_end": 326.4,
+   "film_start": 292.3,
+   "film_end": 326.4,
+   "dur": 34.1,
+   "first": "Там остаётся около тысячи чело",
    "repliki": [
-    31,
-    32,
-    33
+    28,
+    29,
+    30
    ]
   },
   {
@@ -234,15 +231,15 @@
    "part": "01",
    "para": 14,
    "insert": 0.0,
-   "voice_start": 369.8,
-   "voice_end": 396.0,
-   "film_start": 369.8,
-   "film_end": 396.0,
-   "dur": 26.2,
-   "first": "конкретного участка фронта. Ос",
+   "voice_start": 326.4,
+   "voice_end": 351.1,
+   "film_start": 326.4,
+   "film_end": 351.1,
+   "dur": 24.7,
+   "first": "Исчезнет он, город рискует ока",
    "repliki": [
-    34,
-    35
+    31,
+    32
    ]
   },
   {
@@ -250,16 +247,15 @@
    "part": "01",
    "para": 15,
    "insert": 0.0,
-   "voice_start": 396.0,
-   "voice_end": 431.7,
-   "film_start": 396.0,
-   "film_end": 431.7,
-   "dur": 35.7,
-   "first": "Город разделён Днепром. И если",
+   "voice_start": 351.1,
+   "voice_end": 382.7,
+   "film_start": 351.1,
+   "film_end": 382.7,
+   "dur": 31.6,
+   "first": "питание и помощь. Чиновнику ле",
    "repliki": [
-    36,
-    37,
-    38
+    33,
+    34
    ]
   },
   {
@@ -267,16 +263,16 @@
    "part": "01",
    "para": 16,
    "insert": 0.0,
-   "voice_start": 431.7,
-   "voice_end": 465.6,
-   "film_start": 431.7,
-   "film_end": 465.6,
-   "dur": 33.9,
-   "first": "ответственных за каждый из них",
+   "voice_start": 382.7,
+   "voice_end": 414.3,
+   "film_start": 382.7,
+   "film_end": 414.3,
+   "dur": 31.6,
+   "first": "назвав Ивановку, Новолюбовку, ",
    "repliki": [
-    39,
-    40,
-    41
+    35,
+    36,
+    37
    ]
   },
   {
@@ -284,16 +280,15 @@
    "part": "01",
    "para": 17,
    "insert": 0.0,
-   "voice_start": 465.6,
-   "voice_end": 500.6,
-   "film_start": 465.6,
-   "film_end": 500.6,
-   "dur": 35.0,
-   "first": "осталось около тысячи человек.",
+   "voice_start": 414.3,
+   "voice_end": 439.0,
+   "film_start": 414.3,
+   "film_end": 439.0,
+   "dur": 24.7,
+   "first": "На фоне переговоров большая ци",
    "repliki": [
-    42,
-    43,
-    44
+    38,
+    39
    ]
   },
   {
@@ -301,16 +296,15 @@
    "part": "01",
    "para": 18,
    "insert": 0.0,
-   "voice_start": 500.6,
-   "voice_end": 534.9,
-   "film_start": 500.6,
-   "film_end": 534.9,
-   "dur": 34.3,
-   "first": "если ещё не подписались. И нап",
+   "voice_start": 439.0,
+   "voice_end": 468.9,
+   "film_start": 439.0,
+   "film_end": 468.9,
+   "dur": 29.9,
+   "first": "часть положений созвучна требо",
    "repliki": [
-    45,
-    46,
-    47
+    40,
+    41
    ]
   },
   {
@@ -318,16 +312,16 @@
    "part": "01",
    "para": 19,
    "insert": 0.0,
-   "voice_start": 534.9,
-   "voice_end": 570.9,
-   "film_start": 534.9,
-   "film_end": 570.9,
-   "dur": 36.0,
-   "first": "Мариуполя. Организаторы ищут а",
+   "voice_start": 468.9,
+   "voice_end": 504.6,
+   "film_start": 468.9,
+   "film_end": 504.6,
+   "dur": 35.7,
+   "first": "Анатолия Шария, Артёма Дмитрук",
    "repliki": [
-    48,
-    49,
-    50
+    42,
+    43,
+    44
    ]
   },
   {
@@ -335,15 +329,16 @@
    "part": "01",
    "para": 20,
    "insert": 0.0,
-   "voice_start": 570.9,
-   "voice_end": 594.3,
-   "film_start": 570.9,
-   "film_end": 594.3,
-   "dur": 23.4,
-   "first": "годами объясняют людям, скольк",
+   "voice_start": 504.6,
+   "voice_end": 540.5,
+   "film_start": 504.6,
+   "film_end": 540.5,
+   "dur": 35.9,
+   "first": "Но новая рассадка тоже требует",
    "repliki": [
-    51,
-    52
+    45,
+    46,
+    47
    ]
   },
   {
@@ -351,15 +346,16 @@
    "part": "01",
    "para": 21,
    "insert": 0.0,
-   "voice_start": 594.3,
-   "voice_end": 619.6,
-   "film_start": 594.3,
-   "film_end": 619.6,
-   "dur": 25.3,
-   "first": "что человек сможет это сделать",
+   "voice_start": 540.5,
+   "voice_end": 576.15,
+   "film_start": 540.5,
+   "film_end": 576.15,
+   "dur": 35.65,
+   "first": "Депутат Рады Михаил Папиев счи",
    "repliki": [
-    53,
-    54
+    48,
+    49,
+    50
    ]
   },
   {
@@ -367,15 +363,15 @@
    "part": "01",
    "para": 22,
    "insert": 0.0,
-   "voice_start": 619.6,
-   "voice_end": 643.7,
-   "film_start": 619.6,
-   "film_end": 643.7,
-   "dur": 24.1,
-   "first": "его словам, украинские силы ве",
+   "voice_start": 576.15,
+   "voice_end": 599.9,
+   "film_start": 576.15,
+   "film_end": 599.9,
+   "dur": 23.75,
+   "first": "Она продолжается. Значит, прид",
    "repliki": [
-    55,
-    56
+    51,
+    52
    ]
   },
   {
@@ -383,49 +379,14 @@
    "part": "01",
    "para": 23,
    "insert": 0.0,
-   "voice_start": 643.7,
-   "voice_end": 678.1,
-   "film_start": 643.7,
-   "film_end": 678.1,
-   "dur": 34.4,
-   "first": "маленькая загвоздка. На украин",
+   "voice_start": 599.9,
+   "voice_end": 612.38,
+   "film_start": 599.9,
+   "film_end": 612.38,
+   "dur": 12.48,
+   "first": "дорога для выезда у них одна. ",
    "repliki": [
-    57,
-    58,
-    59
-   ]
-  },
-  {
-   "id": "25",
-   "part": "01",
-   "para": 24,
-   "insert": 0.0,
-   "voice_start": 678.1,
-   "voice_end": 703.9,
-   "film_start": 678.1,
-   "film_end": 703.9,
-   "dur": 25.8,
-   "first": "Если речь шла об одной фазе, а",
-   "repliki": [
-    60,
-    61
-   ]
-  },
-  {
-   "id": "26",
-   "part": "01",
-   "para": 25,
-   "insert": 0.0,
-   "voice_start": 703.9,
-   "voice_end": 737.98,
-   "film_start": 703.9,
-   "film_end": 737.98,
-   "dur": 34.08,
-   "first": "Но от того, какую цифру объяви",
-   "repliki": [
-    62,
-    63,
-    64
+    53
    ]
   }
  ]
