@@ -1,0 +1,15 @@
+{
+ "scene": 15,
+ "view": "karta_brifing",
+ "card_view": "karta_brifing",
+ "dur": 17.1,
+ "anim": 17.1,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Начало российской военной операции Путин объяснил отсутствием другого выхода",
+  "accent": "Путин",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
