@@ -1,0 +1,18 @@
+{
+ "scene": 24,
+ "view": "zal_slova",
+ "card_view": "zal_slova",
+ "dur": 10.8,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 10.8,
+  "sheets": [],
+  "text": "Договорённости не исчезают",
+  "na_polu": "ОСТАЮТСЯ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
