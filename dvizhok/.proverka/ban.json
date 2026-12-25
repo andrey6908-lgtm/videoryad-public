@@ -1,7 +1,7 @@
 {
  "отпечатки": {
   "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4": "79544f36cbe93d2899270b2f1000fe56",
-  "kartochki/scene_004.mp4": "9a6d8670c08caa453d336df865f00880",
+  "kartochki/scene_008.mp4": "b563a2367e9f590d29469685bd0031eb",
   "kartochki/scene_002.mp4": "1ceba9a98f351fc9035f167377e6e3de",
   "kartochki/scene_060.mp4": "6802781815627fe25301a90a69573f87",
   "kartochki/scene_032.mp4": "52ec2d41fd96f68dcec798b7fd753bf0",
@@ -13,7 +13,7 @@
  },
  "files": [
   "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4",
-  "kartochki/scene_004.mp4",
+  "kartochki/scene_008.mp4",
   "kartochki/scene_002.mp4",
   "kartochki/scene_060.mp4",
   "kartochki/scene_032.mp4",
@@ -24,5 +24,5 @@
   "kartochki/scene_017.mp4"
  ],
  "ban": [],
- "ts": "2026-12-25 15:22"
+ "ts": "2026-12-25 15:27"
 }
