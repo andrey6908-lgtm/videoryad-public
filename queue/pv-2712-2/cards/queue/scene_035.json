@@ -1,0 +1,16 @@
+{
+ "scene": 35,
+ "view": "vyrezka.figura",
+ "card_view": "vyrezka_kontur",
+ "dur": 11.92,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "kwargs": {
+  "photo": "cards/photo/card_035.jpg",
+  "author": "Рубио",
+  "title": "Рубио вправе указывать на нежелание",
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+ }
+}
