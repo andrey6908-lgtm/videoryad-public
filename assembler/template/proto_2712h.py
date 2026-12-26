@@ -22,7 +22,7 @@ def k_barrel_cena(t, T):
     im, d = canvas("ЦЕНА БАРРЕЛЯ"); cx, y0, y1 = W * 0.28, H * 0.22, H * 0.84; k = ease_out(seg(t, 0.4, 3.0)); price = 58 * k
     d.rounded_rectangle([cx - 160, y0, cx + 160, y1], radius=40, fill=(40, 42, 48)); 
     for yy in (y0 + 40, (y0 + y1) / 2, y1 - 40): d.line([(cx - 160, yy), (cx + 160, yy)], fill=(60, 62, 70), width=6)
-    lvl = y1 - (y1 - y0) * clamp(price / 100); d.rounded_rectangle([cx - 150, lvl, cx + 150, y1 - 10], radius=30, fill=(40, 40, 30)); d.rectangle([cx - 150, lvl, cx + 150, lvl + 10], fill=GOLD)
+    lvl = min(y1 - (y1 - y0) * clamp(price / 100), y1 - 40); d.rounded_rectangle([cx - 150, lvl, cx + 150, y1 - 10], radius=20, fill=(40, 40, 30)); d.rectangle([cx - 150, lvl, cx + 150, lvl + 10], fill=GOLD)
     por = y1 - (y1 - y0) * 0.7; d.line([(cx - 200, por), (cx + 200, por)], fill=RED, width=5); d.text((cx + 220, por), "ПОРОГ БЮДЖЕТА · 70 $", font=font(HEAD, 32), fill=RED, anchor="lm")
     d.text((W * 0.62, H * 0.42), "%d $" % int(price), font=font(HEAD, 220), fill=INK); d.text((W * 0.62, H * 0.66), "ЗА БАРРЕЛЬ URALS · УСЛОВНО", font=font(HEAD, 36), fill=GREY)
     return im
