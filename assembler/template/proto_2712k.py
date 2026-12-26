@@ -11,7 +11,9 @@ def canvas(ttl=""):
     return im, d
 
 def k_marker_slovo(t, T):
-    im, d = canvas("ЧТО ИМЕННО СКАЗАНО"); words = "РОССИЯ ДОБИВАЕТСЯ МИРА С УКРАИНОЙ НАВСЕГДА".split(); f = font(HEAD, 96); x = MX; y = H * 0.46; boxes = []
+    im, d = canvas("ЧТО ИМЕННО СКАЗАНО"); words = "РОССИЯ ДОБИВАЕТСЯ МИРА С УКРАИНОЙ НАВСЕГДА".split(); size = 96; f = font(HEAD, size)
+    while size > 30 and sum(d.textlength(w, font=f) for w in words) + 40 * (len(words) - 1) > W - 2 * MX: size -= 4; f = font(HEAD, size)
+    x = MX; y = H * 0.46; boxes = []
     for w in words:
         tw = d.textlength(w, font=f); boxes.append((x, tw)); x += tw + 40
     k = ease_io(seg(t, 1.2, 2.2)); bx, bw = boxes[-1]
@@ -61,11 +63,11 @@ def k_slovo_vzryv(t, T):
     if k2 <= 0:
         tw = sum(d.textlength(ch, font=f) for ch in a); x = W / 2 - tw / 2
         for i, ch in enumerate(a):
-            dx, dy = rnd.uniform(-600, 600) * ease_io(k), rnd.uniform(-400, 400) * ease_io(k); d.text((x + dx, H / 2 + dy), ch, font=f, fill=INK, anchor="lm"); x += d.textlength(ch, font=f)
+            dx, dy = rnd.uniform(-600, 600) * ease_io(k), rnd.uniform(-300, 300) * ease_io(k); d.text((clamp(x + dx, MX, W - MX - 160), clamp(H / 2 + dy, MY + 120, H - MY - 120)), ch, font=f, fill=INK, anchor="lm"); x += d.textlength(ch, font=f)
     else:
         tw = sum(d.textlength(ch, font=f) for ch in b); x = W / 2 - tw / 2
         for i, ch in enumerate(b):
-            dx, dy = rnd.uniform(-600, 600) * (1 - ease_io(k2)), rnd.uniform(-400, 400) * (1 - ease_io(k2)); d.text((x + dx, H / 2 + dy), ch, font=f, fill=RED, anchor="lm"); x += d.textlength(ch, font=f)
+            dx, dy = rnd.uniform(-600, 600) * (1 - ease_io(k2)), rnd.uniform(-300, 300) * (1 - ease_io(k2)); d.text((clamp(x + dx, MX, W - MX - 160), clamp(H / 2 + dy, MY + 120, H - MY - 120)), ch, font=f, fill=RED, anchor="lm"); x += d.textlength(ch, font=f)
     if t > 3.8: d.text((W / 2, H * 0.84), "ЧТО ОСТАНЕТСЯ ОТ СЛОВА ПРИ СЛЕДУЮЩЕЙ ВЛАСТИ", font=font(HEAD, 40), fill=GREY, anchor="mm")
     return im
 
