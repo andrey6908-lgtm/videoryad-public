@@ -1,0 +1,19 @@
+{
+ "scene": 39,
+ "view": "zal_shkala",
+ "card_view": "zal_shkala",
+ "dur": 9.84,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 9.84,
+  "sheets": [],
+  "text": "Где порог ответа альянса?",
+  "value": "5",
+  "value_sub": "статья НАТО",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
