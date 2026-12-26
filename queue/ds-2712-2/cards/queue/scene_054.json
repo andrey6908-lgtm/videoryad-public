@@ -1,0 +1,26 @@
+{
+ "scene": 54,
+ "view": "film.film_strip",
+ "card_view": "film",
+ "dur": 10.92,
+ "anim": 10.92,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "shots": [
+   "cards/photo/card_054.jpg",
+   "cards/photo/card_054_2.jpg",
+   "cards/photo/card_054_3.jpg",
+   "cards/photo/card_054_4.jpg"
+  ],
+  "title": "УКРАИНЕ",
+  "captions": [
+   "Зал-Европарламента",
+   "Зал-Европарламента",
+   "Зал-Европарламента",
+   "Зал-Европарламента"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

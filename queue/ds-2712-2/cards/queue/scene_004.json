@@ -1,0 +1,27 @@
+{
+ "scene": 4,
+ "view": "sceny.prolog",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 10.34,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "prolog",
+  "seconds": 10.34,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "Тридцать пять минут, между прочим",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.34
+  }
+ },
+ "kwargs": {
+  "text": "Тридцать пять минут, между прочим",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 10.34
+ }
+}
