@@ -1,0 +1,25 @@
+{
+ "scene": 44,
+ "view": "duel",
+ "card_view": "duel",
+ "dur": 9.7,
+ "anim": 3.2,
+ "tail_zoom": 0.035,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "top": {
+   "who": "",
+   "text": "И тут же выразил уверенность",
+   "accent": null,
+   "source": ""
+  },
+  "bottom": {
+   "who": "",
+   "text": "Понимают, значит",
+   "accent": null,
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
