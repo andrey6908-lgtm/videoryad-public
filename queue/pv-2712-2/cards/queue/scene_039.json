@@ -1,0 +1,81 @@
+{
+ "scene": 39,
+ "view": "kto_est_kto",
+ "card_view": "kto_est_kto",
+ "mode": "cli",
+ "script": "kto_est_kto_cli.py",
+ "dur": 12.12,
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "cfg": {
+  "spec": {
+   "title": "ЗАНИМАЛИСЬ СТИВ УИТКОФФ И ДЖАРЕД",
+   "subtitle": "",
+   "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+   "dur": 12.12,
+   "org": "",
+   "regions": [],
+   "country": "UKR",
+   "hot": [],
+   "pins": [],
+   "route": false,
+   "persons": [
+    {
+     "name": "Стив Уиткофф",
+     "role": [
+      "спецпосланник президента США"
+     ],
+     "facts": [],
+     "photo": null
+    },
+    {
+     "name": "Джаред Кушнер",
+     "role": [
+      "зять и советник Дональда Трампа"
+     ],
+     "facts": [],
+     "photo": null
+    },
+    {
+     "name": "Марко Рубио",
+     "role": [
+      "госсекретарь США"
+     ],
+     "facts": [],
+     "photo": null
+    }
+   ]
+  },
+  "seconds": 12.12,
+  "kwargs": {
+   "lica": [
+    "cards/photo/card_039.jpg",
+    "cards/photo/card_039_2.jpg",
+    "cards/photo/card_039_3.jpg"
+   ],
+   "kto": [
+    "Стив Уиткофф",
+    "Джаред Кушнер",
+    "Марко Рубио"
+   ],
+   "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+   "dur": 12.12,
+   "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+  }
+ },
+ "kwargs": {
+  "lica": [
+   "cards/photo/card_039.jpg",
+   "cards/photo/card_039_2.jpg",
+   "cards/photo/card_039_3.jpg"
+  ],
+  "kto": [
+   "Стив Уиткофф",
+   "Джаред Кушнер",
+   "Марко Рубио"
+  ],
+  "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+  "dur": 12.12,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+ }
+}
