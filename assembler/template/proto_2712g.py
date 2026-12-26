@@ -92,7 +92,7 @@ def k_aerodrom_tochki(t, T):
     for i, (nm, lo, la, hot) in enumerate(af):
         k = ease_out(seg(t, 0.4 + i * 0.5, 0.9 + i * 0.5))
         if k <= 0: continue
-        x, y = ok.xy(lo, la); col = GOLD if hot and t > 2.8 else GREY
+        x, y = ok.xy(lo, la); x = clamp(x, MX + 180, W - MX - 180); y = clamp(y, MY + 180, H - MY - 180); col = GOLD if hot and t > 2.8 else GREY
         d.rectangle([x - 22 * k, y - 6, x + 22 * k, y + 6], fill=col); d.rectangle([x - 6, y - 22 * k, x + 6, y + 22 * k], fill=col)
         r = 160 * k; l = rgba(); ImageDraw.Draw(l).ellipse([x - r, y - r, x + r, y + r], outline=col + (120,), width=2); im = over(im, l); d = ImageDraw.Draw(im)
         d.text((x, y + 40), nm, font=font(HEAD, 30), fill=col, anchor="mm")
