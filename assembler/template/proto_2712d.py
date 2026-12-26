@@ -11,6 +11,7 @@ def canvas(ttl=""):
     if ttl: title(d, ttl)
     return im, d
 def siluet(d, x, y, h=300, col=(60, 62, 70), k=1.0):
+    if k <= 0.02: return
     r = h * 0.17 * k; d.ellipse([x - r, y - h * 0.5 * k, x + r, y - h * 0.5 * k + 2 * r], fill=col)
     d.rounded_rectangle([x - h * 0.32 * k, y - h * 0.5 * k + 2 * r + 12, x + h * 0.32 * k, y + h * 0.5 * k], radius=int(h * 0.12), fill=col)
 def podpis(d, x, y, name, role, col=INK, size=40):
