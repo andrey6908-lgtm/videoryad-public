@@ -1,0 +1,19 @@
+{
+ "scene": 15,
+ "view": "zona_svechenie",
+ "card_view": "zona_svechenie",
+ "dur": 8.7,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "kwargs": {
+  "accent": "Россия",
+  "kick": "ОТВЕТ МОСКВЫ",
+  "title": "Желание вести переговоры",
+  "lon_c": 105.32,
+  "lat_c": 61.52,
+  "country": "Россия",
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+ }
+}
