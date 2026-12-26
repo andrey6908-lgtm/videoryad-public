@@ -1,0 +1,93 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "КРАСНЫЕ ЛИНИИ?",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "6": {
+  "text": {
+   "words": "АТАКИ НЕ БЫЛО?",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "9": {
+  "text": {
+   "words": "ПЕРВЫЙ СЛУЧАЙ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "14": {
+  "text": {
+   "words": "ОТВЕЧАТЬ ЗА СЛОВА",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "20": {
+  "text": {
+   "words": "ПЯТАЯ СТАТЬЯ?",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "29": {
+  "text": {
+   "words": "ВАША ОЧЕРЕДЬ",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "35": {
+  "text": {
+   "words": "МЫСЛИ РАКЕТЫ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "42": {
+  "text": {
+   "words": "ЧЕЙ БЕСПИЛОТНИК?",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "49": {
+  "text": {
+   "words": "СПРОСЯТ ЛИ КИЕВ?",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "63": {
+  "text": {
+   "words": "30 МИЛЛИАРДОВ",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ }
+}
