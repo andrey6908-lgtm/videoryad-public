@@ -1,0 +1,490 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 10.924,
+   "film_start": 0.0,
+   "film_end": 10.924,
+   "dur": 10.924,
+   "first": "Ну что, господа из НАТО, у вас",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 10.92,
+   "voice_end": 21.407,
+   "film_start": 10.92,
+   "film_end": 21.407,
+   "dur": 10.487,
+   "first": "Стубб, правда, уже кое в чём с",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 21.41,
+   "voice_end": 31.339,
+   "film_start": 21.41,
+   "film_end": 31.339,
+   "dur": 9.929,
+   "first": "Президент Финляндии Александр ",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 31.34,
+   "voice_end": 41.678,
+   "film_start": 31.34,
+   "film_end": 41.678,
+   "dur": 10.338,
+   "first": "По его словам, она находилась ",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 41.68,
+   "voice_end": 52.272,
+   "film_start": 41.68,
+   "film_end": 52.272,
+   "dur": 10.592,
+   "first": "крылом границу и через несколь",
+   "repliki": [
+    5
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 52.27,
+   "voice_end": 80.193,
+   "film_start": 52.27,
+   "film_end": 80.193,
+   "dur": 27.923,
+   "first": "Стубб при этом заявил, что пок",
+   "repliki": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 80.19,
+   "voice_end": 108.596,
+   "film_start": 80.19,
+   "film_end": 108.596,
+   "dur": 28.406,
+   "first": "И между этими двумя вариантами",
+   "repliki": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 108.6,
+   "voice_end": 138.128,
+   "film_start": 108.6,
+   "film_end": 138.128,
+   "dur": 29.528,
+   "first": "Прежде эти разговоры возникали",
+   "repliki": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 138.13,
+   "voice_end": 171.563,
+   "film_start": 138.13,
+   "film_end": 171.563,
+   "dur": 33.433,
+   "first": "Если вам интересны такие проти",
+   "repliki": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 171.57,
+   "voice_end": 201.563,
+   "film_start": 171.57,
+   "film_end": 201.563,
+   "dur": 29.993,
+   "first": "Отреагировал и генеральный сек",
+   "repliki": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 201.56,
+   "voice_end": 233.977,
+   "film_start": 201.56,
+   "film_end": 233.977,
+   "dur": 32.417,
+   "first": "Или получается, Россия тоже на",
+   "repliki": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 233.97,
+   "voice_end": 259.13,
+   "film_start": 233.97,
+   "film_end": 259.13,
+   "dur": 25.16,
+   "first": "какую именно границу, по их мн",
+   "repliki": [
+    24,
+    25
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 259.13,
+   "voice_end": 293.213,
+   "film_start": 259.13,
+   "film_end": 293.213,
+   "dur": 34.083,
+   "first": "Ведь красная линия имеет смысл",
+   "repliki": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 293.22,
+   "voice_end": 317.403,
+   "film_start": 293.22,
+   "film_end": 317.403,
+   "dur": 24.183,
+   "first": "продолжать поддержку Украины с",
+   "repliki": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 317.4,
+   "voice_end": 344.48,
+   "film_start": 317.4,
+   "film_end": 344.48,
+   "dur": 27.08,
+   "first": "Между двумя происшествиями все",
+   "repliki": [
+    31,
+    32
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 344.48,
+   "voice_end": 370.148,
+   "film_start": 344.48,
+   "film_end": 370.148,
+   "dur": 25.668,
+   "first": "стран, подпишитесь. А тем врем",
+   "repliki": [
+    33,
+    34
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 370.15,
+   "voice_end": 396.751,
+   "film_start": 370.15,
+   "film_end": 396.751,
+   "dur": 26.601,
+   "first": "Признаков преднамеренной атаки",
+   "repliki": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 396.75,
+   "voice_end": 430.27,
+   "film_start": 396.75,
+   "film_end": 430.27,
+   "dur": 33.52,
+   "first": "То есть рассматривают вариант,",
+   "repliki": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 430.27,
+   "voice_end": 454.46,
+   "film_start": 430.27,
+   "film_end": 454.46,
+   "dur": 24.19,
+   "first": "Для обоснования усиления восто",
+   "repliki": [
+    40,
+    41
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 454.46,
+   "voice_end": 489.468,
+   "film_start": 454.46,
+   "film_end": 489.468,
+   "dur": 35.008,
+   "first": "Там приводят мнение военного э",
+   "repliki": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 489.47,
+   "voice_end": 515.975,
+   "film_start": 489.47,
+   "film_end": 515.975,
+   "dur": 26.505,
+   "first": "чьё происхождение приписывают ",
+   "repliki": [
+    45,
+    46
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 515.98,
+   "voice_end": 540.403,
+   "film_start": 515.98,
+   "film_end": 540.403,
+   "dur": 24.423,
+   "first": "У финской армии что, для разны",
+   "repliki": [
+    47,
+    48
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 540.4,
+   "voice_end": 574.951,
+   "film_start": 540.4,
+   "film_end": 574.951,
+   "dur": 34.551,
+   "first": "И будут ли североевропейские р",
+   "repliki": [
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 574.95,
+   "voice_end": 608.43,
+   "film_start": 574.95,
+   "film_end": 608.43,
+   "dur": 33.48,
+   "first": "Задержание произошло в промышл",
+   "repliki": [
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 608.43,
+   "voice_end": 633.982,
+   "film_start": 608.43,
+   "film_end": 633.982,
+   "dur": 25.552,
+   "first": "Чем больше европейская промышл",
+   "repliki": [
+    55,
+    56
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 633.98,
+   "voice_end": 658.7,
+   "film_start": 633.98,
+   "film_end": 658.7,
+   "dur": 24.72,
+   "first": "Американская газета \"Уолл стри",
+   "repliki": [
+    57,
+    58
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 658.7,
+   "voice_end": 692.86,
+   "film_start": 658.7,
+   "film_end": 692.86,
+   "dur": 34.16,
+   "first": "Создают запасы оборудования дл",
+   "repliki": [
+    59,
+    60,
+    61
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 692.86,
+   "voice_end": 719.46,
+   "film_start": 692.86,
+   "film_end": 719.46,
+   "dur": 26.6,
+   "first": "Запас ремонтного оборудования ",
+   "repliki": [
+    62,
+    63
+   ]
+  },
+  {
+   "id": "29",
+   "part": "01",
+   "para": 28,
+   "insert": 0.0,
+   "voice_start": 719.46,
+   "voice_end": 744.158,
+   "film_start": 719.46,
+   "film_end": 744.158,
+   "dur": 24.698,
+   "first": "Речь идёт о вложениях в инфрас",
+   "repliki": [
+    64,
+    65
+   ]
+  },
+  {
+   "id": "30",
+   "part": "01",
+   "para": 29,
+   "insert": 0.0,
+   "voice_start": 744.16,
+   "voice_end": 756.603,
+   "film_start": 744.16,
+   "film_end": 756.603,
+   "dur": 12.443,
+   "first": "Чей объект в итоге сбили и как",
+   "repliki": [
+    66
+   ]
+  }
+ ]
+}

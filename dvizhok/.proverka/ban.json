@@ -1,24 +1,26 @@
 {
  "отпечатки": {
-  "kadry/r_001.mp4": "76b8811ffebe34e3a1ba77663292b44c",
-  "kartochki/vstup_002.mp4": "b2d541abf820f9dd47dae056773c882f",
-  "dossier/bbbreaking_245520.mp4": "134dd63f9d5b12d469dcdff8d36a46b9",
-  "kartochki/scene_003.mp4": "4934f9d2afacb70e735cbb5efb3539db",
-  "foto/persony/ЗЕЛЕНСКИЙ/20261225_01_1920x1080.jpg": "3325405441b5e5178a82933f6c09ed7b",
-  "kadry/r_004.jpg": "986e59f6b1c815b6ef3a4695a4bb6578",
-  "foto/persony/ЗЕЛЕНСКИЙ/20261225_02_2335x1557.jpg": "34326e318dfb75e98c7f6314aaa8612f",
-  "kartochki/scene_005.mp4": "3ab754cc4a201823135c5eaf4d2bb24c"
+  "foto/persony/РЮТТЕ/01_5728x3824.jpg": "2091afb8ada9ca73713e80a380db92c2",
+  "foto/persony/АЛЕКСАНДР-СТУББ-ПРЕЗИДЕНТ/10_2592x1458.jpg": "5cf05e849adac2a49f35aee3147c6343",
+  "kartochki/scene_066.mp4": "d7d47cd4c1ba805f623a254244f0067e",
+  "kartochki/scene_013.mp4": "414ab2f5d01b78f6d1c2ee74a6df4ac2",
+  "kadry/r_003.jpg": "6622f40f40cc216fb3bf5eb8e7e17699",
+  "dossier/OstashkoNews_231994.jpg": "f726af0102a00c436ec974932871132d",
+  "dossier/Media_Post_UA_35988.jpg": "001132da60c62268a698053ff5fddf91",
+  "kartochki/scene_004.mp4": "c8cdd0a79a18d52cf53516714d405da6",
+  "kartochki/scene_039.mp4": "f411b24d6edf0a93f2ae75f49a5bdb3f"
  },
  "files": [
-  "kadry/r_001.mp4",
-  "kartochki/vstup_002.mp4",
-  "dossier/bbbreaking_245520.mp4",
-  "kartochki/scene_003.mp4",
-  "foto/persony/ЗЕЛЕНСКИЙ/20261225_01_1920x1080.jpg",
-  "kadry/r_004.jpg",
-  "foto/persony/ЗЕЛЕНСКИЙ/20261225_02_2335x1557.jpg",
-  "kartochki/scene_005.mp4"
+  "foto/persony/РЮТТЕ/01_5728x3824.jpg",
+  "foto/persony/АЛЕКСАНДР-СТУББ-ПРЕЗИДЕНТ/10_2592x1458.jpg",
+  "kartochki/scene_066.mp4",
+  "kartochki/scene_013.mp4",
+  "kadry/r_003.jpg",
+  "dossier/OstashkoNews_231994.jpg",
+  "dossier/Media_Post_UA_35988.jpg",
+  "kartochki/scene_004.mp4",
+  "kartochki/scene_039.mp4"
  ],
  "ban": [],
- "ts": "2026-12-25 22:58"
+ "ts": "2026-12-26 12:27"
 }
