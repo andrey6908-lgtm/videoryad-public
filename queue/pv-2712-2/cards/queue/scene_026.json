@@ -1,0 +1,26 @@
+{
+ "scene": 26,
+ "view": "film.film_strip",
+ "card_view": "film",
+ "dur": 10.47,
+ "anim": 10.47,
+ "tail_zoom": 0.045,
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "kwargs": {
+  "shots": [
+   "cards/photo/card_026.jpg",
+   "cards/photo/card_026_2.jpg",
+   "cards/photo/card_026_3.jpg",
+   "cards/photo/card_026_4.jpg"
+  ],
+  "title": "ДОКУМЕНТОМ",
+  "captions": [
+   "Угольная-Электрост",
+   "Угольная-Электрост",
+   "Угольная-Электрост",
+   "Угольная-Электрост"
+  ],
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+ }
+}
