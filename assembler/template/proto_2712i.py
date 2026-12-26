@@ -44,7 +44,7 @@ def k_pogoda_fronta(t, T):
     for i, (nm, lo, la, st, col) in enumerate(spots):
         k = ease_out_expo(seg(t, 0.4 + i * 0.6, 0.9 + i * 0.6))
         if k <= 0: continue
-        x, y = ok.xy(lo, la); x = clamp(x, MX + 120, W - MX - 120); plate(d, [x - 120 * k, y - 50, x + 120 * k, y + 50], (0, 0, 0, 200), 12); d.rectangle([x - 120 * k, y - 50, x - 120 * k + 12, y + 50], fill=col)
+        x, y = ok.xy(lo, la); x = clamp(x, MX + 120, W - MX - 120); y = clamp(y, MY + 110, H - MY - 70); plate(d, [x - 120 * k, y - 50, x + 120 * k, y + 50], (0, 0, 0, 200), 12); d.rectangle([x - 120 * k, y - 50, x - 120 * k + 12, y + 50], fill=col)
         if k > 0.8: d.text((x + 6, y - 20), nm, font=font(HEAD, 30), fill=INK, anchor="mm"); d.text((x + 6, y + 18), st, font=font(HEAD, 28), fill=col, anchor="mm")
     return im
 
