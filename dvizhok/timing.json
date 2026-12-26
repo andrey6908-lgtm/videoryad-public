@@ -1,0 +1,459 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.4,
+   "film_start": 0.0,
+   "film_end": 9.4,
+   "dur": 9.4,
+   "first": "Западные союзники уже пытались",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.4,
+   "voice_end": 18.346,
+   "film_start": 9.4,
+   "film_end": 18.346,
+   "dur": 8.946,
+   "first": "рассуждают об уступках, украин",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 18.35,
+   "voice_end": 27.621,
+   "film_start": 18.35,
+   "film_end": 27.621,
+   "dur": 9.271,
+   "first": "что переговоры пока ни к чему ",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 27.62,
+   "voice_end": 38.497,
+   "film_start": 27.62,
+   "film_end": 38.497,
+   "dur": 10.877,
+   "first": "которая у Евросоюза с Россией ",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 38.49,
+   "voice_end": 72.404,
+   "film_start": 38.49,
+   "film_end": 72.404,
+   "dur": 33.914,
+   "first": "Владимир Путин сказал, что Рос",
+   "repliki": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 72.4,
+   "voice_end": 103.12,
+   "film_start": 72.4,
+   "film_end": 103.12,
+   "dur": 30.72,
+   "first": "Одним нынешним конфликтом укра",
+   "repliki": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 103.12,
+   "voice_end": 132.458,
+   "film_start": 103.12,
+   "film_end": 132.458,
+   "dur": 29.338,
+   "first": "по его замыслу, обе структуры ",
+   "repliki": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 132.46,
+   "voice_end": 159.411,
+   "film_start": 132.46,
+   "film_end": 159.411,
+   "dur": 26.951,
+   "first": "его слова нельзя списать на го",
+   "repliki": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 159.41,
+   "voice_end": 191.15,
+   "film_start": 159.41,
+   "film_end": 191.15,
+   "dur": 31.74,
+   "first": "причём от имени внешнеполитиче",
+   "repliki": [
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 191.15,
+   "voice_end": 222.242,
+   "film_start": 191.15,
+   "film_end": 222.242,
+   "dur": 31.092,
+   "first": "каждая сторона готова прийти к",
+   "repliki": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 222.24,
+   "voice_end": 257.409,
+   "film_start": 222.24,
+   "film_end": 257.409,
+   "dur": 35.169,
+   "first": "Без ответов оценка готовности ",
+   "repliki": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 257.41,
+   "voice_end": 290.04,
+   "film_start": 257.41,
+   "film_end": 290.04,
+   "dur": 32.63,
+   "first": "Подпись под документом мало по",
+   "repliki": [
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 290.04,
+   "voice_end": 316.89,
+   "film_start": 290.04,
+   "film_end": 316.89,
+   "dur": 26.85,
+   "first": "так интересно услышать от Руби",
+   "repliki": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 316.89,
+   "voice_end": 352.014,
+   "film_start": 316.89,
+   "film_end": 352.014,
+   "dur": 35.124,
+   "first": "обсуждать их? Если нет, собира",
+   "repliki": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 352.01,
+   "voice_end": 377.097,
+   "film_start": 352.01,
+   "film_end": 377.097,
+   "dur": 25.087,
+   "first": "ни Киев не принимают предложен",
+   "repliki": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 377.09,
+   "voice_end": 403.172,
+   "film_start": 377.09,
+   "film_end": 403.172,
+   "dur": 26.082,
+   "first": "Дальше госсекретарь говорит ве",
+   "repliki": [
+    36,
+    37
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 403.18,
+   "voice_end": 438.831,
+   "film_start": 403.18,
+   "film_end": 438.831,
+   "dur": 35.651,
+   "first": "последовательность встреч? Сно",
+   "repliki": [
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 438.83,
+   "voice_end": 473.893,
+   "film_start": 438.83,
+   "film_end": 473.893,
+   "dur": 35.063,
+   "first": "а необходимость продолжать раз",
+   "repliki": [
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 473.89,
+   "voice_end": 498.47,
+   "film_start": 473.89,
+   "film_end": 498.47,
+   "dur": 24.58,
+   "first": "как в этот процесс войдёт Евро",
+   "repliki": [
+    44,
+    45
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 498.47,
+   "voice_end": 523.577,
+   "film_start": 498.47,
+   "film_end": 523.577,
+   "dur": 25.107,
+   "first": "прорыва они не добились. Но кр",
+   "repliki": [
+    46,
+    47
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 523.58,
+   "voice_end": 549.604,
+   "film_start": 523.58,
+   "film_end": 549.604,
+   "dur": 26.024,
+   "first": "расшифровки, причём начать мож",
+   "repliki": [
+    48,
+    49
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 549.6,
+   "voice_end": 575.85,
+   "film_start": 549.6,
+   "film_end": 575.85,
+   "dur": 26.25,
+   "first": "География не меняется в зависи",
+   "repliki": [
+    50,
+    51
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 575.85,
+   "voice_end": 599.763,
+   "film_start": 575.85,
+   "film_end": 599.763,
+   "dur": 23.913,
+   "first": "как следует из её слов. Речь д",
+   "repliki": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 599.76,
+   "voice_end": 625.76,
+   "film_start": 599.76,
+   "film_end": 625.76,
+   "dur": 26.0,
+   "first": "Приём Украины перенесёт часть ",
+   "repliki": [
+    54,
+    55
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 625.76,
+   "voice_end": 650.707,
+   "film_start": 625.76,
+   "film_end": 650.707,
+   "dur": 24.947,
+   "first": "вступление Украины и любой цен",
+   "repliki": [
+    56,
+    57
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 650.7,
+   "voice_end": 677.477,
+   "film_start": 650.7,
+   "film_end": 677.477,
+   "dur": 26.777,
+   "first": "Фон дер Ляйен могла бы назвать",
+   "repliki": [
+    58,
+    59
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 677.48,
+   "voice_end": 701.693,
+   "film_start": 677.48,
+   "film_end": 701.693,
+   "dur": 24.213,
+   "first": "госсекретарь говорит об уступк",
+   "repliki": [
+    60,
+    61
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 701.69,
+   "voice_end": 726.9,
+   "film_start": 701.69,
+   "film_end": 726.9,
+   "dur": 25.21,
+   "first": "Участникам пора назвать докуме",
+   "repliki": [
+    62,
+    63
+   ]
+  }
+ ]
+}
