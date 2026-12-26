@@ -178,7 +178,7 @@ def k_flagi_na_stolicah(t, T):
     for i, (nm, lo, la, code) in enumerate(caps):
         t0 = 0.4 + i * 0.7; k = ease_out_expo(seg(t, t0, t0 + 0.5))
         if k <= 0: continue
-        x, y = ok.xy(lo, la); fl = flag(code); fl = fl.resize((int(fl.width * (0.6 + 0.4 * k)), int(fl.height * (0.6 + 0.4 * k))))
+        x, y = ok.xy(lo, la); x = clamp(x, MX + 20, W - MX - 150); fl = flag(code); fl = fl.resize((int(fl.width * (0.6 + 0.4 * k)), int(fl.height * (0.6 + 0.4 * k))))
         d.line([(x, y), (x, y - 110)], fill=INK, width=4); im.alpha_composite(fl, (int(x), int(y - 110 - fl.height + 2))); d = ImageDraw.Draw(im)
         d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=INK); d.text((x + 10, y + 8), nm, font=font(HEAD, 30), fill=INK)
     title(d, "КТО ЗА СТОЛОМ")
