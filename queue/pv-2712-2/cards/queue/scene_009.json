@@ -1,0 +1,22 @@
+{
+ "scene": 9,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 10.8,
+ "anim": 10.8,
+ "tail_zoom": 0.045,
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "kwargs": {
+  "video": "cards/photo/card_009.mp4",
+  "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+  "side": "right",
+  "map_lon": 30.52,
+  "map_lat": 50.45,
+  "map_span": 14.0,
+  "map_country": "Украина",
+  "map_kick": "ТРИБУНАЛ · 2027",
+  "dur": 10.8,
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+ }
+}
