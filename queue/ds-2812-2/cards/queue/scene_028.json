@@ -1,0 +1,20 @@
+{
+ "scene": 28,
+ "view": "granica_es",
+ "card_view": "granica_es",
+ "dur": 14.8,
+ "anim": 14.8,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "accent": "Финляндия",
+  "kick": "Александр Стубб",
+  "title": "Безопасны ли вложения в Европе?",
+  "oblasti": [
+   "Финляндия"
+  ],
+  "seconds": 14.8,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
