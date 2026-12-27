@@ -1,0 +1,455 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 9.55,
+   "film_start": 0.0,
+   "film_end": 9.55,
+   "dur": 9.55,
+   "first": "Английский премьер настоятельн",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 9.55,
+   "voice_end": 19.1,
+   "film_start": 9.55,
+   "film_end": 19.1,
+   "dur": 9.55,
+   "first": "потребовали. Ну что ж, попробу",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 19.1,
+   "voice_end": 28.7,
+   "film_start": 19.1,
+   "film_end": 28.7,
+   "dur": 9.6,
+   "first": "тут я бы на месте английского ",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 28.7,
+   "voice_end": 38.7,
+   "film_start": 28.7,
+   "film_end": 38.7,
+   "dur": 10.0,
+   "first": "Бернем изложил свои требования",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 38.7,
+   "voice_end": 51.9,
+   "film_start": 38.7,
+   "film_end": 51.9,
+   "dur": 13.2,
+   "first": "будет ещё сильнее давить на Мо",
+   "repliki": [
+    5
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 51.9,
+   "voice_end": 57.4,
+   "film_start": 51.9,
+   "film_end": 57.4,
+   "dur": 5.5,
+   "first": "активов. Бернем, вы с российск",
+   "repliki": [
+    6
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 57.4,
+   "voice_end": 93.3,
+   "film_start": 57.4,
+   "film_end": 93.3,
+   "dur": 35.9,
+   "first": "что между желанием британского",
+   "repliki": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 93.3,
+   "voice_end": 123.5,
+   "film_start": 93.3,
+   "film_end": 123.5,
+   "dur": 30.2,
+   "first": "В две тысячи двадцать седьмом ",
+   "repliki": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 123.5,
+   "voice_end": 153.8,
+   "film_start": 123.5,
+   "film_end": 153.8,
+   "dur": 30.3,
+   "first": "во что они обходятся европейск",
+   "repliki": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 153.8,
+   "voice_end": 183.0,
+   "film_start": 153.8,
+   "film_end": 183.0,
+   "dur": 29.2,
+   "first": "Украине уже предоставили около",
+   "repliki": [
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 183.0,
+   "voice_end": 214.6,
+   "film_start": 183.0,
+   "film_end": 214.6,
+   "dur": 31.6,
+   "first": "природного газа и свыше шестис",
+   "repliki": [
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 214.6,
+   "voice_end": 241.5,
+   "film_start": 214.6,
+   "film_end": 241.5,
+   "dur": 26.9,
+   "first": "активов Банка России. Действия",
+   "repliki": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 241.5,
+   "voice_end": 275.2,
+   "film_start": 241.5,
+   "film_end": 275.2,
+   "dur": 33.7,
+   "first": "доходность растёт, и новые заи",
+   "repliki": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 275.2,
+   "voice_end": 304.1,
+   "film_start": 275.2,
+   "film_end": 304.1,
+   "dur": 28.9,
+   "first": "Чем больше инвесторов зададутс",
+   "repliki": [
+    28,
+    29
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 304.1,
+   "voice_end": 329.6,
+   "film_start": 304.1,
+   "film_end": 329.6,
+   "dur": 25.5,
+   "first": "что у финнов с Россией общая г",
+   "repliki": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 329.6,
+   "voice_end": 364.0,
+   "film_start": 329.6,
+   "film_end": 364.0,
+   "dur": 34.4,
+   "first": "входили в состав Швеции. Так ч",
+   "repliki": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 364.0,
+   "voice_end": 391.4,
+   "film_start": 364.0,
+   "film_end": 391.4,
+   "dur": 27.4,
+   "first": "российским президентом. Вот ка",
+   "repliki": [
+    35,
+    36
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 391.4,
+   "voice_end": 427.0,
+   "film_start": 391.4,
+   "film_end": 427.0,
+   "dur": 35.6,
+   "first": "если Бернем ещё через год напи",
+   "repliki": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 427.0,
+   "voice_end": 454.9,
+   "film_start": 427.0,
+   "film_end": 454.9,
+   "dur": 27.9,
+   "first": "что необходимо вкладываться в ",
+   "repliki": [
+    40,
+    41
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 454.9,
+   "voice_end": 482.6,
+   "film_start": 454.9,
+   "film_end": 482.6,
+   "dur": 27.7,
+   "first": "что за громкими словами о боль",
+   "repliki": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 482.6,
+   "voice_end": 517.9,
+   "film_start": 482.6,
+   "film_end": 517.9,
+   "dur": 35.3,
+   "first": "Французский бывший адмирал Жан",
+   "repliki": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 517.9,
+   "voice_end": 542.1,
+   "film_start": 517.9,
+   "film_end": 542.1,
+   "dur": 24.2,
+   "first": "совершенно серьёзно. Европейца",
+   "repliki": [
+    47,
+    48
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 542.1,
+   "voice_end": 568.4,
+   "film_start": 542.1,
+   "film_end": 568.4,
+   "dur": 26.3,
+   "first": "И почему действующий генерал Н",
+   "repliki": [
+    49,
+    50
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 568.4,
+   "voice_end": 593.0,
+   "film_start": 568.4,
+   "film_end": 593.0,
+   "dur": 24.6,
+   "first": "их суета продиктована страхом ",
+   "repliki": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 593.0,
+   "voice_end": 615.9,
+   "film_start": 593.0,
+   "film_end": 615.9,
+   "dur": 22.9,
+   "first": "во что Европе обошлась попытка",
+   "repliki": [
+    53,
+    54
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 615.9,
+   "voice_end": 642.2,
+   "film_start": 615.9,
+   "film_end": 642.2,
+   "dur": 26.3,
+   "first": "Вишо уже подсчитал, сколько ме",
+   "repliki": [
+    55,
+    56
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 642.2,
+   "voice_end": 667.8,
+   "film_start": 642.2,
+   "film_end": 667.8,
+   "dur": 25.6,
+   "first": "подождать. Но именно с единств",
+   "repliki": [
+    57,
+    58
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 667.8,
+   "voice_end": 681.04,
+   "film_start": 667.8,
+   "film_end": 681.04,
+   "dur": 13.24,
+   "first": "И что произойдёт, если перегов",
+   "repliki": [
+    59
+   ]
+  }
+ ]
+}
