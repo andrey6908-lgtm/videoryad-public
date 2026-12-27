@@ -1,0 +1,22 @@
+{
+ "scene": 44,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 12.6,
+ "anim": 12.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "video": "cards/photo/card_044.mp4",
+  "rows": [
+   "Призвал Европу просто подождать"
+  ],
+  "caption": "Экс-адмирал Франции Жан-Луи Вишо: Россия может рухнуть сама по себе",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 12.6,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
