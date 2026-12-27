@@ -1,0 +1,25 @@
+[
+ {
+  "scene": 3,
+  "view": "dva_slova_razlom",
+  "card_view": "dva_slova_razlom",
+  "dur": 9.6,
+  "anim": 9.6,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Дальше — история с европейскими деньгами",
+   "seconds": 9.6,
+   "top": {
+    "text": "ПРИДЕРЖАЛ",
+    "source": ""
+   },
+   "bottom": {
+    "text": "КОНЕЙ",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
