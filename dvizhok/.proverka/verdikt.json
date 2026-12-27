@@ -22,6 +22,9 @@
   "kadry/r_032.mp4": "adbd4ea19aa41d39ebbc0c7c2f47f55d",
   "kadry/r_031.mp4": "bb13db588dc48451de86b33ef9ffde3e"
  },
- "bad": [],
- "ts": "2026-12-27 12:57"
+ "bad": [
+  "kadry/r_002.mp4",
+  "kadry/r_003.jpg"
+ ],
+ "ts": "2026-12-27 13:02"
 }
