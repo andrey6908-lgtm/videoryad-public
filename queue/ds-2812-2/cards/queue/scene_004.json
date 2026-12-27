@@ -1,0 +1,17 @@
+{
+ "scene": 4,
+ "view": "bars_citat",
+ "card_view": "bars_citat",
+ "dur": 10.0,
+ "anim": 10.0,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "Энди Бернем|Россия должна вывести войска с Украины"
+  ],
+  "seconds": 10.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

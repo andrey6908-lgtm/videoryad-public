@@ -1,0 +1,260 @@
+{
+ "10": {
+  "klip": "images/scene_010.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "33dc0f48ad9fe648310652ad7450cf10",
+  "vid": "qa_scene"
+ },
+ "11": {
+  "klip": "images/scene_011.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "ae1ea654521c045895cc3a28b151264b",
+  "vid": "doc"
+ },
+ "12": {
+  "klip": "images/scene_012.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "56b97da8221ecf5e8e04b4e3b3fe4802",
+  "vid": "karta_brifing"
+ },
+ "13": {
+  "klip": "images/scene_013.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "396f6fefeeda740101112e1b5f428e54",
+  "vid": "podcherk_begushchiy"
+ },
+ "14": {
+  "klip": "images/scene_014.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "3b2955fb61f50fc295b8121b96aaf4de",
+  "vid": "dva_chisla"
+ },
+ "16": {
+  "klip": "images/scene_016.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "730728dff779db37dcc7bb87107bea30",
+  "vid": "shkala_vremeni"
+ },
+ "17": {
+  "klip": "images/scene_017.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "767bc7e48374086ab429e3c469699b68",
+  "vid": "dosye_shtamp"
+ },
+ "18": {
+  "klip": "images/scene_018.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "394bb8bcbd7bbbc137d6a9d416ebf8a5",
+  "vid": "schet_na_oplatu"
+ },
+ "2": {
+  "klip": "images/scene_002.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "e92ac7ee5a3ceaf8aa360b5350501291",
+  "vid": "zal"
+ },
+ "20": {
+  "klip": "images/scene_020.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "cc0b99645a0292edf19f1cfe2a6e87ad",
+  "vid": "badge"
+ },
+ "21": {
+  "klip": "images/scene_021.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "c480b371ae448108f3538c43602c2993",
+  "vid": "video_okno.video_okno"
+ },
+ "23": {
+  "klip": "images/scene_023.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "7ca37419a6fb845943b03a6cf44bc5c4",
+  "vid": "charts.network"
+ },
+ "24": {
+  "klip": "images/scene_024.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "08900f61f67091c04d93be5bf4f80f5c",
+  "vid": "tape"
+ },
+ "27": {
+  "klip": "images/scene_027.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "615fa6cff1e65a5c123b55d1bebd67ac",
+  "vid": "beydzh"
+ },
+ "28": {
+  "klip": "images/scene_028.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "ad996fa7e1406017c21e632e92a087c0",
+  "vid": "granica_es"
+ },
+ "29": {
+  "klip": "images/scene_029.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "a9f9a74b973801e08aa0849d15ccef22",
+  "vid": "kontrast_shrift"
+ },
+ "30": {
+  "klip": "images/scene_030.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "918696c66bb8343b1971a08e5054e62a",
+  "vid": "video_okno.video_okno"
+ },
+ "31": {
+  "klip": "images/scene_031.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "2a7d99b7695629dab55e0eb20828a756",
+  "vid": "marshrut_stolic"
+ },
+ "32": {
+  "klip": "images/scene_032.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "d7bd2c1a9e3dd48fc01ed028af37c20d",
+  "vid": "kavychki_krupno"
+ },
+ "33": {
+  "klip": "images/scene_033.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "ce8a58ee390c30ec13a48cd206132f99",
+  "vid": "lestnica_etapov"
+ },
+ "34": {
+  "klip": "images/scene_034.mp4",
+  "kogda": "2026-12-27 12:22",
+  "md5": "580a884be9370493eeb00aa850b33eca",
+  "vid": "video_okno.video_okno"
+ },
+ "36": {
+  "klip": "images/scene_036.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "4e13e2690164fbe1fed60e1c986781fa",
+  "vid": "obeshchali_sdelali"
+ },
+ "38": {
+  "klip": "images/scene_038.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "f0aa7c5c846191fcfa0d8bd176cbf6f7",
+  "vid": "video_okno.video_okno"
+ },
+ "4": {
+  "klip": "images/scene_004.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "8a24f33b5288f6a04349e37633dbaa9a",
+  "vid": "bars_citat"
+ },
+ "40": {
+  "klip": "images/scene_040.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "7e7441d001171e1c68e6c2c7f884cb30",
+  "vid": "tsitata_slova"
+ },
+ "41": {
+  "klip": "images/scene_041.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "abd874bef725c1f8d91405bbc4e7858c",
+  "vid": "siluet_rol_svyazi"
+ },
+ "42": {
+  "klip": "images/scene_042.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "8a80ec59435caa72a1ac9fc6f002d4a1",
+  "vid": "infopanel_strany"
+ },
+ "43": {
+  "klip": "images/scene_043.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "cdc436f9bac388c8eac1861fc2b431a6",
+  "vid": "vopros_tri_podzagolovka"
+ },
+ "44": {
+  "klip": "images/scene_044.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "2997ab2a7d58d1af5636f4252793dbc6",
+  "vid": "tv_v_komnate"
+ },
+ "45": {
+  "klip": "images/scene_045.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "4a8bcbc06975251d753de21968ced1e5",
+  "vid": "svodka_dnya"
+ },
+ "46": {
+  "klip": "images/scene_046.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "627f1d8fd4a5b47b2711ef903beaa63c",
+  "vid": "slovar_karta"
+ },
+ "47": {
+  "klip": "images/scene_047.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "a18fd340a067c65a3e08dc2df5b74bad",
+  "vid": "pesochnye_chasy"
+ },
+ "50": {
+  "klip": "images/scene_050.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "693536834d39036f829273db546b12e4",
+  "vid": "sceny.prolog"
+ },
+ "51": {
+  "klip": "images/scene_051.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "ad5c96df808f0189390586047de8a28f",
+  "vid": "flagi_na_stolicah"
+ },
+ "52": {
+  "klip": "images/scene_052.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "80bf79b316d94a730e63029a96100067",
+  "vid": "zal_pol"
+ },
+ "53": {
+  "klip": "images/scene_053.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "a556bb46c6ac14e262bec49250a6c74c",
+  "vid": "slovo_vzryv"
+ },
+ "56": {
+  "klip": "images/scene_056.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "607b91336634a5673ff50412577ba946",
+  "vid": "protiv"
+ },
+ "57": {
+  "klip": "images/scene_057.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "533bb8a4c39c4abc9fb07c02fb475fec",
+  "vid": "gruppa_podsvetka"
+ },
+ "58": {
+  "klip": "images/scene_058.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "58a61ecd3070524795fa25fbd8be38cc",
+  "vid": "citata_na_blanke"
+ },
+ "59": {
+  "klip": "images/scene_059.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "402a28379b0e33cdcc69598ccdbebc8a",
+  "vid": "pustaya_ramka"
+ },
+ "6": {
+  "klip": "images/scene_006.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "f9d316869f20c09b111e04ce655da466",
+  "vid": "zona_svechenie"
+ },
+ "7": {
+  "klip": "images/scene_007.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "f8358faafeabc928e8e8a32ab9b4ec71",
+  "vid": "siluety_i_vopros"
+ },
+ "9": {
+  "klip": "images/scene_009.mp4",
+  "kogda": "2026-12-27 13:23",
+  "md5": "627db028f9c56325b8e3e6745948b08f",
+  "vid": "paper_typed"
+ }
+}

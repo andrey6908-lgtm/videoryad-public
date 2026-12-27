@@ -1,0 +1,20 @@
+{
+ "scene": 43,
+ "view": "vopros_tri_podzagolovka",
+ "card_view": "vopros_tri_podzagolovka",
+ "dur": 12.6,
+ "anim": 12.6,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "title": "КОМУ СТАНЕТ ЛУЧШЕ?",
+  "rows": [
+   "Если начнётся большая война",
+   "Европейским политикам?",
+   "Или их людям?"
+  ],
+  "seconds": 12.6,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

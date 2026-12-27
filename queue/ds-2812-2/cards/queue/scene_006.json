@@ -1,0 +1,19 @@
+{
+ "scene": 6,
+ "view": "zona_svechenie",
+ "card_view": "zona_svechenie",
+ "dur": 5.5,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "accent": "Россия",
+  "kick": "Договорились ли?",
+  "title": "СРОКИ ВЫВОДА",
+  "lon_c": 105.32,
+  "lat_c": 61.52,
+  "country": "Россия",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
