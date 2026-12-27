@@ -1,0 +1,252 @@
+[
+ {
+  "scene": 4,
+  "view": "bars_citat",
+  "card_view": "bars_citat",
+  "dur": 10.0,
+  "anim": 10.0,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "rows": [
+    "Энди Бернем|Россия должна вывести войска с Украины"
+   ],
+   "seconds": 10.0,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "zacherknuto_zameneno",
+  "card_view": "zacherknuto_zameneno",
+  "dur": 5.5,
+  "anim": 5.5,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "С Россией уже договорились о сроках вывода войск?",
+   "seconds": 5.5,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "siluety_i_vopros",
+  "card_view": "siluety_i_vopros",
+  "dur": 10.6,
+  "anim": 10.6,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Как заставить Москву выполнить требование?",
+   "rows": [
+    "Британский премьер",
+    "Российское командование",
+    "В чём разница?"
+   ],
+   "seconds": 10.6,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 9.5,
+  "anim": 9.5,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.5,
+   "text": "У британского премьера есть и финансовый план",
+   "rows": [
+    "Что если бы такие требования предъявили Британии?=Не ответили"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "podcherk_begushchiy",
+  "card_view": "podcherk_begushchiy",
+  "dur": 9.3,
+  "anim": 9.3,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "rows": [
+    "Деньги уже нашлись",
+    "Осталось решить, как ими распорядиться"
+   ],
+   "seconds": 9.3,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "dva_chisla",
+  "card_view": "dva_chisla",
+  "dur": 11.1,
+  "anim": 11.1,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "ПОМОЩЬ ЛОНДОНА",
+   "rows": [
+    "10 МЛРД £|помощь Украине",
+    "3 МЛРД £|военная поддержка"
+   ],
+   "seconds": 11.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "schet_na_oplatu",
+  "card_view": "schet_na_oplatu",
+  "dur": 10.0,
+  "anim": 10.0,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Деньги заблокированы",
+   "rows": [
+    "Доходы активов|обеспечивали кредиты",
+    "Основная сумма|заблокирована"
+   ],
+   "seconds": 10.0,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.7,
+  "anim": 11.7,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_021.mp4",
+   "rows": [
+    "Экс-замминистра Канады, советник Зеленского"
+   ],
+   "caption": "Христя Фриланд: Саудовская Аравия убеждала европейцев",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 11.7,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "kontrast_shrift",
+  "card_view": "kontrast_shrift",
+  "dur": 14.1,
+  "anim": 14.1,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Войну нельзя закончить без разговора с Путиным",
+   "seconds": 14.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.7,
+  "anim": 12.7,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_030.mp4",
+   "rows": [
+    "Долгая история взаимоотношений"
+   ],
+   "caption": "Граница с Россией 1340 км, около 30 войн с XIV века",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.7,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "marshrut_stolic",
+  "card_view": "marshrut_stolic",
+  "dur": 12.8,
+  "anim": 12.8,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Финские земли в составе Швеции до 1809",
+   "tochki": [
+    "Стокгольм=18.06,59.33"
+   ],
+   "seconds": 12.8,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "kavychki_krupno",
+  "card_view": "kavychki_krupno",
+  "dur": 12.9,
+  "anim": 12.9,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "В России ключевые решения исторически принимает один человек",
+   "seconds": 12.9,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "tsitata_slova",
+  "card_view": "tsitata_slova",
+  "dur": 15.8,
+  "anim": 15.8,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Мир в их собственных интересах, разногласия решать политически",
+   "author": "Алекс Стубб",
+   "seconds": 15.8,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 10.2,
+  "anim": 10.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_044.mp4",
+   "caption": "",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
