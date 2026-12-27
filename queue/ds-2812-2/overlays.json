@@ -1,0 +1,48 @@
+{
+ "anchor": "top",
+ "8": {
+  "text": {
+   "words": "ГОД НАЗАД — ИНАЧЕ",
+   "color": "yellow",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "15": {
+  "text": {
+   "words": "СТОРМ ШАДОУ",
+   "color": "white",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "19": {
+  "text": {
+   "words": "МЕХАНИЗМА НЕТ",
+   "color": "yellow",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "55": {
+  "text": {
+   "words": "СКОЛЬКО ЖДАТЬ",
+   "color": "white",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "54": {
+  "text": {
+   "words": "МЕХАНИЗМА НЕТ",
+   "color": "yellow",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ }
+}
