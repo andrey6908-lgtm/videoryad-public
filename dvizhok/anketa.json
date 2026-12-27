@@ -8,10 +8,10 @@
    "material": "kadry/r_001.jpg",
    "sushchestvitelnye": [
     {
-     "slovo": "Английский",
+     "slovo": "премьер",
      "tip": "person",
-     "kto": "Энди Бернем",
-     "file": "kadry/r_028.mp4"
+     "kto": "английский премьер",
+     "file": "kadry/r_006.mp4"
     },
     {
      "slovo": "Английский",
@@ -27,7 +27,7 @@
      "tip": "object",
      "chto": "карта России и Украины",
      "gde": "Россия и Украина",
-     "file": "kadry/r_013.mp4"
+     "file": "kartochki/scene_012.mp4"
     },
     {
      "slovo": "России",
@@ -76,7 +76,7 @@
      "tip": "object",
      "chto": "британское требование к России",
      "gde": "Великобритания",
-     "file": "kadry/r_002.mp4"
+     "file": "kadry/r_020.mp4"
     },
     {
      "slovo": "России",
@@ -116,7 +116,7 @@
      "tip": "object",
      "chto": "план в отношении российских денег",
      "gde": "Великобритания",
-     "file": "kadry/r_026.jpg"
+     "file": "kadry/r_019.jpg"
     }
    ],
    "udar": {
@@ -154,19 +154,14 @@
      "goroda": [
       "Лондон"
      ],
-     "yarlyk": "Европейские деньги",
-     "file": "kartochki/scene_021.mp4"
+     "yarlyk": "Европейские деньги"
     },
     {
      "slovo": "деньги",
-     "tip": "question",
-     "vid": "dosye",
-     "title": "Чья позиция?",
-     "stroki": [
-      "Деньги",
-      "Лондон",
-      "Позиция"
-     ]
+     "tip": "object",
+     "chto": "европейские деньги",
+     "gde": "Европа",
+     "file": "kadry/r_023.mp4"
     },
     {
      "slovo": "Лондоне",
@@ -184,11 +179,11 @@
      "tip": "object",
      "chto": "позиция премьера по европейским деньгам",
      "gde": "Великобритания",
-     "file": "kadry/r_019.jpg"
+     "file": "kadry/r_022.jpg"
     }
    ],
    "udar": {
-    "slovo": "поперхнутся",
+    "slovo": "история",
     "tekst": "ПОПЕРХНУТСЯ",
     "vid": "slam_white",
     "mesto": "top"
@@ -202,8 +197,8 @@
    "sushchestvitelnye": [
     {
      "slovo": "Бернем",
-     "tip": "persony",
-     "kto": "Бернем",
+     "tip": "person",
+     "kto": "Энди Бернем",
      "file": "kadry/r_004.mp4"
     },
     {
@@ -211,14 +206,14 @@
      "tip": "object",
      "chto": "авторская колонка в британской газете",
      "gde": "Великобритания",
-     "file": "kartochki/scene_029.mp4"
+     "file": "kadry/r_024.mp4"
     },
     {
      "slovo": "требования",
      "tip": "object",
-     "chto": "требования Бернема к России",
+     "chto": "требования Бернема",
      "gde": "Великобритания",
-     "file": "kadry/r_023.mp4"
+     "file": "kadry/r_027.mp4"
     },
     {
      "slovo": "британской",
@@ -307,7 +302,7 @@
      "tip": "object",
      "chto": "заявленные меры поддержки",
      "gde": "Великобритания",
-     "file": "kadry/r_020.mp4"
+     "file": "kadry/r_028.mp4"
     }
    ],
    "udar": {
@@ -328,7 +323,7 @@
      "tip": "object",
      "chto": "вопрос о сроках вывода российской армии",
      "gde": "Великобритания",
-     "file": "kadry/r_031.mp4"
+     "file": "kadry/r_029.mp4"
     },
     {
      "slovo": "вывода",
@@ -345,14 +340,14 @@
      "tip": "object",
      "chto": "вопрос о договорённости",
      "gde": "Великобритания",
-     "file": "kadry/r_024.mp4"
+     "file": "kadry/r_032.mp4"
     },
     {
      "slovo": "договорились",
      "tip": "object",
      "chto": "ответ на вопрос о договорённости",
      "gde": "Великобритания",
-     "file": "kadry/r_025.jpg"
+     "file": "kadry/r_031.mp4"
     },
     {
      "slovo": "сроках",
