@@ -1,0 +1,15 @@
+{
+ "scene": 6,
+ "view": "kavychki_krupno",
+ "card_view": "kavychki_krupno",
+ "dur": 9.48,
+ "anim": 9.48,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Бёрнем, вы с российской армией о сроках её вывода уже договорились?",
+  "seconds": 9.48,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

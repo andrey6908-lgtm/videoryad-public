@@ -1,0 +1,19 @@
+{
+ "scene": 30,
+ "view": "tri_fakta_kaskad",
+ "card_view": "tri_fakta_kaskad",
+ "dur": 12.7,
+ "anim": 12.7,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "Граница Финляндия-Россия|1340 км",
+   "С XIV века|около 30 войн",
+   "Долгая история отношений"
+  ],
+  "seconds": 12.7,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
