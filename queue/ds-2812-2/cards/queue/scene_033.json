@@ -1,0 +1,19 @@
+{
+ "scene": 33,
+ "view": "lestnica_etapov",
+ "card_view": "lestnica_etapov",
+ "dur": 10.9,
+ "anim": 10.9,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "Руководители коммунистической партии",
+   "Президент",
+   "Конкретный вывод?"
+  ],
+  "seconds": 10.9,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
