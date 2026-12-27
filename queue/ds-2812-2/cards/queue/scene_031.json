@@ -1,0 +1,18 @@
+{
+ "scene": 31,
+ "view": "marshrut_stolic",
+ "card_view": "marshrut_stolic",
+ "dur": 12.8,
+ "anim": 12.8,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "title": "Финские земли в составе Швеции до 1809",
+  "tochki": [
+   "Стокгольм=18.06,59.33"
+  ],
+  "seconds": 12.8,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
