@@ -1,0 +1,19 @@
+{
+ "scene": 14,
+ "view": "dva_chisla",
+ "card_view": "dva_chisla",
+ "dur": 11.1,
+ "anim": 11.1,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "title": "ПОМОЩЬ ЛОНДОНА",
+  "rows": [
+   "10 МЛРД £|помощь Украине",
+   "3 МЛРД £|военная поддержка"
+  ],
+  "seconds": 11.1,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
