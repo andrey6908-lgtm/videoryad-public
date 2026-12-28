@@ -1,0 +1,15 @@
+{
+ "scene": 72,
+ "view": "citata_na_blanke",
+ "card_view": "citata_na_blanke",
+ "dur": 5.3,
+ "anim": 5.3,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "С две тысячи четырнадцатого года и вплоть до две тысячи двадцать второго",
+  "seconds": 5.3,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

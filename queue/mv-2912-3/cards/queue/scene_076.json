@@ -1,0 +1,16 @@
+{
+ "scene": 76,
+ "view": "tsitata_slova",
+ "card_view": "tsitata_slova",
+ "dur": 10.2,
+ "anim": 10.2,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Она считает вопросом собственной безопасности",
+  "author": "Москва",
+  "seconds": 10.2,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

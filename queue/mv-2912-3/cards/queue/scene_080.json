@@ -1,0 +1,23 @@
+{
+ "scene": 80,
+ "view": "dva_slova_razlom",
+ "card_view": "dva_slova_razlom",
+ "dur": 6.3,
+ "anim": 6.3,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Одна и та же угроза бывает уважительной причиной или пропагандой",
+  "seconds": 6.3,
+  "top": {
+   "text": "",
+   "source": ""
+  },
+  "bottom": {
+   "text": "",
+   "source": ""
+  },
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
