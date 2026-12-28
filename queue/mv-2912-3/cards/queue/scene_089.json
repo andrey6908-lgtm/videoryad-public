@@ -1,0 +1,17 @@
+{
+ "scene": 89,
+ "view": "schet_na_oplatu",
+ "card_view": "schet_na_oplatu",
+ "dur": 6.6,
+ "anim": 6.6,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "rows": [
+   "ЗА БЕЗОПАСНОСТЬ|платит продавец"
+  ],
+  "seconds": 6.6,
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}

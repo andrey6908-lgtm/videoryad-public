@@ -1,0 +1,21 @@
+{
+ "scene": 4,
+ "view": "pereskaz",
+ "card_view": "pereskaz",
+ "dur": 10.2,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 10.2,
+  "items": [
+   "Другие фамилии",
+   "Другие страны",
+   "Открытие будет"
+  ],
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_004.jpg"
+ }
+}

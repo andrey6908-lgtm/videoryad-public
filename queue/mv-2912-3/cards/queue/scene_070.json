@@ -1,0 +1,27 @@
+{
+ "scene": 70,
+ "view": "dva_siluet_stol",
+ "card_view": "dva_siluet_stol",
+ "dur": 7.1,
+ "anim": 7.1,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "rows": [
+   "Американские солдаты|В Гуантанамо",
+   "Чужие мастерские|Тема разговора"
+  ],
+  "seconds": 7.1,
+  "top": {
+   "text": "",
+   "source": ""
+  },
+  "bottom": {
+   "text": "",
+   "source": ""
+  },
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_070.jpg"
+ }
+}
