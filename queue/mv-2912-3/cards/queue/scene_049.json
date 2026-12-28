@@ -1,0 +1,17 @@
+{
+ "scene": 49,
+ "view": "film.film_single",
+ "card_view": "film_frame",
+ "dur": 9.7,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "photo": "cards/photo/card_049.jpg",
+  "kick": "Перед вторжением в Ирак",
+  "title": "Пробирку помнят до сих пор",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_049.jpg"
+ }
+}

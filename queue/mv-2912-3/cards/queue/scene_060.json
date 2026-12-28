@@ -1,0 +1,17 @@
+{
+ "scene": 60,
+ "view": "schetchik_deneg",
+ "card_view": "schetchik_deneg",
+ "dur": 9.3,
+ "anim": 9.3,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Пока кубинцы сидят в очереди за электричеством",
+  "value": "20",
+  "seconds": 9.3,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_060.jpg"
+ }
+}

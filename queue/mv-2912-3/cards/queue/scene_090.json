@@ -1,0 +1,18 @@
+{
+ "scene": 90,
+ "view": "note_typed",
+ "card_view": "note_typed",
+ "dur": 3.5,
+ "anim": 3.5,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 3.5,
+  "text": "в приказчиках ходит|Пентагон|—и нет места для рынка",
+  "author": "диктор",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_090.jpg"
+ }
+}

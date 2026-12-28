@@ -1,0 +1,25 @@
+{
+ "scene": 59,
+ "view": "duel",
+ "card_view": "duel",
+ "dur": 8.4,
+ "anim": 3.2,
+ "tail_zoom": 0.035,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "top": {
+   "who": "",
+   "text": "Терпение",
+   "accent": null,
+   "source": ""
+  },
+  "bottom": {
+   "who": "",
+   "text": "Новый удар",
+   "accent": null,
+   "source": ""
+  },
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ }
+}
