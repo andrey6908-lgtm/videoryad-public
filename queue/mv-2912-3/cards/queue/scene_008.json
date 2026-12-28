@@ -1,0 +1,23 @@
+{
+ "scene": 8,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 8.6,
+ "anim": 8.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "photo": "cards/photo/card_008.jpg",
+  "caption": "Беспилотники кубинской разработки",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "side": "right",
+  "map_lon": -77.0,
+  "map_lat": 21.5,
+  "map_span": 14.0,
+  "map_country": "Куба",
+  "dur": 8.6,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_008.jpg"
+ }
+}
