@@ -1,0 +1,16 @@
+{
+ "scene": 11,
+ "view": "kavychki_krupno",
+ "card_view": "kavychki_krupno",
+ "dur": 10.5,
+ "anim": 10.5,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Шестьдесят восемь лет, по его словам, здешняя система приносила людям одно угнетение и нищету",
+  "seconds": 10.5,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_011.jpg"
+ }
+}
