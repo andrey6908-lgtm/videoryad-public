@@ -1,0 +1,23 @@
+{
+ "scene": 12,
+ "view": "bylo_stalo",
+ "card_view": "bylo_stalo",
+ "dur": 7.9,
+ "anim": 7.9,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "seconds": 7.9,
+  "top": {
+   "text": "Красивая арифметика",
+   "source": ""
+  },
+  "bottom": {
+   "text": "Без десятилетий усмирения",
+   "source": ""
+  },
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_012.jpg"
+ }
+}

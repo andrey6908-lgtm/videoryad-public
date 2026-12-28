@@ -1,0 +1,30 @@
+{
+ "scene": 57,
+ "view": "charts.line",
+ "card_view": "line",
+ "dur": 7.8,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "x_labels": [
+   "Люди",
+   "Забота",
+   "Выбор"
+  ],
+  "series": [
+   {
+    "name": "",
+    "values": [
+     1.0,
+     2.0,
+     1.0
+    ]
+   }
+  ],
+  "source": "Анализ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_057.jpg"
+ }
+}

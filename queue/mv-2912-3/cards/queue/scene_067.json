@@ -1,0 +1,23 @@
+{
+ "scene": 67,
+ "view": "shkala_vremeni",
+ "card_view": "shkala_vremeni",
+ "dur": 6.9,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "marks": [
+   "1900=Начало политики",
+   "1960=Холодная война",
+   "2000=После холодной войны"
+  ],
+  "spans": [
+   "1900=2000=100+ лет одной политики=broken"
+  ],
+  "thumbs": [],
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_067.jpg"
+ }
+}

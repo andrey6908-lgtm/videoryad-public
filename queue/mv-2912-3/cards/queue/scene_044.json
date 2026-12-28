@@ -1,0 +1,15 @@
+{
+ "scene": 44,
+ "view": "poster.poster",
+ "dur": 5.9,
+ "anim": 5.9,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "title": "Глубина нависшей опасности",
+  "hero_photo": "cards/photo/card_044.jpg",
+  "watermark": "МАТРИЦА ВЛАСТИ"
+ },
+ "mode": "frame"
+}

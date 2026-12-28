@@ -1,0 +1,19 @@
+{
+ "scene": 56,
+ "view": "termometr",
+ "card_view": "termometr",
+ "dur": 5.5,
+ "anim": 5.5,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Темнота бьёт и по связи",
+  "rows": [
+   "Нет света|50"
+  ],
+  "seconds": 5.5,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_056.jpg"
+ }
+}
