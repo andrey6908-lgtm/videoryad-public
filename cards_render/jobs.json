@@ -1,0 +1,457 @@
+[
+ {
+  "scene": 4,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 10.2,
+   "items": [
+    "Другие фамилии",
+    "Другие страны",
+    "Открытие будет"
+   ],
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_004.jpg"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 7.0,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 7.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Вот, значит, как устроен порядок",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 7.0,
+    "fon": "fon_006.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "Вот, значит, как устроен порядок",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 7.0,
+   "fon": "fon_006.jpg"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "bylo_stalo",
+  "card_view": "bylo_stalo",
+  "dur": 7.9,
+  "anim": 7.9,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "seconds": 7.9,
+   "top": {
+    "text": "Красивая арифметика",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Без десятилетий усмирения",
+    "source": ""
+   },
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_012.jpg"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "doc",
+  "card_view": "doc",
+  "dur": 4.5,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Сначала человеку не дают заработать, а потом с постным лицом показывают пальцем на его пустой карман",
+   "mark": "ЧЕЛОВЕКУ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_014.jpg"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 10.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "И это, оказывается, называется спасением кубинцев",
+   "words": [
+    "ЭТО",
+    "КАКОЕ"
+   ],
+   "sheets": [
+    "оказывается",
+    "называется спасением кубинцев",
+    "Объясните",
+    "какое отношение к благополучию людей",
+    "продавать"
+   ],
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 10.1,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_015.jpg"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 7.4,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Логика выходит железная сосед обязан сидеть без денег, без топлива и без станков, зато с благодарностью за заботу",
+   "accent": "благодарностью",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_017.jpg"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 5.4,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "где кубинцы делали и проверяли воздушные и амфибийные беспилотники",
+   "accent": "беспилотники",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_024.jpg"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 8.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "accent": "Куба",
+   "kick": "КОНТРОЛЬ ИЗ МОРЯ",
+   "title": "ПРЕДЕЛЫ ОБОРОНЫ",
+   "lon_c": -77.78,
+   "lat_c": 21.52,
+   "country": "Куба",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_033.jpg"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 8.4,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "снесут ещё один цех, следом выкатят новые условия, и спросить за это будет не с кого",
+   "accent": "выкатят",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 5.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Опасным в Вашингтоне признали сам факт существования такого производства",
+   "accent": "Вашингтоне",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 8.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.6,
+   "items": [
+    "Поводов для удара",
+    "В ловушке"
+   ],
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_041.jpg"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "beydzh",
+  "card_view": "beydzh",
+  "dur": 6.5,
+  "anim": 6.5,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "которые в условиях блокады умудряются конструировать технику, вызывают уважение",
+   "seconds": 6.5,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 6.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 6.5,
+   "left": "ВЫДУМКА",
+   "right": "ФАКТ",
+   "items": [
+    "Откуда взялась",
+    "Кто создавал",
+    "Сколько лет",
+    "Что Гавана ответит"
+   ],
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_052.jpg"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 8.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.8,
+   "text": "БЕЗ СРЕДСТВ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_054.jpg"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "termometr",
+  "card_view": "termometr",
+  "dur": 5.5,
+  "anim": 5.5,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Темнота бьёт и по связи",
+   "rows": [
+    "Нет света|50"
+   ],
+   "seconds": 5.5,
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_056.jpg"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "charts.line",
+  "card_view": "line",
+  "dur": 7.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "x_labels": [
+    "Люди",
+    "Забота",
+    "Выбор"
+   ],
+   "series": [
+    {
+     "name": "",
+     "values": [
+      1.0,
+      2.0,
+      1.0
+     ]
+    }
+   ],
+   "source": "Анализ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_057.jpg"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 6.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "marks": [
+    "1962=Начало",
+    "1992=Волна",
+    "2024=Век"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_067.jpg"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 10.2,
+  "anim": 10.2,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "data": [
+    "США",
+    "Куба"
+   ],
+   "title": "Вашингтон рассуждает о том, какая",
+   "accent": [
+    "США"
+   ],
+   "mode": "bubble",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 72,
+  "view": "citata_na_blanke",
+  "card_view": "citata_na_blanke",
+  "dur": 5.3,
+  "anim": 5.3,
+  "tail_zoom": 0.0,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "С две тысячи четырнадцатого года и вплоть до две тысячи двадцать второго",
+   "seconds": 5.3,
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ },
+ {
+  "scene": 78,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.0,
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 8.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Вашингтонская логика",
+    "channel": "МАТРИЦА ВЛАСТИ",
+    "watermark": "МАТРИЦА ВЛАСТИ",
+    "dur": 8.0,
+    "sobytiya": [
+     "2014 Начало",
+     "2022 Эскалация",
+     "2026 Логика"
+    ],
+    "fon": "fon_078.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "Вашингтонская логика",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.0,
+   "sobytiya": [
+    "2014 Начало",
+    "2022 Эскалация",
+    "2026 Логика"
+   ],
+   "fon": "fon_078.jpg"
+  }
+ },
+ {
+  "scene": 82,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 11.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "text": "Ни одно сильное государство не потерпит у своих границ вооружённой группировки, от которой исходит хоть малейшая опасность",
+   "kick": "УСЛОВИЕ",
+   "title": "ПРИГОВОР СОСЕДУ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "fon": "fon_082.jpg"
+  }
+ },
+ {
+  "scene": 93,
+  "view": "coin_layer",
+  "card_view": "coin_layer",
+  "dur": 8.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "kwargs": {
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.4,
+   "accent": "ЕВРОПЕ",
+   "title": "Напишите в комментариях, чем на это",
+   "watermark": "МАТРИЦА ВЛАСТИ"
+  }
+ }
+]
