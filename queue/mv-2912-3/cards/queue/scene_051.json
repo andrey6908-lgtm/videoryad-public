@@ -1,0 +1,18 @@
+{
+ "scene": 51,
+ "view": "otbivka",
+ "card_view": "otbivka",
+ "dur": 3.5,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "dur": 3.5,
+  "accent": "Откуда взялась угроза?",
+  "kick": "Прежде чем ужаснуться",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_051.jpg"
+ }
+}

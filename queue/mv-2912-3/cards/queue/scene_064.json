@@ -1,0 +1,16 @@
+{
+ "scene": 64,
+ "view": "nota_podpis",
+ "card_view": "nota_podpis",
+ "dur": 11.8,
+ "anim": 11.8,
+ "tail_zoom": 0.0,
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "kwargs": {
+  "text": "Гуантанамо. Военная база США на территории Кубы",
+  "seconds": 11.8,
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "fon": "cards/photo/fon_064.jpg"
+ }
+}

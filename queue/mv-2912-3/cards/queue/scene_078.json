@@ -1,0 +1,39 @@
+{
+ "scene": 78,
+ "view": "sceny.relsy",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 8.0,
+ "channel": "МАТРИЦА ВЛАСТИ",
+ "watermark": "МАТРИЦА ВЛАСТИ",
+ "cfg": {
+  "view": "relsy",
+  "seconds": 8.0,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "Вашингтонская логика",
+   "channel": "МАТРИЦА ВЛАСТИ",
+   "watermark": "МАТРИЦА ВЛАСТИ",
+   "dur": 8.0,
+   "sobytiya": [
+    "2014 Начало",
+    "2022 Эскалация",
+    "2026 Логика"
+   ],
+   "fon": "cards/photo/fon_078.jpg"
+  }
+ },
+ "kwargs": {
+  "text": "Вашингтонская логика",
+  "channel": "МАТРИЦА ВЛАСТИ",
+  "watermark": "МАТРИЦА ВЛАСТИ",
+  "dur": 8.0,
+  "sobytiya": [
+   "2014 Начало",
+   "2022 Эскалация",
+   "2026 Логика"
+  ],
+  "fon": "cards/photo/fon_078.jpg"
+ }
+}
