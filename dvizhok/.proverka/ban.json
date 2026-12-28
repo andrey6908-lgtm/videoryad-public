@@ -1,28 +1,22 @@
 {
  "отпечатки": {
   "foto/persony/ТРАМП/20261224_bort_01_7699x4879.jpg": "fb95044d72186883c3161dd3373bd56c",
-  "kadry/r_004.mp4": "699cb3db3f695e6a86462441a83636ed",
   "kartochki/scene_036.mp4": "9691482dadf8832627661b273cdcaeb3",
   "kadry/r_021.mp4": "a9dd59f98088d86a4253ce31bbcb1d55",
   "kartochki/scene_038.mp4": "707e0f6c0f8531f2dacd8d2b47e1cf7f",
   "kartochki/scene_051.mp4": "d63cfb1b03c201d8b94e4a2b1774f7ce",
-  "kadry/r_012.mp4": "e3dcdd5be4c5f9ca371a46420d2ba121",
   "kartochki/scene_033.mp4": "5645658aa04bc2de35ac5f8ef1d64ade",
-  "kadry/r_005.jpg": "62044fba6bf8162e8d9b968dc14b8913",
   "kartochki/scene_063.mp4": "a1ea21ca1447dc4a34036565a5badd76"
  },
  "files": [
   "foto/persony/ТРАМП/20261224_bort_01_7699x4879.jpg",
-  "kadry/r_004.mp4",
   "kartochki/scene_036.mp4",
   "kadry/r_021.mp4",
   "kartochki/scene_038.mp4",
   "kartochki/scene_051.mp4",
-  "kadry/r_012.mp4",
   "kartochki/scene_033.mp4",
-  "kadry/r_005.jpg",
   "kartochki/scene_063.mp4"
  ],
  "ban": [],
- "ts": "2026-12-28 13:31"
+ "ts": "2026-12-28 14:15"
 }

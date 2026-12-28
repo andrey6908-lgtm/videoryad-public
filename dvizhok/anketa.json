@@ -16,7 +16,7 @@
      "kto": "Дональд Трамп"
     },
     {
-     "slovo": "В",
+     "slovo": "стали",
      "tip": "place",
      "strany": [
       "США",
@@ -26,11 +26,13 @@
      "yarlyk": "Кубы"
     },
     {
-     "slovo": "даже",
-     "tip": "object",
-     "chto": "видеокадр — решение Вашингтона",
-     "gde": "архив",
-     "file": "kadry/r_004.mp4"
+     "slovo": "Гаване",
+     "tip": "place",
+     "strany": [
+      "США"
+     ],
+     "goroda": [],
+     "yarlyk": "РЕШЕНИЕ ВАШИНГТОНА"
     }
    ],
    "udar": {
@@ -90,10 +92,12 @@
     },
     {
      "slovo": "только",
-     "tip": "object",
-     "chto": "видеокадр из доступного материала",
-     "gde": "архив",
-     "file": "kadry/r_012.mp4"
+     "tip": "place",
+     "strany": [
+      "США"
+     ],
+     "goroda": [],
+     "yarlyk": "ОВАЛЬНЫЙ КАБИНЕТ"
     },
     {
      "slovo": "собственной",
@@ -118,20 +122,24 @@
    "sushchestvitelnye": [
     {
      "slovo": "А",
-     "tip": "object",
-     "chto": "видеокадр из доступного материала",
-     "gde": "архив",
-     "file": "kadry/r_005.jpg"
+     "tip": "place",
+     "strany": [
+      "Куба"
+     ],
+     "goroda": [
+      "Гавана"
+     ],
+     "yarlyk": "ДРУГИЕ СТРАНЫ"
     },
     {
-     "slovo": "фамилии",
+     "slovo": "историю",
      "tip": "object",
      "chto": "кадры с другими действующими лицами",
      "gde": "карточка",
      "file": "kartochki/scene_063.mp4"
     },
     {
-     "slovo": "после",
+     "slovo": "будет",
      "tip": "time",
      "vid": "shkala",
      "marks": [
