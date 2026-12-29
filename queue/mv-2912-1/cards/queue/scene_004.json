@@ -1,0 +1,29 @@
+{
+ "scene": 4,
+ "view": "sceny.prolog",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 7.3,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "prolog",
+  "seconds": 7.3,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "На штабной карте всё",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.3,
+   "fon": "cards/photo/fon_004.jpg"
+  }
+ },
+ "kwargs": {
+  "text": "На штабной карте всё",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 7.3,
+  "fon": "cards/photo/fon_004.jpg"
+ }
+}
