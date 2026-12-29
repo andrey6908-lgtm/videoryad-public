@@ -1,0 +1,16 @@
+{
+ "scene": 67,
+ "view": "golos_iz_trubki",
+ "card_view": "golos_iz_trubki",
+ "dur": 3.0,
+ "anim": 3.0,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "А дальше о том, куда Киев отправил своих военных задолго до всякой",
+  "seconds": 3.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_067.jpg"
+ }
+}

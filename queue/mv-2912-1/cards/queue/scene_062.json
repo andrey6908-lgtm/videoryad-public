@@ -1,0 +1,28 @@
+{
+ "scene": 62,
+ "view": "dva_siluet_stol",
+ "card_view": "dva_siluet_stol",
+ "dur": 9.2,
+ "anim": 9.2,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "title": "Помощь, которую не отзывают",
+  "rows": [
+   "Братислава|помощь энергетике и гуманитарная поддержка",
+   "Братислава|не сворачивает"
+  ],
+  "seconds": 9.2,
+  "top": {
+   "text": "",
+   "source": ""
+  },
+  "bottom": {
+   "text": "",
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_062.jpg"
+ }
+}
