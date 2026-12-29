@@ -1,279 +1,372 @@
 [
  {
-  "scene": 4,
-  "view": "sceny.prolog",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 7.3,
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "cfg": {
-   "view": "prolog",
-   "seconds": 7.3,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "На штабной карте всё",
-    "channel": "ДИПЛОМАТИЯ СИЛЫ",
-    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-    "dur": 7.3,
-    "fon": "fon_004.jpg"
-   }
-  },
-  "kwargs": {
-   "text": "На штабной карте всё",
-   "channel": "ДИПЛОМАТИЯ СИЛЫ",
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "dur": 7.3,
-   "fon": "fon_004.jpg"
-  }
- },
- {
-  "scene": 19,
-  "view": "marker_slovo",
-  "card_view": "marker_slovo",
-  "dur": 7.3,
-  "anim": 7.3,
-  "tail_zoom": 0.0,
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "kwargs": {
-   "text": "средства радиоэлектронного противодействия, системы управления войсками, искусственный интеллект",
-   "seconds": 7.3,
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_019.jpg"
-  }
- },
- {
-  "scene": 21,
-  "view": "tape",
-  "card_view": "tape",
-  "dur": 9.6,
-  "anim": 2.4,
-  "tail_zoom": 0.04,
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "kwargs": {
-   "text": "украинскую военную машину он советует европейцам засчитывать как вложения в собственную безопасность",
-   "accent": "безопасность",
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_021.jpg"
-  }
- },
- {
-  "scene": 24,
-  "view": "beydzh",
-  "card_view": "beydzh",
-  "dur": 7.7,
-  "anim": 7.7,
-  "tail_zoom": 0.0,
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "kwargs": {
-   "text": "Чёрным и Адриатическим морями посол хочет выстроить единое пространство транспорт, торговля, энергетика, ресурсы",
-   "seconds": 7.7,
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_024.jpg"
-  }
- },
- {
-  "scene": 30,
-  "view": "sceny.relsy",
-  "mode": "cli",
-  "script": "sceny_cli.py",
-  "dur": 7.4,
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "cfg": {
-   "view": "relsy",
-   "seconds": 7.4,
-   "fps": 30,
-   "t0": 0.0,
-   "kwargs": {
-    "text": "Вот она, посольская работа в Лондоне",
-    "channel": "ДИПЛОМАТИЯ СИЛЫ",
-    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-    "dur": 7.4,
-    "sobytiya": [
-     "что выборы развернут курс",
-     "Добавьте близость к России",
-     "посольская работа в Лондоне"
-    ],
-    "рол_номер": 1,
-    "fon": "fon_030.jpg"
-   }
-  },
-  "kwargs": {
-   "text": "Вот она, посольская работа в Лондоне",
-   "channel": "ДИПЛОМАТИЯ СИЛЫ",
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "dur": 7.4,
-   "sobytiya": [
-    "что выборы развернут курс",
-    "Добавьте близость к России",
-    "посольская работа в Лондоне"
-   ],
-   "рол_номер": 1,
-   "fon": "fon_030.jpg"
-  }
- },
- {
-  "scene": 48,
-  "view": "dva_slova_razlom",
-  "card_view": "dva_slova_razlom",
-  "dur": 8.4,
-  "anim": 8.4,
-  "tail_zoom": 0.0,
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "kwargs": {
-   "text": "Я никак не могу уложить в голове, каким именно способом собираются проворачивать замену Зеленского на Залужного",
-   "seconds": 8.4,
-   "top": {
-    "text": "",
-    "source": ""
-   },
-   "bottom": {
-    "text": "",
-    "source": ""
-   },
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_048.jpg"
-  }
- },
- {
-  "scene": 55,
-  "view": "duel",
-  "card_view": "duel",
-  "dur": 9.3,
-  "anim": 3.2,
-  "tail_zoom": 0.035,
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "kwargs": {
-   "top": {
-    "who": "",
-    "text": "который предлагает Европе давить на Россию",
-    "accent": null,
-    "source": ""
-   },
-   "bottom": {
-    "who": "",
-    "text": "С преемником толком ещё ничего не решено",
-    "accent": null,
-    "source": ""
-   },
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_055.jpg"
-  }
- },
- {
-  "scene": 63,
-  "view": "gazeta_shapka",
-  "card_view": "gazeta_shapka",
-  "dur": 7.5,
-  "anim": 7.5,
-  "tail_zoom": 0.0,
-  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-  "channel": "ДИПЛОМАТИЯ СИЛЫ",
-  "kwargs": {
-   "text": "Когда вся эта катавасия завершится, сколько людей захочет узнать",
-   "seconds": 7.5,
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_063.jpg"
-  }
- },
- {
-  "scene": 65,
-  "view": "mashinka",
-  "card_view": "mashinka",
+  "scene": 7,
+  "view": "nota_podpis",
+  "card_view": "nota_podpis",
   "dur": 7.6,
   "anim": 7.6,
   "tail_zoom": 0.0,
   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
   "channel": "ДИПЛОМАТИЯ СИЛЫ",
   "kwargs": {
-   "text": "А если европейские деньги на годы вперёд привязать к украинскому",
+   "text": "Два пути: либо новая система безопасности вместе с Россией, либо против неё — третьего, по Залужному, нет",
+   "author": "Валерий Залужный",
    "seconds": 7.6,
    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_065.jpg"
+   "fon": "fon_007.jpg"
   }
  },
  {
-  "scene": 67,
-  "view": "golos_iz_trubki",
-  "card_view": "golos_iz_trubki",
-  "dur": 3.0,
-  "anim": 3.0,
+  "scene": 9,
+  "view": "obeshchali_sdelali",
+  "card_view": "obeshchali_sdelali",
+  "dur": 8.3,
+  "anim": 8.3,
   "tail_zoom": 0.0,
   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
   "channel": "ДИПЛОМАТИЯ СИЛЫ",
   "kwargs": {
-   "text": "А дальше о том, куда Киев отправил своих военных задолго до всякой",
-   "seconds": 3.0,
+   "title": "Прежние обещания",
+   "rows": [
+    "Хельсинкский акт|нет",
+    "Будапештский меморандум|нет",
+    "Минские соглашения|нет"
+   ],
+   "seconds": 8.3,
    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_067.jpg"
+   "fon": "fon_009.jpg"
   }
  },
  {
-  "scene": 70,
-  "view": "kreslo_tablichka",
-  "card_view": "kreslo_tablichka",
-  "dur": 8.2,
-  "anim": 8.2,
+  "scene": 12,
+  "view": "lestnica_etapov",
+  "card_view": "lestnica_etapov",
+  "dur": 9.5,
+  "anim": 9.5,
   "tail_zoom": 0.0,
   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
   "channel": "ДИПЛОМАТИЯ СИЛЫ",
   "kwargs": {
-   "text": "Цель простая наносить России потери за пределами Украины и бить по источникам доходов",
-   "seconds": 8.2,
+   "title": "Условие для разговора",
+   "rows": [
+    "Шаг 1|отнять у Москвы военную силу",
+    "Шаг 2|сесть за стол переговоров"
+   ],
+   "seconds": 9.5,
    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
-   "fon": "fon_070.jpg"
+   "fon": "fon_012.jpg"
   }
  },
  {
-  "scene": 83,
-  "view": "granica_es",
-  "card_view": "granica_es",
+  "scene": 14,
+  "view": "kontrast_shrift",
+  "card_view": "kontrast_shrift",
+  "dur": 8.9,
+  "anim": 8.9,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Держать противостояние с Россией до победы",
+   "kick": "Позиция Залужного",
+   "fix": "Мира в этой логике не предусмотрено",
+   "seconds": 8.9,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_014.jpg"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "perevod_termina",
+  "card_view": "perevod_termina",
+  "dur": 8.1,
+  "anim": 8.1,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Инициатива была британская",
+   "title": "Кто стоит за JEF",
+   "author": "о создании JEF",
+   "fix": "Объединённые экспедиционные силы — коалиция, которую начала собирать Британия",
+   "seconds": 8.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_028.jpg"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "bylo_stalo",
+  "card_view": "bylo_stalo",
+  "dur": 9.6,
+  "anim": 9.6,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "seconds": 9.6,
+   "top": {
+    "text": "Правительства меняются — курс безопасности нет",
+    "source": ""
+   },
+   "bottom": {
+    "text": "",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_031.jpg"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "charts.radar",
+  "card_view": "radar",
+  "dur": 8.9,
+  "anim": 8.9,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "axes": [
+    "Опыт позиционных боёв",
+    "Манёвренная война",
+    "Промышленный резерв"
+   ],
+   "series": [
+    {
+     "label": "Военные возможности нельзя мерить одним отрезком",
+     "values": [
+      8.0,
+      4.0,
+      5.0
+     ]
+    }
+   ],
+   "title": "Военные возможности нельзя мерить одним отрезком",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_035.jpg"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "tri_fakta_kaskad",
+  "card_view": "tri_fakta_kaskad",
+  "dur": 7.8,
+  "anim": 7.8,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Та же логика, что и раньше",
+   "rows": [
+    "Цель|отнять у России возможность силой добиваться своего",
+    "Метод|Украина вместе с Европой",
+    "Итог|Залужный остался в логике прошлого периода"
+   ],
+   "seconds": 7.8,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_037.jpg"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
   "dur": 9.3,
-  "anim": 9.3,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 9.3,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Задействованы не все силы России",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.3,
+    "pary": [
+     "Европа>заводы",
+     "Европа>армия"
+    ],
+    "fon": "fon_039.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "Задействованы не все силы России",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.3,
+   "pary": [
+    "Европа>заводы",
+    "Европа>армия"
+   ],
+   "fon": "fon_039.jpg"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "slovar_karta",
+  "card_view": "slovar_karta",
+  "dur": 8.9,
+  "anim": 8.9,
   "tail_zoom": 0.0,
   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
   "channel": "ДИПЛОМАТИЯ СИЛЫ",
   "kwargs": {
-   "text": "А дома кто работать будет?",
-   "title": "ПО ТЕКСТУ СЦЕНЫ",
-   "seconds": 9.3,
-   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+   "title": "Слишком смелая конструкция",
+   "rows": [
+    "Цель|лишение России военных возможностей",
+    "Масштаб|целый континент",
+    "Автор|человек с погонами"
+   ],
+   "seconds": 8.9,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_044.jpg"
   }
  },
  {
-  "scene": 84,
-  "view": "sceny.globus_map",
+  "scene": 45,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 6.6,
+  "anim": 6.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Запад",
+     "label": "Запад",
+     "weight": 1.0
+    },
+    {
+     "id": "российские ресурсы",
+     "label": "российские ресурсы",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Запад",
+     "to": "российские ресурсы",
+     "weight": 1.0
+    }
+   ],
+   "title": "Следующий шаг",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_045.jpg"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "protiv",
+  "card_view": "protiv",
+  "dur": 8.8,
+  "anim": 8.8,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Смена власти или переворот",
+   "seconds": 8.8,
+   "top": {
+    "text": "Снять одного — поставить другого",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Чем это отличается от переворота?",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_053.jpg"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "dva_siluet_stol",
+  "card_view": "dva_siluet_stol",
+  "dur": 9.2,
+  "anim": 9.2,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Помощь, которую не отзывают",
+   "rows": [
+    "Братислава|помощь энергетике и гуманитарная поддержка",
+    "Братислава|не сворачивает"
+   ],
+   "seconds": 9.2,
+   "top": {
+    "text": "",
+    "source": ""
+   },
+   "bottom": {
+    "text": "",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_062.jpg"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "sceny.lenta",
   "mode": "cli",
   "script": "sceny_cli.py",
   "dur": 7.4,
   "channel": "ДИПЛОМАТИЯ СИЛЫ",
   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
   "cfg": {
-   "view": "globus",
+   "view": "lenta",
    "seconds": 7.4,
    "fps": 30,
    "t0": 0.0,
    "kwargs": {
-    "text": "Для Москвы это означает простую",
+    "text": "Серия зарубежных операций Киева",
     "channel": "ДИПЛОМАТИЯ СИЛЫ",
     "watermark": "ДИПЛОМАТИЯ СИЛЫ",
     "dur": 7.4,
-    "region": "Украина"
+    "soobshcheniya": [
+     "The New York Times: расследование",
+     "Отсчёт — с 2022 года"
+    ],
+    "fon": "fon_068.jpg"
    }
   },
   "kwargs": {
-   "text": "Для Москвы это означает простую",
+   "text": "Серия зарубежных операций Киева",
    "channel": "ДИПЛОМАТИЯ СИЛЫ",
    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
    "dur": 7.4,
-   "region": "Украина"
+   "soobshcheniya": [
+    "The New York Times: расследование",
+    "Отсчёт — с 2022 года"
+   ],
+   "fon": "fon_068.jpg"
+  }
+ },
+ {
+  "scene": 75,
+  "view": "siluet_rol_svyazi",
+  "card_view": "siluet_rol_svyazi",
+  "dur": 7.5,
+  "anim": 7.5,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "author": "Украинские группы",
+   "role": "работали с туарегами в Мали",
+   "rows": [
+    "Бой, июль 2024"
+   ],
+   "seconds": 7.5,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_075.jpg"
   }
  }
 ]
