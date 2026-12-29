@@ -1,0 +1,31 @@
+{
+ "scene": 29,
+ "view": "sceny.kreslo",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 8.6,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "kreslo",
+  "seconds": 8.6,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "ЕС",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.6,
+   "role": "критерии вступления",
+   "fon": "cards/photo/fon_029.jpg"
+  }
+ },
+ "kwargs": {
+  "text": "ЕС",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 8.6,
+  "role": "критерии вступления",
+  "fon": "cards/photo/fon_029.jpg"
+ }
+}

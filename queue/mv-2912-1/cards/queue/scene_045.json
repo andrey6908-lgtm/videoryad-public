@@ -1,0 +1,34 @@
+{
+ "scene": 45,
+ "view": "charts.network",
+ "card_view": "network",
+ "dur": 6.6,
+ "anim": 6.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "nodes": [
+   {
+    "id": "Запад",
+    "label": "Запад",
+    "weight": 1.0
+   },
+   {
+    "id": "российские ресурсы",
+    "label": "российские ресурсы",
+    "weight": 1.0
+   }
+  ],
+  "links": [
+   {
+    "from": "Запад",
+    "to": "российские ресурсы",
+    "weight": 1.0
+   }
+  ],
+  "title": "Следующий шаг",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_045.jpg"
+ }
+}
