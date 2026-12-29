@@ -1,0 +1,22 @@
+{
+ "scene": 50,
+ "view": "dossier_empty",
+ "card_view": "dossier_empty",
+ "dur": 8.2,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 8.2,
+  "title": "Новый президент",
+  "rows": [
+   "Полномочия=под вопросом",
+   "Рейтинг бывшего главкома="
+  ],
+  "kick": "Вопрос полномочий",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_050.jpg"
+ }
+}

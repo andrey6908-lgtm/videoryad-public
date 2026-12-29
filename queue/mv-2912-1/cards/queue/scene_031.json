@@ -1,0 +1,23 @@
+{
+ "scene": 31,
+ "view": "bylo_stalo",
+ "card_view": "bylo_stalo",
+ "dur": 9.6,
+ "anim": 9.6,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "seconds": 9.6,
+  "top": {
+   "text": "Правительства меняются — курс безопасности нет",
+   "source": ""
+  },
+  "bottom": {
+   "text": "",
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_031.jpg"
+ }
+}

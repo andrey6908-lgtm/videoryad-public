@@ -1,0 +1,29 @@
+{
+ "scene": 84,
+ "view": "sceny.globus_map",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 7.4,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "globus",
+  "seconds": 7.4,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "Для Москвы это означает простую",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.4,
+   "region": "Украина"
+  }
+ },
+ "kwargs": {
+  "text": "Для Москвы это означает простую",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 7.4,
+  "region": "Украина"
+ }
+}
