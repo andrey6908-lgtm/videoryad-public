@@ -1,0 +1,317 @@
+[
+ {
+  "scene": 8,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 7.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.8,
+   "value": "1945",
+   "accent": "Ялтинская логика",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_008.jpg"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "punkt_dogovora",
+  "card_view": "punkt_dogovora",
+  "dur": 8.1,
+  "anim": 8.1,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Основополагающий акт Россия-НАТО",
+   "rows": [
+    "Взаимное признание суверенитета",
+    "Отказ от применения силы"
+   ],
+   "seconds": 8.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_010.jpg"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "kompas",
+  "card_view": "kompas",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 3.0,
+   "accent": "Балтика",
+   "value": "С",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_023.jpg"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.6,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 8.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "ЕС",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 8.6,
+    "role": "критерии вступления",
+    "fon": "fon_029.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "ЕС",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.6,
+   "role": "критерии вступления",
+   "fon": "fon_029.jpg"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 7.5,
+  "anim": 7.5,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.5,
+   "text": "Подпишитесь|чтобы не пропустить продолжение",
+   "author": "редакция",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_033.jpg"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 9.3,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "компетентные военные специалисты принимают такие решения",
+   "struck": "компетентные",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_036.jpg"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "slovo_vzryv",
+  "card_view": "slovo_vzryv",
+  "dur": 9.1,
+  "anim": 9.1,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ОРУЖИЕ",
+   "kick": "Ядерный фактор",
+   "fix": "СДЕРЖИВАНИЕ",
+   "seconds": 9.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_043.jpg"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "siluety_i_vopros",
+  "card_view": "siluety_i_vopros",
+  "dur": 7.3,
+  "anim": 7.3,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Остаётся заметно меньше",
+   "rows": [
+    "Страна без защиты",
+    "Без аргументов",
+    "Без армии"
+   ],
+   "seconds": 7.3,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_046.jpg"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "kto_podpishet",
+  "card_view": "kto_podpishet",
+  "dur": 8.0,
+  "anim": 8.0,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Закон о преемственности",
+   "title": "Передача власти",
+   "seconds": 8.0,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_051.jpg"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "rokirovka",
+  "card_view": "rokirovka",
+  "dur": 7.1,
+  "anim": 7.1,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "seconds": 7.1,
+   "top": {
+    "text": "Уходящий лидер",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Преемник",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_054.jpg"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "dve_mery",
+  "card_view": "dve_mery",
+  "dur": 9.5,
+  "anim": 9.5,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Кто придёт после",
+   "rows": [
+    "Жёсткий курс|позиция|0.8",
+    "Мягкий преемник|позиция|0.3"
+   ],
+   "seconds": 9.5,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_056.jpg"
+  }
+ },
+ {
+  "scene": 64,
+  "view": "srochno_plashka",
+  "card_view": "srochno_plashka",
+  "dur": 8.2,
+  "anim": 8.2,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Куда ушли деньги",
+   "kick": "ВОПРОС",
+   "seconds": 8.2,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_064.jpg"
+  }
+ },
+ {
+  "scene": 73,
+  "view": "publikaciya",
+  "card_view": "publikaciya",
+  "dur": 9.1,
+  "anim": 9.1,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Украинские подразделения поддерживали силы Абдель Фаттаха аль-Бурхана в 2023-2024 годах",
+   "author": "Источники в регионе",
+   "role": "корреспондент",
+   "seconds": 9.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_073.jpg"
+  }
+ },
+ {
+  "scene": 74,
+  "view": "gruppa_podsvetka",
+  "card_view": "gruppa_podsvetka",
+  "dur": 8.5,
+  "anim": 8.5,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "По данным участников событий",
+   "rows": [
+    "ВАГНЕР",
+    "ПРОТИВНИКИ",
+    "УКРАИНЦЫ|!"
+   ],
+   "seconds": 8.5,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_074.jpg"
+  }
+ },
+ {
+  "scene": 78,
+  "view": "shtamp_sekretno",
+  "card_view": "shtamp_sekretno",
+  "dur": 8.6,
+  "anim": 8.6,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Операция против Асада",
+   "stamp": "СЕКРЕТНО",
+   "seconds": 8.6,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_078.jpg"
+  }
+ },
+ {
+  "scene": 86,
+  "view": "vyrezka.figura_kollazh",
+  "card_view": "kollazh",
+  "dur": 9.0,
+  "anim": 9.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "lica": [
+    "card_086.jpg",
+    "card_086_2.jpg"
+   ],
+   "kto": [
+    "Залужный",
+    "Зеленский"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_086.jpg"
+  }
+ }
+]
