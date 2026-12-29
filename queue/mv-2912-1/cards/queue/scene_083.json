@@ -1,0 +1,16 @@
+{
+ "scene": 83,
+ "view": "granica_es",
+ "card_view": "granica_es",
+ "dur": 9.3,
+ "anim": 9.3,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "А дома кто работать будет?",
+  "title": "ПО ТЕКСТУ СЦЕНЫ",
+  "seconds": 9.3,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "scene": 34,
+ "view": "vopros_tri_podzagolovka",
+ "card_view": "vopros_tri_podzagolovka",
+ "dur": 6.9,
+ "anim": 6.9,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "title": "Посильная ли для Европы задачка получается?",
+  "rows": [
+   "Новости из Лондона",
+   "Задача для Европы",
+   "Хватит ли сил?"
+  ],
+  "seconds": 6.9,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_034.jpg"
+ }
+}
