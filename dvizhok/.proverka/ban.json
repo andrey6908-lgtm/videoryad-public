@@ -1,22 +1,20 @@
 {
  "отпечатки": {
-  "foto/persony/ТРАМП/20261224_bort_01_7699x4879.jpg": "fb95044d72186883c3161dd3373bd56c",
-  "kartochki/scene_036.mp4": "9691482dadf8832627661b273cdcaeb3",
-  "kadry/r_021.mp4": "a9dd59f98088d86a4253ce31bbcb1d55",
-  "kartochki/scene_038.mp4": "707e0f6c0f8531f2dacd8d2b47e1cf7f",
-  "kartochki/scene_051.mp4": "d63cfb1b03c201d8b94e4a2b1774f7ce",
-  "kartochki/scene_033.mp4": "5645658aa04bc2de35ac5f8ef1d64ade",
-  "kartochki/scene_063.mp4": "a1ea21ca1447dc4a34036565a5badd76"
+  "foto/persony/ЗАЛУЖНЫЙ/20261229_01_2072x1165.jpg": "2c8df1ec81cc6a1336f0979eb519d7f5",
+  "foto/persony/ЗАЛУЖНЫЙ/avtofetch_033.jpg": "61a402d6ef5eeb212d2f402043aef7ac",
+  "kartochki/scene_028.mp4": "d783377c45b51c7eac92a93370d53bc7",
+  "foto/persony/ЗАЛУЖНЫЙ/avtofetch_002.jpg": "3a5cbb635d714847cc510de65c5a9a50",
+  "kartochki/scene_022.mp4": "bbcfb1f972a4dfbc374dcc72d580be69",
+  "kartochki/scene_011.mp4": "6fc890db8ee94783debe9c711eb9006a"
  },
  "files": [
-  "foto/persony/ТРАМП/20261224_bort_01_7699x4879.jpg",
-  "kartochki/scene_036.mp4",
-  "kadry/r_021.mp4",
-  "kartochki/scene_038.mp4",
-  "kartochki/scene_051.mp4",
-  "kartochki/scene_033.mp4",
-  "kartochki/scene_063.mp4"
+  "foto/persony/ЗАЛУЖНЫЙ/20261229_01_2072x1165.jpg",
+  "foto/persony/ЗАЛУЖНЫЙ/avtofetch_033.jpg",
+  "kartochki/scene_028.mp4",
+  "foto/persony/ЗАЛУЖНЫЙ/avtofetch_002.jpg",
+  "kartochki/scene_022.mp4",
+  "kartochki/scene_011.mp4"
  ],
  "ban": [],
- "ts": "2026-12-28 14:26"
+ "ts": "2026-12-29 01:55"
 }

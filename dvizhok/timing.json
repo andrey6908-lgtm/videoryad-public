@@ -1,0 +1,456 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 8.5,
+   "film_start": 0.0,
+   "film_end": 8.5,
+   "dur": 8.5,
+   "first": "Посол Украины в Британии Валер",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 8.5,
+   "voice_end": 16.5,
+   "film_start": 8.5,
+   "film_end": 16.5,
+   "dur": 8.0,
+   "first": "Бывший главком украинской арми",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 16.5,
+   "voice_end": 23.7,
+   "film_start": 16.5,
+   "film_end": 23.7,
+   "dur": 7.2,
+   "first": "а вы там вдвоём с Европой не н",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 23.7,
+   "voice_end": 31.0,
+   "film_start": 23.7,
+   "film_end": 31.0,
+   "dur": 7.3,
+   "first": "замысла. Из лондонского кабине",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 31.0,
+   "voice_end": 39.8,
+   "film_start": 31.0,
+   "film_end": 39.8,
+   "dur": 8.8,
+   "first": "сходится красиво. Воевать пото",
+   "repliki": [
+    5
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 39.8,
+   "voice_end": 72.6,
+   "film_start": 39.8,
+   "film_end": 72.6,
+   "dur": 32.8,
+   "first": "Економист. Тема у посла одна ч",
+   "repliki": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 72.6,
+   "voice_end": 107.0,
+   "film_start": 72.6,
+   "film_end": 107.0,
+   "dur": 34.4,
+   "first": "Будапештский меморандум, Основ",
+   "repliki": [
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 107.0,
+   "voice_end": 139.3,
+   "film_start": 107.0,
+   "film_end": 139.3,
+   "dur": 32.3,
+   "first": "на мир Залужный не настроен во",
+   "repliki": [
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 139.3,
+   "voice_end": 174.2,
+   "film_start": 139.3,
+   "film_end": 174.2,
+   "dur": 34.9,
+   "first": "создание новых разработок. Тех",
+   "repliki": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 174.2,
+   "voice_end": 202.5,
+   "film_start": 174.2,
+   "film_end": 202.5,
+   "dur": 28.3,
+   "first": "благополучия. Логика бодрая, т",
+   "repliki": [
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 202.5,
+   "voice_end": 235.0,
+   "film_start": 202.5,
+   "film_end": 235.0,
+   "dur": 32.5,
+   "first": "которые по английскому сокраще",
+   "repliki": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 235.0,
+   "voice_end": 267.2,
+   "film_start": 235.0,
+   "film_end": 267.2,
+   "dur": 32.2,
+   "first": "что выборы развернут курс. Доб",
+   "repliki": [
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 267.2,
+   "voice_end": 300.1,
+   "film_start": 267.2,
+   "film_end": 300.1,
+   "dur": 32.9,
+   "first": "а новости из того Лондона вы д",
+   "repliki": [
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 300.1,
+   "voice_end": 335.7,
+   "film_start": 300.1,
+   "film_end": 335.7,
+   "dur": 35.6,
+   "first": "когда сам командовал украински",
+   "repliki": [
+    38,
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 335.7,
+   "voice_end": 368.8,
+   "film_start": 335.7,
+   "film_end": 368.8,
+   "dur": 33.1,
+   "first": "что дальше пойдёт как шло, и Р",
+   "repliki": [
+    42,
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 368.8,
+   "voice_end": 403.2,
+   "film_start": 368.8,
+   "film_end": 403.2,
+   "dur": 34.4,
+   "first": "У страны, которую лишили спосо",
+   "repliki": [
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 403.2,
+   "voice_end": 436.7,
+   "film_start": 403.2,
+   "film_end": 436.7,
+   "dur": 33.5,
+   "first": "каждое утро. А как довести дел",
+   "repliki": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 436.7,
+   "voice_end": 466.4,
+   "film_start": 436.7,
+   "film_end": 466.4,
+   "dur": 29.7,
+   "first": "который предлагает Европе дави",
+   "repliki": [
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 466.4,
+   "voice_end": 499.2,
+   "film_start": 466.4,
+   "film_end": 499.2,
+   "dur": 32.8,
+   "first": "что есть группы политиков и би",
+   "repliki": [
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 499.2,
+   "voice_end": 532.8,
+   "film_start": 499.2,
+   "film_end": 532.8,
+   "dur": 33.6,
+   "first": "А вот деньги на продолжение во",
+   "repliki": [
+    63,
+    64,
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 532.8,
+   "voice_end": 563.3,
+   "film_start": 532.8,
+   "film_end": 563.3,
+   "dur": 30.5,
+   "first": "европейской программы. Те Неу ",
+   "repliki": [
+    68,
+    69,
+    70,
+    71
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 563.3,
+   "voice_end": 597.7,
+   "film_start": 563.3,
+   "film_end": 597.7,
+   "dur": 34.4,
+   "first": "называет Кирилла Буданова, кот",
+   "repliki": [
+    72,
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 597.7,
+   "voice_end": 630.5,
+   "film_start": 597.7,
+   "film_end": 630.5,
+   "dur": 32.8,
+   "first": "погибли сорок шесть вагнеровце",
+   "repliki": [
+    76,
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 630.5,
+   "voice_end": 664.0,
+   "film_start": 630.5,
+   "film_end": 664.0,
+   "dur": 33.5,
+   "first": "по российскому военному корабл",
+   "repliki": [
+    80,
+    81,
+    82,
+    83
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 664.0,
+   "voice_end": 696.4,
+   "film_start": 664.0,
+   "film_end": 696.4,
+   "dur": 32.4,
+   "first": "Киев старается превратить этот",
+   "repliki": [
+    84,
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 696.4,
+   "voice_end": 706.0,
+   "film_start": 696.4,
+   "film_end": 706.0,
+   "dur": 9.6,
+   "first": "как эти замыслы сойдутся с реа",
+   "repliki": [
+    88
+   ]
+  }
+ ]
+}
