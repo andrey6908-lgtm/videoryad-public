@@ -1,0 +1,18 @@
+{
+ "scene": 8,
+ "view": "liniya_do_daty",
+ "card_view": "liniya_do_daty",
+ "dur": 7.8,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 7.8,
+  "value": "1945",
+  "accent": "Ялтинская логика",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_008.jpg"
+ }
+}

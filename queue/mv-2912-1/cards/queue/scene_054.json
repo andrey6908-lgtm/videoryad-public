@@ -1,0 +1,23 @@
+{
+ "scene": 54,
+ "view": "rokirovka",
+ "card_view": "rokirovka",
+ "dur": 7.1,
+ "anim": 7.1,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "seconds": 7.1,
+  "top": {
+   "text": "Уходящий лидер",
+   "source": ""
+  },
+  "bottom": {
+   "text": "Преемник",
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_054.jpg"
+ }
+}

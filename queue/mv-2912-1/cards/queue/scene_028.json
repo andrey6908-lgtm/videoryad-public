@@ -1,0 +1,19 @@
+{
+ "scene": 28,
+ "view": "perevod_termina",
+ "card_view": "perevod_termina",
+ "dur": 8.1,
+ "anim": 8.1,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Инициатива была британская",
+  "title": "Кто стоит за JEF",
+  "author": "о создании JEF",
+  "fix": "Объединённые экспедиционные силы — коалиция, которую начала собирать Британия",
+  "seconds": 8.1,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_028.jpg"
+ }
+}

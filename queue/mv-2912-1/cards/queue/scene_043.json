@@ -1,0 +1,18 @@
+{
+ "scene": 43,
+ "view": "slovo_vzryv",
+ "card_view": "slovo_vzryv",
+ "dur": 9.1,
+ "anim": 9.1,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "ОРУЖИЕ",
+  "kick": "Ядерный фактор",
+  "fix": "СДЕРЖИВАНИЕ",
+  "seconds": 9.1,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_043.jpg"
+ }
+}

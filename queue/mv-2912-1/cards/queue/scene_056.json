@@ -1,0 +1,20 @@
+{
+ "scene": 56,
+ "view": "dve_mery",
+ "card_view": "dve_mery",
+ "dur": 9.5,
+ "anim": 9.5,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "title": "Кто придёт после",
+  "rows": [
+   "Жёсткий курс|позиция|0.8",
+   "Мягкий преемник|позиция|0.3"
+  ],
+  "seconds": 9.5,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_056.jpg"
+ }
+}
