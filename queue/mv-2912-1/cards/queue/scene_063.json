@@ -1,0 +1,16 @@
+{
+ "scene": 63,
+ "view": "gazeta_shapka",
+ "card_view": "gazeta_shapka",
+ "dur": 7.5,
+ "anim": 7.5,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Когда вся эта катавасия завершится, сколько людей захочет узнать",
+  "seconds": 7.5,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_063.jpg"
+ }
+}
